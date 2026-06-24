@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Fuse from "fuse.js";
+import * as d3 from "d3-geo";
+import * as turf from "@turf/turf";
 
 const countryColors = [
   "#ef4444",
@@ -77,6 +79,8 @@ export default function Home() {
   const [places, setPlaces] = useState([]);
 
   const [selectedCountries, setSelectedCountries] = useState([]);
+
+  const draggedCountryRef = useRef(null);
 
   const [colorMenu, setColorMenu] = useState({
     open: false,
@@ -181,11 +185,96 @@ export default function Home() {
       console.log("Right clicked", country.name);
     });
 
+    map.on("mousedown", layerId, (e) => {
+      const center = turf.center(countryFeature).geometry.coordinates;
+      const centerLng = center[0];
+      const centerLat = center[1];
+
+      const clickOffsetLng = e.lngLat.lng - centerLng;
+      const clickOffsetLat = e.lngLat.lat - centerLat;
+
+      draggedCountryRef.current = {
+        countryId: country.id,
+        layerId,
+        sourceId,
+        startLngLat: e.lngLat,
+        originalFeature: JSON.parse(JSON.stringify(countryFeature)),
+        latestFeature: null,
+        clickOffsetLng,
+        clickOffsetLat,
+      };
+
+      map.dragPan.disable();
+      console.log("started dragging", country.name);
+    });
+
+    map.on("mousemove", (e) => {
+      if (!draggedCountryRef.current) return;
+
+      const originalFeature = draggedCountryRef.current.originalFeature;
+
+      const newCenter = {
+        lng: e.lngLat.lng - draggedCountryRef.current.clickOffsetLng,
+        lat: e.lngLat.lat - draggedCountryRef.current.clickOffsetLat,
+      };
+
+      const center = turf.center(originalFeature).geometry.coordinates;
+      const centerLng = center[0];
+      const centerLat = center[1];
+
+      const kmPerDegree = 111;
+
+      const moveCoords = (coords) => {
+        if (typeof coords[0] === "number") {
+          const lng = coords[0];
+          const lat = coords[1];
+
+          const latOffsetKm = (lat - centerLat) * kmPerDegree;
+          const lngOffsetKm =
+            (lng - centerLng) *
+            kmPerDegree *
+            Math.cos((centerLat * Math.PI) / 180);
+
+          const newLat = newCenter.lat + latOffsetKm / kmPerDegree;
+          const newLng =
+            newCenter.lng +
+            lngOffsetKm /
+              (kmPerDegree * Math.cos((newCenter.lat * Math.PI) / 180));
+
+          return [newLng, newLat];
+        }
+
+        return coords.map(moveCoords);
+      };
+
+      const movedFeature = JSON.parse(JSON.stringify(originalFeature));
+
+      movedFeature.geometry.coordinates = moveCoords(
+        movedFeature.geometry.coordinates,
+      );
+
+      draggedCountryRef.current.latestFeature = movedFeature;
+
+      map.getSource(draggedCountryRef.current.sourceId).setData(movedFeature);
+    });
+
+    map.on("mouseup", () => {
+      if (!draggedCountryRef.current) return;
+
+      if (draggedCountryRef.current.latestFeature) {
+        countryFeature.geometry =
+          draggedCountryRef.current.latestFeature.geometry;
+      }
+
+      map.dragPan.enable();
+      draggedCountryRef.current = null;
+      console.log("stopped");
+    });
+
     setResults([]);
   };
 
   function clearAllCountries() {
-    console.log("adslkjfalkjf");
     const map = mapRef.current;
 
     if (!map || !countriesGeoJson) return;
