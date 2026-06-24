@@ -76,6 +76,8 @@ export default function Home() {
 
   const [places, setPlaces] = useState([]);
 
+  const [selectedCountries, setSelectedCountries] = useState([]);
+
   const [colorMenu, setColorMenu] = useState({
     open: false,
     countryId: null,
@@ -157,6 +159,8 @@ export default function Home() {
       },
     });
 
+    setSelectedCountries((prev) => [...prev, country]);
+
     map.on("click", layerId, () => {
       console.log("Clicked", country.name);
     });
@@ -179,6 +183,27 @@ export default function Home() {
 
     setResults([]);
   };
+
+  function clearAllCountries() {
+    console.log("adslkjfalkjf");
+    const map = mapRef.current;
+
+    if (!map || !countriesGeoJson) return;
+
+    for (const country of selectedCountries) {
+      const sourceId = `country-source-${country.id}`;
+      const layerId = `country-fill-${country.id}`;
+
+      if (map.getLayer(layerId)) {
+        map.removeLayer(layerId);
+        map.removeSource(sourceId);
+      }
+
+      console.log("Removed", country.name);
+    }
+
+    setSelectedCountries([]);
+  }
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -253,33 +278,76 @@ export default function Home() {
         <div
           style={{
             position: "absolute",
-            top: "100px",
+            top: "90px",
             left: "20px",
             zIndex: 20,
-            background: "white",
+            background: "rgba(255, 255, 255, 0.96)",
+            padding: "16px",
+            borderRadius: "14px",
+            boxShadow: "0 8px 30px rgba(0,0,0,0.25)",
+            border: "1px solid rgba(0,0,0,0.12)",
+            width: "300px",
           }}
         >
-          {countryColors.map((color) => (
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              marginBottom: "12px",
+              fontWeight: "bold",
+              fontSize: "16px",
+            }}
+          >
+            <span>🎨 Choose color</span>
+
             <button
-              key={color}
-              onClick={() => {
-                const map = mapRef.current;
-                map.setPaintProperty(colorMenu.layerId, "fill-color", color);
-                setColorMenu({ open: false, countryId: null, layerId: null });
-              }}
+              onClick={() =>
+                setColorMenu({ open: false, countryId: null, layerId: null })
+              }
               style={{
-                background: color,
-                width: "30px",
-                height: "30px",
-                margin: "4px",
-                border: "1px solid #999",
+                border: "none",
+                background: "transparent",
+                fontSize: "20px",
+                cursor: "pointer",
               }}
-            />
-          ))}
+            >
+              ×
+            </button>
+          </div>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(6, 1fr)",
+              gap: "8px",
+            }}
+          >
+            {countryColors.map((color) => (
+              <button
+                key={color}
+                onClick={() => {
+                  const map = mapRef.current;
+                  map.setPaintProperty(colorMenu.layerId, "fill-color", color);
+                  setColorMenu({ open: false, countryId: null, layerId: null });
+                }}
+                style={{
+                  background: color,
+                  width: "34px",
+                  height: "34px",
+                  borderRadius: "8px",
+                  border:
+                    color === "#ffffff" ? "1px solid #999" : "1px solid #ddd",
+                  cursor: "pointer",
+                  boxShadow: "0 2px 6px rgba(0,0,0,0.18)",
+                }}
+              />
+            ))}
+          </div>
         </div>
       )}
       <button
-        title="Reset zoom"
+        title="Reset Zoom"
         style={{
           position: "absolute",
           bottom: "20px",
@@ -304,6 +372,27 @@ export default function Home() {
         }}
       >
         🌎
+      </button>
+      <button
+        title="Remove All Countries"
+        style={{
+          position: "absolute",
+          bottom: "70px",
+          right: "20px",
+          zIndex: 10,
+          width: "42px",
+          height: "42px",
+          borderRadius: "8px",
+          border: "1px solid #ccc",
+          background: "white",
+          cursor: "pointer",
+          fontSize: "22px",
+        }}
+        onClick={() => {
+          clearAllCountries();
+        }}
+      >
+        ❌
       </button>
     </main>
   );
