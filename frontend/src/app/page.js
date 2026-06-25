@@ -115,99 +115,6 @@ export default function Home() {
         setPlaces(generatedPlaces);
       });
 
-    return () => {
-      map.remove();
-    };
-  }, []);
-
-  const DisplayCountry = (country) => {
-    const map = mapRef.current;
-    if (!map || !countriesGeoJson) return;
-
-    console.log(country.name);
-
-    const countryFeature = countriesGeoJson.features.find(
-      (feature) => feature.properties.adm0_a3 === country.id,
-    );
-
-    if (!countryFeature) {
-      console.log("Not found:", country.name);
-
-      console.log(
-        countriesGeoJson.features.map((f) => f.properties).slice(0, 20),
-      );
-
-      return;
-    }
-
-    const sourceId = `country-source-${country.id}`;
-    const layerId = `country-fill-${country.id}`;
-
-    if (map.getLayer(layerId)) {
-      console.log("Country already displayed:", country.name);
-      return;
-    }
-
-    map.addSource(sourceId, {
-      type: "geojson",
-      data: countryFeature,
-    });
-
-    map.addLayer({
-      id: layerId,
-      type: "fill",
-      source: sourceId,
-      paint: {
-        "fill-color": "#0066ff",
-        "fill-opacity": 0.4,
-      },
-    });
-
-    setSelectedCountries((prev) => [...prev, country]);
-
-    map.on("click", layerId, () => {
-      console.log("Clicked", country.name);
-    });
-
-    map.on("dblclick", layerId, (e) => {
-      e.preventDefault();
-      setColorMenu({
-        open: true,
-        countryId: country.id,
-        layerId: layerId,
-      });
-    });
-
-    map.on("contextmenu", layerId, (e) => {
-      e.preventDefault();
-      map.removeLayer(layerId);
-      map.removeSource(sourceId);
-      console.log("Right clicked", country.name);
-    });
-
-    map.on("mousedown", layerId, (e) => {
-      const center = turf.center(countryFeature).geometry.coordinates;
-      const centerLng = center[0];
-      const centerLat = center[1];
-
-      const clickOffsetLng = e.lngLat.lng - centerLng;
-      const clickOffsetLat = e.lngLat.lat - centerLat;
-
-      draggedCountryRef.current = {
-        countryId: country.id,
-        layerId,
-        sourceId,
-        startLngLat: e.lngLat,
-        originalFeature: JSON.parse(JSON.stringify(countryFeature)),
-        latestFeature: null,
-        clickOffsetLng,
-        clickOffsetLat,
-      };
-
-      map.dragPan.disable();
-      console.log("started dragging", country.name);
-    });
-
     map.on("mousemove", (e) => {
       if (!draggedCountryRef.current) return;
 
@@ -261,14 +168,134 @@ export default function Home() {
     map.on("mouseup", () => {
       if (!draggedCountryRef.current) return;
 
+      map.dragPan.enable();
+
       if (draggedCountryRef.current.latestFeature) {
-        countryFeature.geometry =
-          draggedCountryRef.current.latestFeature.geometry;
+        draggedCountryRef.current.updateDisplayFeature(
+          draggedCountryRef.current.latestFeature,
+        );
       }
 
-      map.dragPan.enable();
       draggedCountryRef.current = null;
       console.log("stopped");
+    });
+
+    return () => {
+      map.remove();
+    };
+  }, []);
+
+  const DisplayCountry = (country) => {
+    const map = mapRef.current;
+    if (!map || !countriesGeoJson) return;
+
+    const countryFeature = countriesGeoJson.features.find(
+      (feature) => feature.properties.adm0_a3 === country.id,
+    );
+
+    if (!countryFeature) {
+      console.log("Not found:", country.name);
+      return;
+    }
+
+    let displayFeature = JSON.parse(JSON.stringify(countryFeature));
+
+    const copyId = `${country.id}-${Date.now()}`;
+    const sourceId = `country-source-${copyId}`;
+    const layerId = `country-fill-${copyId}`;
+
+    map.addSource(sourceId, {
+      type: "geojson",
+      data: displayFeature,
+    });
+
+    map.addLayer({
+      id: layerId,
+      type: "fill",
+      source: sourceId,
+      paint: {
+        "fill-color": "#0066ff",
+        "fill-opacity": 0.4,
+      },
+    });
+
+    map.addLayer({
+      id: `${layerId}-outline`,
+      type: "line",
+      source: sourceId,
+      paint: {
+        "line-color": "#1e293b",
+        "line-width": 1.5,
+        "line-opacity": 0.8,
+      },
+    });
+
+    setSelectedCountries((prev) => [
+      ...prev,
+      {
+        ...country,
+        copyId,
+        sourceId,
+        layerId,
+      },
+    ]);
+
+    map.on("click", layerId, () => {
+      console.log("Clicked", country.name);
+    });
+
+    map.on("dblclick", layerId, (e) => {
+      e.preventDefault();
+      setColorMenu({
+        open: true,
+        countryId: country.id,
+        layerId,
+      });
+    });
+
+    map.on("contextmenu", layerId, (e) => {
+      e.preventDefault();
+
+      if (map.getLayer(`${layerId}-outline`))
+        map.removeLayer(`${layerId}-outline`);
+      if (map.getLayer(layerId)) map.removeLayer(layerId);
+      if (map.getSource(sourceId)) map.removeSource(sourceId);
+
+      setSelectedCountries((prev) =>
+        prev.filter((selected) => selected.copyId !== copyId),
+      );
+
+      console.log("Right clicked", country.name);
+    });
+
+    map.on("mousedown", layerId, (e) => {
+      e.preventDefault();
+
+      const currentFeature = JSON.parse(JSON.stringify(displayFeature));
+
+      const center = turf.center(currentFeature).geometry.coordinates;
+      const centerLng = center[0];
+      const centerLat = center[1];
+
+      const clickOffsetLng = e.lngLat.lng - centerLng;
+      const clickOffsetLat = e.lngLat.lat - centerLat;
+
+      draggedCountryRef.current = {
+        countryId: country.id,
+        copyId,
+        layerId,
+        sourceId,
+        originalFeature: currentFeature,
+        latestFeature: null,
+        clickOffsetLng,
+        clickOffsetLat,
+        updateDisplayFeature: (newFeature) => {
+          displayFeature = newFeature;
+        },
+      };
+
+      map.dragPan.disable();
+      console.log("started dragging", country.name);
     });
 
     setResults([]);
@@ -326,7 +353,6 @@ export default function Home() {
               top: "20px",
               left: "20px",
               zIndex: 10,
-              background: "white",
             }}
           >
             <input
@@ -338,29 +364,58 @@ export default function Home() {
                 setQuery(value);
                 searchPlaces(value, places, setResults);
               }}
+              style={{
+                width: "280px",
+                padding: "12px 14px",
+                borderRadius: "12px",
+                border: "1px solid #ddd",
+                outline: "none",
+                fontSize: "15px",
+                boxShadow: "0 4px 16px rgba(0,0,0,0.18)",
+              }}
             />
           </form>
-          <ul
-            style={{
-              position: "absolute",
-              top: "45px",
-              left: "20px",
-              zIndex: 10,
-              background: "white",
-            }}
-          >
-            {results.map((result) => (
-              <li key={result.id}>
-                <button
-                  onClick={() => {
-                    DisplayCountry(result);
-                  }}
-                >
-                  {result.name}
-                </button>
-              </li>
-            ))}
-          </ul>
+
+          {results.length > 0 && (
+            <ul
+              style={{
+                position: "absolute",
+                top: "70px",
+                left: "20px",
+                zIndex: 10,
+                width: "280px",
+                background: "white",
+                borderRadius: "12px",
+                padding: "6px",
+                margin: 0,
+                listStyle: "none",
+                boxShadow: "0 4px 16px rgba(0,0,0,0.18)",
+                border: "1px solid #eee",
+              }}
+            >
+              {results.map((result) => (
+                <li key={result.id}>
+                  <button
+                    onClick={() => {
+                      DisplayCountry(result);
+                    }}
+                    style={{
+                      width: "100%",
+                      padding: "10px 12px",
+                      border: "none",
+                      background: "white",
+                      textAlign: "left",
+                      borderRadius: "8px",
+                      cursor: "pointer",
+                      fontSize: "14px",
+                    }}
+                  >
+                    {result.name}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
       {colorMenu.open && (
