@@ -75,10 +75,12 @@ export default function Home() {
   const mapContainer = useRef(null);
   const mapRef = useRef(null);
   const [countriesGeoJson, setCountriesGeoJson] = useState(null);
+  const [regionsGeoJson, setRegionsGeoJson] = useState(null);
 
   const [places, setPlaces] = useState([]);
 
   const [selectedCountries, setSelectedCountries] = useState([]);
+  const [selectedRegions, setSelectedRegions] = useState([]);
 
   const draggedCountryRef = useRef(null);
 
@@ -100,20 +102,22 @@ export default function Home() {
 
     mapRef.current = map;
 
-    fetch("/data/countries.geojson")
-      .then((res) => res.json())
-      .then((data) => {
-        setCountriesGeoJson(data);
+    Promise.all([
+      fetch("/data/countries.geojson").then((res) => res.json()),
+      fetch("/data/region-index.json").then((res) => res.json()),
+    ]).then(([countriesData, regionIndex]) => {
+      setCountriesGeoJson(countriesData);
 
-        const generatedPlaces = data.features.map((feature) => ({
-          id: feature.properties.adm0_a3,
-          name: feature.properties.admin,
-          type: "Country",
-          aliases: [],
-        }));
+      const countryPlaces = countriesData.features.map((feature) => ({
+        id: feature.properties.adm0_a3,
+        name: feature.properties.admin,
+        type: "Country",
+        country: feature.properties.admin,
+        aliases: [],
+      }));
 
-        setPlaces(generatedPlaces);
-      });
+      setPlaces([...countryPlaces, ...regionIndex]);
+    });
 
     map.on("mousemove", (e) => {
       if (!draggedCountryRef.current) return;
@@ -185,13 +189,20 @@ export default function Home() {
     };
   }, []);
 
-  const DisplayCountry = (country) => {
+  const DisplayCountry = async (country) => {
     const map = mapRef.current;
     if (!map || !countriesGeoJson) return;
 
-    const countryFeature = countriesGeoJson.features.find(
-      (feature) => feature.properties.adm0_a3 === country.id,
-    );
+    let countryFeature;
+
+    if (country.type === "Country") {
+      countryFeature = countriesGeoJson.features.find(
+        (feature) => feature.properties.adm0_a3 === country.id,
+      );
+    } else {
+      const res = await fetch(country.file);
+      countryFeature = await res.json();
+    }
 
     if (!countryFeature) {
       console.log("Not found:", country.name);
@@ -254,6 +265,7 @@ export default function Home() {
     });
 
     map.on("contextmenu", layerId, (e) => {
+      console.log("adslkjfldsakfjlkdsajfkdajflkj");
       e.preventDefault();
 
       if (map.getLayer(`${layerId}-outline`))
@@ -269,6 +281,7 @@ export default function Home() {
     });
 
     map.on("mousedown", layerId, (e) => {
+      if (e.originalEvent.button !== 0) return;
       e.preventDefault();
 
       const currentFeature = JSON.parse(JSON.stringify(displayFeature));
@@ -299,6 +312,20 @@ export default function Home() {
     });
 
     setResults([]);
+
+    const bbox = turf.bbox(countryFeature);
+
+    map.fitBounds(
+      [
+        [bbox[0], bbox[1]],
+        [bbox[2], bbox[3]],
+      ],
+      {
+        padding: 80,
+        duration: 1000,
+        maxZoom: 4,
+      },
+    );
   };
 
   function clearAllCountries() {
@@ -307,9 +334,11 @@ export default function Home() {
     if (!map || !countriesGeoJson) return;
 
     for (const country of selectedCountries) {
-      const sourceId = `country-source-${country.id}`;
-      const layerId = `country-fill-${country.id}`;
+      const sourceId = `country-source-${country.copyId}`;
+      const layerId = `country-fill-${country.copyId}`;
 
+      if (map.getLayer(`${layerId}-outline`))
+        map.removeLayer(`${layerId}-outline`);
       if (map.getLayer(layerId)) {
         map.removeLayer(layerId);
         map.removeSource(sourceId);
@@ -345,72 +374,99 @@ export default function Home() {
             height: "100%",
           }}
         />
-        <div ref={searchBoxRef}>
-          <form
-            onSubmit={(e) => e.preventDefault()}
-            style={{
-              position: "absolute",
-              top: "20px",
-              left: "20px",
-              zIndex: 10,
-            }}
-          >
-            <input
-              type="text"
-              value={query}
-              placeholder="Search country/region..."
-              onChange={(e) => {
-                const value = e.target.value;
-                setQuery(value);
-                searchPlaces(value, places, setResults);
-              }}
+        <div
+          ref={searchBoxRef}
+          style={{
+            position: "absolute",
+            top: "20px",
+            left: "20px",
+            zIndex: 10,
+            width: "320px",
+            fontFamily: "Inter, Arial, sans-serif",
+          }}
+        >
+          <form onSubmit={(e) => e.preventDefault()}>
+            <div
               style={{
-                width: "280px",
-                padding: "12px 14px",
-                borderRadius: "12px",
-                border: "1px solid #ddd",
-                outline: "none",
-                fontSize: "15px",
-                boxShadow: "0 4px 16px rgba(0,0,0,0.18)",
+                display: "flex",
+                alignItems: "center",
+                gap: "10px",
+                background: "#ffffff",
+                border: "1.5px solid #444",
+                borderRadius: "14px",
+                padding: "11px 14px",
+                boxShadow: "0 6px 18px rgba(0,0,0,0.15)",
               }}
-            />
+            >
+              <span style={{ fontSize: "18px" }}>🧭</span>
+
+              <input
+                type="text"
+                value={query}
+                placeholder="Search country/region..."
+                onChange={(e) => {
+                  const value = e.target.value;
+                  setQuery(value);
+                  searchPlaces(value, places, setResults);
+                }}
+                style={{
+                  width: "100%",
+                  border: "none",
+                  outline: "none",
+                  background: "transparent",
+                  fontSize: "15px",
+                  color: "#222",
+                  fontWeight: "500",
+                }}
+              />
+            </div>
           </form>
 
           {results.length > 0 && (
             <ul
               style={{
-                position: "absolute",
-                top: "70px",
-                left: "20px",
-                zIndex: 10,
-                width: "280px",
-                background: "white",
-                borderRadius: "12px",
+                width: "100%",
+                background: "#ffffff",
+                border: "1.5px solid #444",
+                borderRadius: "14px",
                 padding: "6px",
-                margin: 0,
+                margin: "8px",
                 listStyle: "none",
-                boxShadow: "0 4px 16px rgba(0,0,0,0.18)",
-                border: "1px solid #eee",
+                boxShadow: "0 8px 20px rgba(0,0,0,0.15)",
+                maxHeight: "320px",
+                overflowY: "auto",
               }}
             >
               {results.map((result) => (
                 <li key={result.id}>
                   <button
-                    onClick={() => {
-                      DisplayCountry(result);
-                    }}
+                    onClick={() => DisplayCountry(result)}
                     style={{
                       width: "100%",
                       padding: "10px 12px",
                       border: "none",
-                      background: "white",
+                      background: "transparent",
                       textAlign: "left",
-                      borderRadius: "8px",
+                      borderRadius: "10px",
                       cursor: "pointer",
-                      fontSize: "14px",
+                      color: "#222",
+                      transition: "background 0.15s ease",
                     }}
                   >
-                    {result.name}
+                    <div>
+                      <div>{result.name}</div>
+                      <div
+                        style={{
+                          fontSize: "12px",
+                          opacity: 0.65,
+                          marginTop: "2px",
+                          fontWeight: "500",
+                        }}
+                      >
+                        {result.type}
+                        {result.country ? ` · ${result.country}` : ""}
+                      </div>
+                    </div>
                   </button>
                 </li>
               ))}
