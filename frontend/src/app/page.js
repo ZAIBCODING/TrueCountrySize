@@ -444,7 +444,8 @@ export default function Home() {
                     style={{
                       width: "100%",
                       padding: "10px 12px",
-                      border: "none",
+                      borderTop: "1px solid #e2e8f0",
+                      borderBottom: "1px solid #e2e8f0",
                       background: "transparent",
                       textAlign: "left",
                       borderRadius: "10px",
