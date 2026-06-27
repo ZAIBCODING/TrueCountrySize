@@ -378,7 +378,7 @@ export default function Home() {
           ref={searchBoxRef}
           style={{
             position: "absolute",
-            top: "20px",
+            top: "70px",
             left: "20px",
             zIndex: 10,
             width: "320px",
@@ -391,14 +391,15 @@ export default function Home() {
                 display: "flex",
                 alignItems: "center",
                 gap: "10px",
-                background: "#ffffff",
-                border: "1.5px solid #444",
+                background: "rgba(255,255,255,0.95)",
+                border: "1px solid rgba(0,0,0,0.18)",
                 borderRadius: "14px",
-                padding: "11px 14px",
-                boxShadow: "0 6px 18px rgba(0,0,0,0.15)",
+                padding: "10px 14px",
+                boxShadow: "0 8px 24px rgba(0,0,0,0.18)",
+                backdropFilter: "blur(8px)",
               }}
             >
-              <span style={{ fontSize: "18px" }}>🧭</span>
+              <span style={{ fontSize: "15px", color: "#555" }}>⌕</span>
 
               <input
                 type="text"
