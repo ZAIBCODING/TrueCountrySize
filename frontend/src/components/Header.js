@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 export default function Header() {
   const [headerVisible, setHeaderVisible] = useState(true);
@@ -66,7 +67,7 @@ export default function Header() {
             </div>
 
             <a
-              href="/"
+              href="/about"
               className="font-semibold text-gray-800 hover:text-green-600"
             >
               About
