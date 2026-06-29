@@ -31,7 +31,7 @@ export default function Header() {
               </button>
 
               <div className="absolute left-1/2 hidden w-72 -translate-x-1/2 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl group-hover:block">
-                <a href="/" className="block px-5 py-4 hover:bg-gray-50">
+                <a href="/economy" className="block px-5 py-4 hover:bg-gray-50">
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
                     Economy
                     <p className="text-sm text-gray-500">
@@ -41,7 +41,7 @@ export default function Header() {
                 </a>
 
                 <a
-                  href="/"
+                  href="/geography"
                   className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
                 >
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
@@ -53,7 +53,7 @@ export default function Header() {
                 </a>
 
                 <a
-                  href="/"
+                  href="/general"
                   className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
                 >
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
@@ -85,7 +85,7 @@ export default function Header() {
       {!headerVisible && (
         <button
           onClick={() => setHeaderVisible(true)}
-          className="fixed top-2 right-6 z-50 rounded-full border border-gray-300 bg-white/90 px-3 py-1 text-sm shadow-md hover:bg-gray-100"
+          className="fixed top-2 right-12 z-50 rounded-full border border-gray-300 bg-white/90 px-3 py-1 text-sm shadow-md hover:bg-gray-100"
         >
           ↓
         </button>
