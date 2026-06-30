@@ -13,8 +13,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "True Country Size",
-  description: "Compare the real size of countries and regions.",
+  title: "TrueCountrySize",
+  description:
+    "Compare the real size of countries and regions with maps, and compare geography, economy, population, GDP, and more.",
+  openGraph: {
+    title: "TrueCountrySize",
+    description:
+      "Compare the real size of countries and regions with maps, geography, economy, population, GDP, and more.",
+    url: "https://truecountrysize.ca",
+    siteName: "TrueCountrySize",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
