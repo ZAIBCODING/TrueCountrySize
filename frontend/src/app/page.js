@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Fuse from "fuse.js";
-import * as d3 from "d3-geo";
 import * as turf from "@turf/turf";
 
 const countryColors = [
