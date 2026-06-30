@@ -16,6 +16,9 @@ export const metadata = {
   title: "TrueCountrySize",
   description:
     "Compare the real size of countries and regions with maps, and compare geography, economy, population, GDP, and more.",
+  icons: {
+    icon: "/icon.png",
+  },
   openGraph: {
     title: "TrueCountrySize",
     description:
