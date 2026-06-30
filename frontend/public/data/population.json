@@ -1,0 +1,1406 @@
+[
+  {
+    "country": "India",
+    "population": {
+      "2026": 1476625576
+    }
+  },
+  {
+    "country": "China",
+    "population": {
+      "2026": 1412914089
+    }
+  },
+  {
+    "country": "United States",
+    "population": {
+      "2026": 349035494
+    }
+  },
+  {
+    "country": "Indonesia",
+    "population": {
+      "2026": 287886782
+    }
+  },
+  {
+    "country": "Pakistan",
+    "population": {
+      "2026": 259299791
+    }
+  },
+  {
+    "country": "Nigeria",
+    "population": {
+      "2026": 242431832
+    }
+  },
+  {
+    "country": "Brazil",
+    "population": {
+      "2026": 213562666
+    }
+  },
+  {
+    "country": "Bangladesh",
+    "population": {
+      "2026": 177818044
+    }
+  },
+  {
+    "country": "Russia",
+    "population": {
+      "2026": 143394458
+    }
+  },
+  {
+    "country": "Ethiopia",
+    "population": {
+      "2026": 138902185
+    }
+  },
+  {
+    "country": "Mexico",
+    "population": {
+      "2026": 132997658
+    }
+  },
+  {
+    "country": "Japan",
+    "population": {
+      "2026": 122427731
+    }
+  },
+  {
+    "country": "Egypt",
+    "population": {
+      "2026": 120101175
+    }
+  },
+  {
+    "country": "Philippines",
+    "population": {
+      "2026": 117724471
+    }
+  },
+  {
+    "country": "DR Congo",
+    "population": {
+      "2026": 116452162
+    }
+  },
+  {
+    "country": "Vietnam",
+    "population": {
+      "2026": 102177431
+    }
+  },
+  {
+    "country": "Iran",
+    "population": {
+      "2026": 93168497
+    }
+  },
+  {
+    "country": "Turkey",
+    "population": {
+      "2026": 87926082
+    }
+  },
+  {
+    "country": "Germany",
+    "population": {
+      "2026": 83644258
+    }
+  },
+  {
+    "country": "Tanzania",
+    "population": {
+      "2026": 72563780
+    }
+  },
+  {
+    "country": "Thailand",
+    "population": {
+      "2026": 71559614
+    }
+  },
+  {
+    "country": "United Kingdom",
+    "population": {
+      "2026": 69931528
+    }
+  },
+  {
+    "country": "France",
+    "population": {
+      "2026": 66746401
+    }
+  },
+  {
+    "country": "South Africa",
+    "population": {
+      "2026": 65453084
+    }
+  },
+  {
+    "country": "Italy",
+    "population": {
+      "2026": 58926166
+    }
+  },
+  {
+    "country": "Kenya",
+    "population": {
+      "2026": 58636412
+    }
+  },
+  {
+    "country": "Myanmar",
+    "population": {
+      "2026": 55184819
+    }
+  },
+  {
+    "country": "Colombia",
+    "population": {
+      "2026": 53936226
+    }
+  },
+  {
+    "country": "Sudan",
+    "population": {
+      "2026": 53282719
+    }
+  },
+  {
+    "country": "Uganda",
+    "population": {
+      "2026": 52761469
+    }
+  },
+  {
+    "country": "South Korea",
+    "population": {
+      "2026": 51600388
+    }
+  },
+  {
+    "country": "Algeria",
+    "population": {
+      "2026": 48028334
+    }
+  },
+  {
+    "country": "Iraq",
+    "population": {
+      "2026": 48007437
+    }
+  },
+  {
+    "country": "Spain",
+    "population": {
+      "2026": 47850793
+    }
+  },
+  {
+    "country": "Argentina",
+    "population": {
+      "2026": 46003734
+    }
+  },
+  {
+    "country": "Afghanistan",
+    "population": {
+      "2026": 45047069
+    }
+  },
+  {
+    "country": "Yemen",
+    "population": {
+      "2026": 42961653
+    }
+  },
+  {
+    "country": "Canada",
+    "population": {
+      "2026": 40467728
+    }
+  },
+  {
+    "country": "Angola",
+    "population": {
+      "2026": 40215179
+    }
+  },
+  {
+    "country": "Ukraine",
+    "population": {
+      "2026": 39535849
+    }
+  },
+  {
+    "country": "Morocco",
+    "population": {
+      "2026": 38762441
+    }
+  },
+  {
+    "country": "Poland",
+    "population": {
+      "2026": 37843188
+    }
+  },
+  {
+    "country": "Uzbekistan",
+    "population": {
+      "2026": 37724223
+    }
+  },
+  {
+    "country": "Mozambique",
+    "population": {
+      "2026": 36639851
+    }
+  },
+  {
+    "country": "Malaysia",
+    "population": {
+      "2026": 36385115
+    }
+  },
+  {
+    "country": "Ghana",
+    "population": {
+      "2026": 35697557
+    }
+  },
+  {
+    "country": "Saudi Arabia",
+    "population": {
+      "2026": 35165787
+    }
+  },
+  {
+    "country": "Peru",
+    "population": {
+      "2026": 34922148
+    }
+  },
+  {
+    "country": "Madagascar",
+    "population": {
+      "2026": 33522052
+    }
+  },
+  {
+    "country": "Côte d'Ivoire",
+    "population": {
+      "2026": 33494346
+    }
+  },
+  {
+    "country": "Cameroon",
+    "population": {
+      "2026": 30640817
+    }
+  },
+  {
+    "country": "Nepal",
+    "population": {
+      "2026": 29629410
+    }
+  },
+  {
+    "country": "Niger",
+    "population": {
+      "2026": 28814878
+    }
+  },
+  {
+    "country": "Venezuela",
+    "population": {
+      "2026": 28633711
+    }
+  },
+  {
+    "country": "Australia",
+    "population": {
+      "2026": 27227096
+    }
+  },
+  {
+    "country": "North Korea",
+    "population": {
+      "2026": 26633691
+    }
+  },
+  {
+    "country": "Syria",
+    "population": {
+      "2026": 26472497
+    }
+  },
+  {
+    "country": "Mali",
+    "population": {
+      "2026": 25932275
+    }
+  },
+  {
+    "country": "Burkina Faso",
+    "population": {
+      "2026": 24601700
+    }
+  },
+  {
+    "country": "Sri Lanka",
+    "population": {
+      "2026": 23348315
+    }
+  },
+  {
+    "country": "Taiwan",
+    "population": {
+      "2026": 23011292
+    }
+  },
+  {
+    "country": "Malawi",
+    "population": {
+      "2026": 22785535
+    }
+  },
+  {
+    "country": "Zambia",
+    "population": {
+      "2026": 22521915
+    }
+  },
+  {
+    "country": "Chad",
+    "population": {
+      "2026": 21560380
+    }
+  },
+  {
+    "country": "Kazakhstan",
+    "population": {
+      "2026": 21083626
+    }
+  },
+  {
+    "country": "Somalia",
+    "population": {
+      "2026": 20305907
+    }
+  },
+  {
+    "country": "Chile",
+    "population": {
+      "2026": 19945850
+    }
+  },
+  {
+    "country": "Senegal",
+    "population": {
+      "2026": 19366548
+    }
+  },
+  {
+    "country": "Guatemala",
+    "population": {
+      "2026": 18967978
+    }
+  },
+  {
+    "country": "Romania",
+    "population": {
+      "2026": 18800605
+    }
+  },
+  {
+    "country": "Netherlands",
+    "population": {
+      "2026": 18448775
+    }
+  },
+  {
+    "country": "Ecuador",
+    "population": {
+      "2026": 18444506
+    }
+  },
+  {
+    "country": "Cambodia",
+    "population": {
+      "2026": 18051219
+    }
+  },
+  {
+    "country": "Zimbabwe",
+    "population": {
+      "2026": 17273580
+    }
+  },
+  {
+    "country": "Guinea",
+    "population": {
+      "2026": 15441993
+    }
+  },
+  {
+    "country": "Benin",
+    "population": {
+      "2026": 15170419
+    }
+  },
+  {
+    "country": "Rwanda",
+    "population": {
+      "2026": 14889693
+    }
+  },
+  {
+    "country": "Burundi",
+    "population": {
+      "2026": 14729157
+    }
+  },
+  {
+    "country": "Bolivia",
+    "population": {
+      "2026": 12749291
+    }
+  },
+  {
+    "country": "South Sudan",
+    "population": {
+      "2026": 12436037
+    }
+  },
+  {
+    "country": "Tunisia",
+    "population": {
+      "2026": 12415138
+    }
+  },
+  {
+    "country": "Haiti",
+    "population": {
+      "2026": 12037506
+    }
+  },
+  {
+    "country": "Belgium",
+    "population": {
+      "2026": 11774642
+    }
+  },
+  {
+    "country": "Dominican Republic",
+    "population": {
+      "2026": 11609500
+    }
+  },
+  {
+    "country": "Jordan",
+    "population": {
+      "2026": 11589532
+    }
+  },
+  {
+    "country": "United Arab Emirates",
+    "population": {
+      "2026": 11574682
+    }
+  },
+  {
+    "country": "Honduras",
+    "population": {
+      "2026": 11184760
+    }
+  },
+  {
+    "country": "Tajikistan",
+    "population": {
+      "2026": 10978599
+    }
+  },
+  {
+    "country": "Papua New Guinea",
+    "population": {
+      "2026": 10947848
+    }
+  },
+  {
+    "country": "Cuba",
+    "population": {
+      "2026": 10892659
+    }
+  },
+  {
+    "country": "Sweden",
+    "population": {
+      "2026": 10701047
+    }
+  },
+  {
+    "country": "Czech Republic (Czechia)",
+    "population": {
+      "2026": 10527781
+    }
+  },
+  {
+    "country": "Azerbaijan",
+    "population": {
+      "2026": 10454855
+    }
+  },
+  {
+    "country": "Portugal",
+    "population": {
+      "2026": 10395362
+    }
+  },
+  {
+    "country": "Togo",
+    "population": {
+      "2026": 9930918
+    }
+  },
+  {
+    "country": "Greece",
+    "population": {
+      "2026": 9897115
+    }
+  },
+  {
+    "country": "Israel",
+    "population": {
+      "2026": 9647689
+    }
+  },
+  {
+    "country": "Hungary",
+    "population": {
+      "2026": 9585818
+    }
+  },
+  {
+    "country": "Austria",
+    "population": {
+      "2026": 9107266
+    }
+  },
+  {
+    "country": "Switzerland",
+    "population": {
+      "2026": 9007798
+    }
+  },
+  {
+    "country": "Sierra Leone",
+    "population": {
+      "2026": 8996745
+    }
+  },
+  {
+    "country": "Belarus",
+    "population": {
+      "2026": 8937018
+    }
+  },
+  {
+    "country": "Laos",
+    "population": {
+      "2026": 7974017
+    }
+  },
+  {
+    "country": "Turkmenistan",
+    "population": {
+      "2026": 7736632
+    }
+  },
+  {
+    "country": "Libya",
+    "population": {
+      "2026": 7539851
+    }
+  },
+  {
+    "country": "Kyrgyzstan",
+    "population": {
+      "2026": 7400465
+    }
+  },
+  {
+    "country": "Hong Kong",
+    "population": {
+      "2026": 7378602
+    }
+  },
+  {
+    "country": "Nicaragua",
+    "population": {
+      "2026": 7097329
+    }
+  },
+  {
+    "country": "Paraguay",
+    "population": {
+      "2026": 7095279
+    }
+  },
+  {
+    "country": "Bulgaria",
+    "population": {
+      "2026": 6667659
+    }
+  },
+  {
+    "country": "Serbia",
+    "population": {
+      "2026": 6641964
+    }
+  },
+  {
+    "country": "Congo",
+    "population": {
+      "2026": 6637785
+    }
+  },
+  {
+    "country": "El Salvador",
+    "population": {
+      "2026": 6391253
+    }
+  },
+  {
+    "country": "Denmark",
+    "population": {
+      "2026": 6023520
+    }
+  },
+  {
+    "country": "Singapore",
+    "population": {
+      "2026": 5905748
+    }
+  },
+  {
+    "country": "Lebanon",
+    "population": {
+      "2026": 5897467
+    }
+  },
+  {
+    "country": "Liberia",
+    "population": {
+      "2026": 5853949
+    }
+  },
+  {
+    "country": "Central African Republic",
+    "population": {
+      "2026": 5698984
+    }
+  },
+  {
+    "country": "State of Palestine",
+    "population": {
+      "2026": 5692790
+    }
+  },
+  {
+    "country": "Oman",
+    "population": {
+      "2026": 5671458
+    }
+  },
+  {
+    "country": "Norway",
+    "population": {
+      "2026": 5652989
+    }
+  },
+  {
+    "country": "Finland",
+    "population": {
+      "2026": 5621739
+    }
+  },
+  {
+    "country": "Mauritania",
+    "population": {
+      "2026": 5461319
+    }
+  },
+  {
+    "country": "Slovakia",
+    "population": {
+      "2026": 5451342
+    }
+  },
+  {
+    "country": "Ireland",
+    "population": {
+      "2026": 5356950
+    }
+  },
+  {
+    "country": "New Zealand",
+    "population": {
+      "2026": 5287479
+    }
+  },
+  {
+    "country": "Costa Rica",
+    "population": {
+      "2026": 5174789
+    }
+  },
+  {
+    "country": "Kuwait",
+    "population": {
+      "2026": 5102773
+    }
+  },
+  {
+    "country": "Panama",
+    "population": {
+      "2026": 4625718
+    }
+  },
+  {
+    "country": "Croatia",
+    "population": {
+      "2026": 3822345
+    }
+  },
+  {
+    "country": "Georgia",
+    "population": {
+      "2026": 3804642
+    }
+  },
+  {
+    "country": "Eritrea",
+    "population": {
+      "2026": 3682669
+    }
+  },
+  {
+    "country": "Mongolia",
+    "population": {
+      "2026": 3556798
+    }
+  },
+  {
+    "country": "Uruguay",
+    "population": {
+      "2026": 3382537
+    }
+  },
+  {
+    "country": "Puerto Rico",
+    "population": {
+      "2026": 3222688
+    }
+  },
+  {
+    "country": "Qatar",
+    "population": {
+      "2026": 3173559
+    }
+  },
+  {
+    "country": "Namibia",
+    "population": {
+      "2026": 3153246
+    }
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "population": {
+      "2026": 3114242
+    }
+  },
+  {
+    "country": "Moldova",
+    "population": {
+      "2026": 2961253
+    }
+  },
+  {
+    "country": "Armenia",
+    "population": {
+      "2026": 2930915
+    }
+  },
+  {
+    "country": "Gambia",
+    "population": {
+      "2026": 2884079
+    }
+  },
+  {
+    "country": "Jamaica",
+    "population": {
+      "2026": 2833403
+    }
+  },
+  {
+    "country": "Lithuania",
+    "population": {
+      "2026": 2797338
+    }
+  },
+  {
+    "country": "Albania",
+    "population": {
+      "2026": 2751025
+    }
+  },
+  {
+    "country": "Gabon",
+    "population": {
+      "2026": 2647399
+    }
+  },
+  {
+    "country": "Botswana",
+    "population": {
+      "2026": 2603388
+    }
+  },
+  {
+    "country": "Lesotho",
+    "population": {
+      "2026": 2389336
+    }
+  },
+  {
+    "country": "Guinea-Bissau",
+    "population": {
+      "2026": 2297808
+    }
+  },
+  {
+    "country": "Slovenia",
+    "population": {
+      "2026": 2114573
+    }
+  },
+  {
+    "country": "Equatorial Guinea",
+    "population": {
+      "2026": 1984468
+    }
+  },
+  {
+    "country": "Latvia",
+    "population": {
+      "2026": 1835935
+    }
+  },
+  {
+    "country": "North Macedonia",
+    "population": {
+      "2026": 1804063
+    }
+  },
+  {
+    "country": "Bahrain",
+    "population": {
+      "2026": 1675572
+    }
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "population": {
+      "2026": 1513268
+    }
+  },
+  {
+    "country": "Timor-Leste",
+    "population": {
+      "2026": 1436923
+    }
+  },
+  {
+    "country": "Cyprus",
+    "population": {
+      "2026": 1382334
+    }
+  },
+  {
+    "country": "Estonia",
+    "population": {
+      "2026": 1331062
+    }
+  },
+  {
+    "country": "Eswatini",
+    "population": {
+      "2026": 1269859
+    }
+  },
+  {
+    "country": "Mauritius",
+    "population": {
+      "2026": 1265059
+    }
+  },
+  {
+    "country": "Djibouti",
+    "population": {
+      "2026": 1199459
+    }
+  },
+  {
+    "country": "Fiji",
+    "population": {
+      "2026": 937282
+    }
+  },
+  {
+    "country": "Comoros",
+    "population": {
+      "2026": 899010
+    }
+  },
+  {
+    "country": "Réunion",
+    "population": {
+      "2026": 886298
+    }
+  },
+  {
+    "country": "Solomon Islands",
+    "population": {
+      "2026": 858288
+    }
+  },
+  {
+    "country": "Guyana",
+    "population": {
+      "2026": 840890
+    }
+  },
+  {
+    "country": "Bhutan",
+    "population": {
+      "2026": 802214
+    }
+  },
+  {
+    "country": "Macao",
+    "population": {
+      "2026": 723188
+    }
+  },
+  {
+    "country": "Luxembourg",
+    "population": {
+      "2026": 687448
+    }
+  },
+  {
+    "country": "Suriname",
+    "population": {
+      "2026": 645256
+    }
+  },
+  {
+    "country": "Montenegro",
+    "population": {
+      "2026": 626233
+    }
+  },
+  {
+    "country": "Western Sahara",
+    "population": {
+      "2026": 610813
+    }
+  },
+  {
+    "country": "Malta",
+    "population": {
+      "2026": 549011
+    }
+  },
+  {
+    "country": "Maldives",
+    "population": {
+      "2026": 531517
+    }
+  },
+  {
+    "country": "Cabo Verde",
+    "population": {
+      "2026": 529630
+    }
+  },
+  {
+    "country": "Brunei",
+    "population": {
+      "2026": 469775
+    }
+  },
+  {
+    "country": "Belize",
+    "population": {
+      "2026": 428644
+    }
+  },
+  {
+    "country": "Bahamas",
+    "population": {
+      "2026": 404628
+    }
+  },
+  {
+    "country": "Iceland",
+    "population": {
+      "2026": 402329
+    }
+  },
+  {
+    "country": "Guadeloupe",
+    "population": {
+      "2026": 372453
+    }
+  },
+  {
+    "country": "Mayotte",
+    "population": {
+      "2026": 347536
+    }
+  },
+  {
+    "country": "Vanuatu",
+    "population": {
+      "2026": 342564
+    }
+  },
+  {
+    "country": "Martinique",
+    "population": {
+      "2026": 337711
+    }
+  },
+  {
+    "country": "French Guiana",
+    "population": {
+      "2026": 318872
+    }
+  },
+  {
+    "country": "New Caledonia",
+    "population": {
+      "2026": 297892
+    }
+  },
+  {
+    "country": "French Polynesia",
+    "population": {
+      "2026": 283076
+    }
+  },
+  {
+    "country": "Barbados",
+    "population": {
+      "2026": 282724
+    }
+  },
+  {
+    "country": "Sao Tome & Principe",
+    "population": {
+      "2026": 244994
+    }
+  },
+  {
+    "country": "Samoa",
+    "population": {
+      "2026": 220528
+    }
+  },
+  {
+    "country": "Curaçao",
+    "population": {
+      "2026": 185440
+    }
+  },
+  {
+    "country": "Saint Lucia",
+    "population": {
+      "2026": 180488
+    }
+  },
+  {
+    "country": "Guam",
+    "population": {
+      "2026": 170185
+    }
+  },
+  {
+    "country": "Kiribati",
+    "population": {
+      "2026": 138445
+    }
+  },
+  {
+    "country": "Seychelles",
+    "population": {
+      "2026": 134959
+    }
+  },
+  {
+    "country": "Grenada",
+    "population": {
+      "2026": 117362
+    }
+  },
+  {
+    "country": "Micronesia",
+    "population": {
+      "2026": 114183
+    }
+  },
+  {
+    "country": "Aruba",
+    "population": {
+      "2026": 108164
+    }
+  },
+  {
+    "country": "Tonga",
+    "population": {
+      "2026": 103291
+    }
+  },
+  {
+    "country": "St. Vincent & Grenadines",
+    "population": {
+      "2026": 99245
+    }
+  },
+  {
+    "country": "Antigua and Barbuda",
+    "population": {
+      "2026": 94626
+    }
+  },
+  {
+    "country": "Isle of Man",
+    "population": {
+      "2026": 84055
+    }
+  },
+  {
+    "country": "Andorra",
+    "population": {
+      "2026": 83753
+    }
+  },
+  {
+    "country": "U.S. Virgin Islands",
+    "population": {
+      "2026": 83400
+    }
+  },
+  {
+    "country": "Cayman Islands",
+    "population": {
+      "2026": 77196
+    }
+  },
+  {
+    "country": "Dominica",
+    "population": {
+      "2026": 65511
+    }
+  },
+  {
+    "country": "Bermuda",
+    "population": {
+      "2026": 64459
+    }
+  },
+  {
+    "country": "Faeroe Islands",
+    "population": {
+      "2026": 56526
+    }
+  },
+  {
+    "country": "Greenland",
+    "population": {
+      "2026": 55629
+    }
+  },
+  {
+    "country": "Turks and Caicos",
+    "population": {
+      "2026": 47148
+    }
+  },
+  {
+    "country": "Saint Kitts & Nevis",
+    "population": {
+      "2026": 46992
+    }
+  },
+  {
+    "country": "American Samoa",
+    "population": {
+      "2026": 45319
+    }
+  },
+  {
+    "country": "Sint Maarten",
+    "population": {
+      "2026": 44447
+    }
+  },
+  {
+    "country": "Northern Mariana Islands",
+    "population": {
+      "2026": 42914
+    }
+  },
+  {
+    "country": "Gibraltar",
+    "population": {
+      "2026": 40867
+    }
+  },
+  {
+    "country": "Liechtenstein",
+    "population": {
+      "2026": 40368
+    }
+  },
+  {
+    "country": "British Virgin Islands",
+    "population": {
+      "2026": 39936
+    }
+  },
+  {
+    "country": "Monaco",
+    "population": {
+      "2026": 38087
+    }
+  },
+  {
+    "country": "Marshall Islands",
+    "population": {
+      "2026": 35075
+    }
+  },
+  {
+    "country": "San Marino",
+    "population": {
+      "2026": 33605
+    }
+  },
+  {
+    "country": "Caribbean Netherlands",
+    "population": {
+      "2026": 31913
+    }
+  },
+  {
+    "country": "Saint Martin",
+    "population": {
+      "2026": 23898
+    }
+  },
+  {
+    "country": "Palau",
+    "population": {
+      "2026": 17614
+    }
+  },
+  {
+    "country": "Anguilla",
+    "population": {
+      "2026": 14817
+    }
+  },
+  {
+    "country": "Cook Islands",
+    "population": {
+      "2026": 12826
+    }
+  },
+  {
+    "country": "Nauru",
+    "population": {
+      "2026": 12101
+    }
+  },
+  {
+    "country": "Saint Barthelemy",
+    "population": {
+      "2026": 11550
+    }
+  },
+  {
+    "country": "Wallis & Futuna",
+    "population": {
+      "2026": 11113
+    }
+  },
+  {
+    "country": "Tuvalu",
+    "population": {
+      "2026": 9362
+    }
+  },
+  {
+    "country": "Saint Pierre & Miquelon",
+    "population": {
+      "2026": 5513
+    }
+  },
+  {
+    "country": "Saint Helena",
+    "population": {
+      "2026": 5147
+    }
+  },
+  {
+    "country": "Montserrat",
+    "population": {
+      "2026": 4328
+    }
+  },
+  {
+    "country": "Falkland Islands",
+    "population": {
+      "2026": 3465
+    }
+  },
+  {
+    "country": "Tokelau",
+    "population": {
+      "2026": 2691
+    }
+  },
+  {
+    "country": "Niue",
+    "population": {
+      "2026": 1822
+    }
+  },
+  {
+    "country": "Holy See",
+    "population": {
+      "2026": 506
+    }
+  }
+]

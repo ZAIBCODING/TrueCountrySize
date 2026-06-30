@@ -2,33 +2,18 @@ export default function GeneralInfo() {
   const generalPages = [
     {
       title: "Capital",
-      description: "Find the capital city of every country.",
+      description: "Explore the official capital city of every country.",
       href: "/general/capital",
     },
     {
       title: "Population",
-      description: "Compare the population of countries around the world.",
+      description: "Explore how many people live in each country.",
       href: "/general/population",
     },
     {
-      title: "Languages",
-      description: "Explore the official and widely spoken languages by country.",
-      href: "/general/languages",
-    },
-    {
-      title: "Currency",
-      description: "See what currency each country uses.",
-      href: "/general/currency",
-    },
-    {
-      title: "Government",
-      description: "Compare government types and political systems.",
-      href: "/general/government",
-    },
-    {
-      title: "Time Zones",
-      description: "Explore the time zones used in each country.",
-      href: "/general/time-zones",
+      title: "Population Density",
+      description: "Compare how crowded countries are by area.",
+      href: "/general/density",
     },
   ];
 
@@ -52,8 +37,8 @@ export default function GeneralInfo() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore capitals, population, languages, currencies, governments,
-            time zones, and other basic facts for countries around the world.
+            Explore capitals, population, and density for countries around the
+            world.
           </p>
         </div>
       </section>

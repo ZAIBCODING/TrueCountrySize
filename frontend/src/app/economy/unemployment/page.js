@@ -128,8 +128,7 @@ export default function UnemploymentPage() {
 
             <tbody>
               {sortedData.map((country, index) => {
-                const unemploymentValue =
-                  country.unemployment[selectedYear];
+                const unemploymentValue = country.unemployment[selectedYear];
 
                 return (
                   <tr

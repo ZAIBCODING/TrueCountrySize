@@ -52,8 +52,8 @@ export default function Economy() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore GDP, GDP per capita, inflation, trade, unemployment, and
-            other economic data for countries around the world.
+            Explore GDP, GDP per capita, inflation, trade, and unemployment for
+            countries around the world.
           </p>
         </div>
       </section>

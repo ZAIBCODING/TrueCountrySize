@@ -142,18 +142,10 @@ export default function About() {
             [
               "📈",
               "Economy",
-              "GDP, GDP per capita, trade, industries, and currency.",
+              "GDP, GDP per capita, imports/exports, inflation, and unemployment.",
             ],
-            [
-              "⛰️",
-              "Geography",
-              "Area, borders, coastline, terrain, climate, and density.",
-            ],
-            [
-              "🏛️",
-              "General Info",
-              "Capital, population, government, languages, and major facts.",
-            ],
+            ["⛰️", "Geography", "Area, borders, and coastline."],
+            ["🏛️", "General Info", "Capital, population, and density."],
           ].map(([icon, title, text]) => (
             <div key={title}>
               <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">

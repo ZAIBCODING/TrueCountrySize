@@ -1,0 +1,977 @@
+[
+  {
+    "country": "Afghanistan",
+    "borderLength": 5529,
+    "borderCount": 7
+  },
+  {
+    "country": "Albania",
+    "borderLength": 720,
+    "borderCount": 4
+  },
+  {
+    "country": "Algeria",
+    "borderLength": 6470,
+    "borderCount": 7
+  },
+  {
+    "country": "Andorra",
+    "borderLength": 120,
+    "borderCount": 2
+  },
+  {
+    "country": "Angola",
+    "borderLength": 5198,
+    "borderCount": 4
+  },
+  {
+    "country": "Antigua and Barbuda",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Argentina",
+    "borderLength": 9665,
+    "borderCount": 5
+  },
+  {
+    "country": "Armenia",
+    "borderLength": 1254,
+    "borderCount": 4
+  },
+  {
+    "country": "Australia",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Austria",
+    "borderLength": 2562,
+    "borderCount": 8
+  },
+  {
+    "country": "Azerbaijan",
+    "borderLength": 2013,
+    "borderCount": 5
+  },
+  {
+    "country": "Bahamas",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Bahrain",
+    "borderLength": 0.196,
+    "borderCount": 1
+  },
+  {
+    "country": "Bangladesh",
+    "borderLength": 4246,
+    "borderCount": 2
+  },
+  {
+    "country": "Barbados",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Belarus",
+    "borderLength": 2900,
+    "borderCount": 5
+  },
+  {
+    "country": "Belgium",
+    "borderLength": 1385,
+    "borderCount": 4
+  },
+  {
+    "country": "Belize",
+    "borderLength": 516,
+    "borderCount": 2
+  },
+  {
+    "country": "Benin",
+    "borderLength": 1989,
+    "borderCount": 4
+  },
+  {
+    "country": "Bhutan",
+    "borderLength": 1075,
+    "borderCount": 2
+  },
+  {
+    "country": "Bolivia",
+    "borderLength": 6743,
+    "borderCount": 5
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "borderLength": 1459,
+    "borderCount": 3
+  },
+  {
+    "country": "Botswana",
+    "borderLength": 4015,
+    "borderCount": 4
+  },
+  {
+    "country": "Brazil",
+    "borderLength": 14691,
+    "borderCount": 10
+  },
+  {
+    "country": "Brunei",
+    "borderLength": 381,
+    "borderCount": 1
+  },
+  {
+    "country": "Bulgaria",
+    "borderLength": 1808,
+    "borderCount": 5
+  },
+  {
+    "country": "Burkina Faso",
+    "borderLength": 3193,
+    "borderCount": 6
+  },
+  {
+    "country": "Burundi",
+    "borderLength": 974,
+    "borderCount": 3
+  },
+  {
+    "country": "Cabo Verde",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Cambodia",
+    "borderLength": 2572,
+    "borderCount": 3
+  },
+  {
+    "country": "Cameroon",
+    "borderLength": 4591,
+    "borderCount": 6
+  },
+  {
+    "country": "Canada",
+    "borderLength": 8894,
+    "borderCount": 2
+  },
+  {
+    "country": "Central African Republic",
+    "borderLength": 5213,
+    "borderCount": 6
+  },
+  {
+    "country": "Chad",
+    "borderLength": 5968,
+    "borderCount": 6
+  },
+  {
+    "country": "Chile",
+    "borderLength": 6171,
+    "borderCount": 3
+  },
+  {
+    "country": "China",
+    "borderLength": 22147,
+    "borderCount": 14
+  },
+  {
+    "country": "Colombia",
+    "borderLength": 6004,
+    "borderCount": 5
+  },
+  {
+    "country": "Comoros",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Costa Rica",
+    "borderLength": 639,
+    "borderCount": 2
+  },
+  {
+    "country": "Côte d'Ivoire",
+    "borderLength": 3110,
+    "borderCount": 5
+  },
+  {
+    "country": "Croatia",
+    "borderLength": 2197,
+    "borderCount": 5
+  },
+  {
+    "country": "Cuba",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Cyprus",
+    "borderLength": 152,
+    "borderCount": 1
+  },
+  {
+    "country": "Czechia",
+    "borderLength": 1881,
+    "borderCount": 4
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "borderLength": 10730,
+    "borderCount": 9
+  },
+  {
+    "country": "Denmark",
+    "borderLength": 68,
+    "borderCount": 1
+  },
+  {
+    "country": "Djibouti",
+    "borderLength": 528,
+    "borderCount": 3
+  },
+  {
+    "country": "Dominica",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Dominican Republic",
+    "borderLength": 360,
+    "borderCount": 1
+  },
+  {
+    "country": "Ecuador",
+    "borderLength": 2010,
+    "borderCount": 2
+  },
+  {
+    "country": "Egypt",
+    "borderLength": 2665,
+    "borderCount": 4
+  },
+  {
+    "country": "El Salvador",
+    "borderLength": 545,
+    "borderCount": 2
+  },
+  {
+    "country": "Equatorial Guinea",
+    "borderLength": 539,
+    "borderCount": 2
+  },
+  {
+    "country": "Eritrea",
+    "borderLength": 1626,
+    "borderCount": 3
+  },
+  {
+    "country": "Estonia",
+    "borderLength": 633,
+    "borderCount": 2
+  },
+  {
+    "country": "Eswatini",
+    "borderLength": 535,
+    "borderCount": 2
+  },
+  {
+    "country": "Ethiopia",
+    "borderLength": 5328,
+    "borderCount": 6
+  },
+  {
+    "country": "Fiji",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Finland",
+    "borderLength": 2690,
+    "borderCount": 3
+  },
+  {
+    "country": "France",
+    "borderLength": 4082,
+    "borderCount": 11
+  },
+  {
+    "country": "Gabon",
+    "borderLength": 2551,
+    "borderCount": 3
+  },
+  {
+    "country": "Gambia",
+    "borderLength": 740,
+    "borderCount": 1
+  },
+  {
+    "country": "Georgia",
+    "borderLength": 1814,
+    "borderCount": 4
+  },
+  {
+    "country": "Germany",
+    "borderLength": 3621,
+    "borderCount": 9
+  },
+  {
+    "country": "Ghana",
+    "borderLength": 2094,
+    "borderCount": 3
+  },
+  {
+    "country": "Greece",
+    "borderLength": 1228,
+    "borderCount": 4
+  },
+  {
+    "country": "Grenada",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Guatemala",
+    "borderLength": 1687,
+    "borderCount": 4
+  },
+  {
+    "country": "Guinea",
+    "borderLength": 3399,
+    "borderCount": 6
+  },
+  {
+    "country": "Guinea-Bissau",
+    "borderLength": 724,
+    "borderCount": 2
+  },
+  {
+    "country": "Guyana",
+    "borderLength": 2462,
+    "borderCount": 3
+  },
+  {
+    "country": "Haiti",
+    "borderLength": 360,
+    "borderCount": 1
+  },
+  {
+    "country": "Honduras",
+    "borderLength": 1520,
+    "borderCount": 3
+  },
+  {
+    "country": "Hungary",
+    "borderLength": 2171,
+    "borderCount": 7
+  },
+  {
+    "country": "Iceland",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "India",
+    "borderLength": 14209,
+    "borderCount": 7
+  },
+  {
+    "country": "Indonesia",
+    "borderLength": 2830,
+    "borderCount": 3
+  },
+  {
+    "country": "Iran",
+    "borderLength": 5440,
+    "borderCount": 7
+  },
+  {
+    "country": "Iraq",
+    "borderLength": 3650,
+    "borderCount": 6
+  },
+  {
+    "country": "Ireland",
+    "borderLength": 499,
+    "borderCount": 1
+  },
+  {
+    "country": "Israel",
+    "borderLength": 1017,
+    "borderCount": 5
+  },
+  {
+    "country": "Italy",
+    "borderLength": 1932,
+    "borderCount": 6
+  },
+  {
+    "country": "Jamaica",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Japan",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Jordan",
+    "borderLength": 1635,
+    "borderCount": 5
+  },
+  {
+    "country": "Kazakhstan",
+    "borderLength": 12012,
+    "borderCount": 5
+  },
+  {
+    "country": "Kenya",
+    "borderLength": 3477,
+    "borderCount": 5
+  },
+  {
+    "country": "Kiribati",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Kuwait",
+    "borderLength": 462,
+    "borderCount": 2
+  },
+  {
+    "country": "Kyrgyzstan",
+    "borderLength": 3878,
+    "borderCount": 4
+  },
+  {
+    "country": "Laos",
+    "borderLength": 5083,
+    "borderCount": 5
+  },
+  {
+    "country": "Latvia",
+    "borderLength": 1150,
+    "borderCount": 4
+  },
+  {
+    "country": "Lebanon",
+    "borderLength": 454,
+    "borderCount": 2
+  },
+  {
+    "country": "Lesotho",
+    "borderLength": 909,
+    "borderCount": 1
+  },
+  {
+    "country": "Liberia",
+    "borderLength": 1585,
+    "borderCount": 3
+  },
+  {
+    "country": "Libya",
+    "borderLength": 4348,
+    "borderCount": 6
+  },
+  {
+    "country": "Liechtenstein",
+    "borderLength": 76,
+    "borderCount": 2
+  },
+  {
+    "country": "Lithuania",
+    "borderLength": 1273,
+    "borderCount": 4
+  },
+  {
+    "country": "Luxembourg",
+    "borderLength": 359,
+    "borderCount": 3
+  },
+  {
+    "country": "Madagascar",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Malawi",
+    "borderLength": 2881,
+    "borderCount": 3
+  },
+  {
+    "country": "Malaysia",
+    "borderLength": 3147,
+    "borderCount": 3
+  },
+  {
+    "country": "Maldives",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Mali",
+    "borderLength": 7243,
+    "borderCount": 7
+  },
+  {
+    "country": "Malta",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Marshall Islands",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Mauritania",
+    "borderLength": 5074,
+    "borderCount": 4
+  },
+  {
+    "country": "Mauritius",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Mexico",
+    "borderLength": 4353,
+    "borderCount": 3
+  },
+  {
+    "country": "Micronesia",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Moldova",
+    "borderLength": 1389,
+    "borderCount": 2
+  },
+  {
+    "country": "Monaco",
+    "borderLength": 4.4,
+    "borderCount": 1
+  },
+  {
+    "country": "Mongolia",
+    "borderLength": 8220,
+    "borderCount": 2
+  },
+  {
+    "country": "Montenegro",
+    "borderLength": 625,
+    "borderCount": 5
+  },
+  {
+    "country": "Morocco",
+    "borderLength": 2018,
+    "borderCount": 3
+  },
+  {
+    "country": "Mozambique",
+    "borderLength": 4571,
+    "borderCount": 6
+  },
+  {
+    "country": "Myanmar",
+    "borderLength": 5876,
+    "borderCount": 5
+  },
+  {
+    "country": "Namibia",
+    "borderLength": 3936,
+    "borderCount": 4
+  },
+  {
+    "country": "Nauru",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Nepal",
+    "borderLength": 2926,
+    "borderCount": 2
+  },
+  {
+    "country": "Netherlands",
+    "borderLength": 1027,
+    "borderCount": 2
+  },
+  {
+    "country": "New Zealand",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Nicaragua",
+    "borderLength": 1231,
+    "borderCount": 2
+  },
+  {
+    "country": "Niger",
+    "borderLength": 5697,
+    "borderCount": 7
+  },
+  {
+    "country": "Nigeria",
+    "borderLength": 4047,
+    "borderCount": 4
+  },
+  {
+    "country": "North Korea",
+    "borderLength": 1673,
+    "borderCount": 3
+  },
+  {
+    "country": "North Macedonia",
+    "borderLength": 766,
+    "borderCount": 5
+  },
+  {
+    "country": "Norway",
+    "borderLength": 2551,
+    "borderCount": 3
+  },
+  {
+    "country": "Oman",
+    "borderLength": 1374,
+    "borderCount": 3
+  },
+  {
+    "country": "Pakistan",
+    "borderLength": 7545,
+    "borderCount": 4
+  },
+  {
+    "country": "Palau",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Panama",
+    "borderLength": 555,
+    "borderCount": 2
+  },
+  {
+    "country": "Papua New Guinea",
+    "borderLength": 820,
+    "borderCount": 1
+  },
+  {
+    "country": "Paraguay",
+    "borderLength": 3920,
+    "borderCount": 3
+  },
+  {
+    "country": "Peru",
+    "borderLength": 5536,
+    "borderCount": 5
+  },
+  {
+    "country": "Philippines",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Poland",
+    "borderLength": 2788,
+    "borderCount": 7
+  },
+  {
+    "country": "Portugal",
+    "borderLength": 1214,
+    "borderCount": 1
+  },
+  {
+    "country": "Qatar",
+    "borderLength": 60,
+    "borderCount": 1
+  },
+  {
+    "country": "Republic of the Congo",
+    "borderLength": 5504,
+    "borderCount": 5
+  },
+  {
+    "country": "Romania",
+    "borderLength": 2508,
+    "borderCount": 5
+  },
+  {
+    "country": "Russia",
+    "borderLength": 20017,
+    "borderCount": 14
+  },
+  {
+    "country": "Rwanda",
+    "borderLength": 893,
+    "borderCount": 4
+  },
+  {
+    "country": "Saint Kitts and Nevis",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Saint Lucia",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Saint Vincent and the Grenadines",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Samoa",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "San Marino",
+    "borderLength": 39,
+    "borderCount": 1
+  },
+  {
+    "country": "São Tomé and Príncipe",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Saudi Arabia",
+    "borderLength": 4431,
+    "borderCount": 8
+  },
+  {
+    "country": "Senegal",
+    "borderLength": 2640,
+    "borderCount": 5
+  },
+  {
+    "country": "Serbia",
+    "borderLength": 2027,
+    "borderCount": 8
+  },
+  {
+    "country": "Seychelles",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Sierra Leone",
+    "borderLength": 958,
+    "borderCount": 2
+  },
+  {
+    "country": "Singapore",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Slovakia",
+    "borderLength": 1524,
+    "borderCount": 5
+  },
+  {
+    "country": "Slovenia",
+    "borderLength": 1334,
+    "borderCount": 4
+  },
+  {
+    "country": "Solomon Islands",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Somalia",
+    "borderLength": 2340,
+    "borderCount": 3
+  },
+  {
+    "country": "South Africa",
+    "borderLength": 4862,
+    "borderCount": 6
+  },
+  {
+    "country": "South Korea",
+    "borderLength": 238,
+    "borderCount": 1
+  },
+  {
+    "country": "South Sudan",
+    "borderLength": 4797,
+    "borderCount": 6
+  },
+  {
+    "country": "Spain",
+    "borderLength": 1918,
+    "borderCount": 5
+  },
+  {
+    "country": "Sri Lanka",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Sudan",
+    "borderLength": 6764,
+    "borderCount": 7
+  },
+  {
+    "country": "Suriname",
+    "borderLength": 1707,
+    "borderCount": 3
+  },
+  {
+    "country": "Sweden",
+    "borderLength": 2233,
+    "borderCount": 2
+  },
+  {
+    "country": "Switzerland",
+    "borderLength": 1852,
+    "borderCount": 5
+  },
+  {
+    "country": "Syria",
+    "borderLength": 2253,
+    "borderCount": 5
+  },
+  {
+    "country": "Tajikistan",
+    "borderLength": 3651,
+    "borderCount": 4
+  },
+  {
+    "country": "Tanzania",
+    "borderLength": 3861,
+    "borderCount": 8
+  },
+  {
+    "country": "Thailand",
+    "borderLength": 4863,
+    "borderCount": 4
+  },
+  {
+    "country": "Timor-Leste",
+    "borderLength": 228,
+    "borderCount": 1
+  },
+  {
+    "country": "Togo",
+    "borderLength": 1647,
+    "borderCount": 3
+  },
+  {
+    "country": "Tonga",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Tunisia",
+    "borderLength": 1469,
+    "borderCount": 2
+  },
+  {
+    "country": "Turkey",
+    "borderLength": 2648,
+    "borderCount": 8
+  },
+  {
+    "country": "Turkmenistan",
+    "borderLength": 3736,
+    "borderCount": 4
+  },
+  {
+    "country": "Tuvalu",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Uganda",
+    "borderLength": 2698,
+    "borderCount": 5
+  },
+  {
+    "country": "Ukraine",
+    "borderLength": 4663,
+    "borderCount": 7
+  },
+  {
+    "country": "United Arab Emirates",
+    "borderLength": 867,
+    "borderCount": 2
+  },
+  {
+    "country": "United Kingdom",
+    "borderLength": 499,
+    "borderCount": 1
+  },
+  {
+    "country": "United States",
+    "borderLength": 12034,
+    "borderCount": 2
+  },
+  {
+    "country": "Uruguay",
+    "borderLength": 1564,
+    "borderCount": 2
+  },
+  {
+    "country": "Uzbekistan",
+    "borderLength": 6221,
+    "borderCount": 5
+  },
+  {
+    "country": "Vanuatu",
+    "borderLength": 0,
+    "borderCount": 0
+  },
+  {
+    "country": "Vatican City",
+    "borderLength": 3.2,
+    "borderCount": 1
+  },
+  {
+    "country": "Venezuela",
+    "borderLength": 4993,
+    "borderCount": 3
+  },
+  {
+    "country": "Vietnam",
+    "borderLength": 4639,
+    "borderCount": 3
+  },
+  {
+    "country": "Yemen",
+    "borderLength": 1746,
+    "borderCount": 2
+  },
+  {
+    "country": "Palestine",
+    "borderLength": 466,
+    "borderCount": 3
+  },
+  {
+    "country": "Zambia",
+    "borderLength": 5667,
+    "borderCount": 8
+  },
+  {
+    "country": "Zimbabwe",
+    "borderLength": 3066,
+    "borderCount": 4
+  }
+]

@@ -2,27 +2,12 @@ export default function Geography() {
   const geographyPages = [
     {
       title: "Area",
-      description: "Compare the total land area of every country.",
+      description: "Compare the total surface area of every country.",
       href: "/geography/area",
     },
     {
-      title: "Population",
-      description: "Explore how many people live in each country.",
-      href: "/geography/population",
-    },
-    {
-      title: "Population Density",
-      description: "Compare how crowded countries are by area.",
-      href: "/geography/population-density",
-    },
-    {
-      title: "Largest Cities",
-      description: "See the biggest cities in each country.",
-      href: "/geography/largest-cities",
-    },
-    {
       title: "Borders",
-      description: "Explore which countries border each other.",
+      description: "Explore land border length and the number of countries each country borders.",
       href: "/geography/borders",
     },
     {
@@ -52,8 +37,7 @@ export default function Geography() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore land area, population, density, borders, coastlines, cities,
-            and other geography data for countries around the world.
+            Explore area, borders, and coastlines for countries around the world.
           </p>
         </div>
       </section>
