@@ -83,6 +83,8 @@ export default function Home() {
 
   const draggedCountryRef = useRef(null);
 
+  const [showMapInfo, setShowMapInfo] = useState(false);
+
   const [colorMenu, setColorMenu] = useState({
     open: false,
     countryId: null,
@@ -96,8 +98,16 @@ export default function Home() {
       container: mapContainer.current,
       style: "https://tiles.openfreemap.org/styles/liberty",
       center: [0, 20],
-      zoom: 1.5,
+      zoom: 2,
+      attributionControl: false,
     });
+
+    map.addControl(
+      new maplibregl.AttributionControl({
+        compact: true,
+      }),
+      "bottom-left",
+    );
 
     mapRef.current = map;
 
@@ -595,6 +605,62 @@ export default function Home() {
       >
         ❌
       </button>
+
+      <div className="absolute bottom-4 left-4 z-50">
+        {showMapInfo && (
+          <div className="mb-3 w-80 rounded-xl border border-slate-200 bg-white p-5 text-slate-800 shadow-xl">
+            <div className="mb-3 flex items-start justify-between gap-4">
+              <h2 className="text-lg font-bold text-slate-900">
+                How this map works
+              </h2>
+
+              <button
+                onClick={() => setShowMapInfo(false)}
+                className="text-xl leading-none text-slate-400 hover:text-slate-700"
+                aria-label="Close map help"
+              >
+                ×
+              </button>
+            </div>
+
+            <p className="text-sm leading-6 text-slate-600">
+              TrueCountrySize lets you compare the real size of countries and
+              regions by moving them around the world map.
+            </p>
+
+            <div className="mt-4 space-y-3 text-sm text-slate-600">
+              <p>
+                <span className="font-bold text-slate-800">1.</span> Search for
+                a country or region.
+              </p>
+
+              <p>
+                <span className="font-bold text-slate-800">2.</span> Select it
+                to place its outline on the map.
+              </p>
+
+              <p>
+                <span className="font-bold text-slate-800">3.</span> Drag it to
+                different parts of the world to compare its true size.
+              </p>
+            </div>
+
+            <p className="mt-4 text-xs leading-5 text-slate-500">
+              Countries can look larger or smaller on flat maps depending on
+              where they are located. This tool helps make those differences
+              easier to see.
+            </p>
+          </div>
+        )}
+
+        <button
+          onClick={() => setShowMapInfo((current) => !current)}
+          className="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-950 text-xl font-bold text-white shadow-lg transition hover:scale-105 hover:bg-emerald-800"
+          aria-label="Open map help"
+        >
+          ?
+        </button>
+      </div>
     </main>
   );
 }

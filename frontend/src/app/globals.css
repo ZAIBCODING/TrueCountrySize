@@ -5,6 +5,11 @@
   --foreground: #171717;
 }
 
+.maplibregl-ctrl-bottom-left {
+  left: 10px !important;
+  bottom: 45px !important;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
