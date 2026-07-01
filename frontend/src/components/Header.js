@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 
 export default function Header() {
   const [headerVisible, setHeaderVisible] = useState(true);
@@ -21,6 +20,8 @@ export default function Header() {
             <a
               href="/"
               className="font-semibold text-gray-800 hover:text-green-600"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Map
             </a>
@@ -31,7 +32,12 @@ export default function Header() {
               </button>
 
               <div className="absolute left-1/2 hidden w-72 -translate-x-1/2 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl group-hover:block">
-                <a href="/economy" className="block px-5 py-4 hover:bg-gray-50">
+                <a
+                  href="/economy"
+                  className="block px-5 py-4 hover:bg-gray-50"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
                     Economy
                     <p className="text-sm text-gray-500">
@@ -43,6 +49,8 @@ export default function Header() {
                 <a
                   href="/geography"
                   className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
                     Geography
@@ -55,6 +63,8 @@ export default function Header() {
                 <a
                   href="/general"
                   className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   <h3 className="font-semibold text-gray-900 hover:text-green-600">
                     General Info
@@ -69,6 +79,8 @@ export default function Header() {
             <a
               href="/about"
               className="font-semibold text-gray-800 hover:text-green-600"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               About
             </a>

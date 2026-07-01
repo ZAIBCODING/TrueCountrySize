@@ -171,6 +171,8 @@ export default function About() {
           <a
             href="/"
             className="rounded-lg bg-white px-5 py-3 font-bold text-emerald-900 transition hover:bg-emerald-50"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Go to Map →
           </a>

@@ -7,7 +7,8 @@ export default function Geography() {
     },
     {
       title: "Borders",
-      description: "Explore land border length and the number of countries each country borders.",
+      description:
+        "Explore land border length and the number of countries each country borders.",
       href: "/geography/borders",
     },
     {
@@ -37,7 +38,8 @@ export default function Geography() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore area, borders, and coastlines for countries around the world.
+            Explore area, borders, and coastlines for countries around the
+            world.
           </p>
         </div>
       </section>
@@ -58,6 +60,8 @@ export default function Geography() {
               key={page.title}
               href={page.href}
               className="group block border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-emerald-400 hover:shadow-lg"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-emerald-800">
                 →

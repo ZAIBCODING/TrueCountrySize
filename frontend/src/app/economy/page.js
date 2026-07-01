@@ -74,6 +74,8 @@ export default function Economy() {
               key={page.title}
               href={page.href}
               className="group block border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-emerald-400 hover:shadow-lg"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-emerald-800">
                 →
