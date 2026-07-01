@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import SiteFooter from "@/components/Footer";
 
 export default function CapitalPage() {
   const [capitalData, setCapitalData] = useState([]);
@@ -112,6 +113,8 @@ export default function CapitalPage() {
           </table>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }

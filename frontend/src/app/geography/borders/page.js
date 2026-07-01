@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import SiteFooter from "@/components/Footer";
 
 function formatBorderLength(value) {
   if (value == null) return "No data";
@@ -156,6 +157,8 @@ export default function BordersPage() {
           </table>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import SiteFooter from "@/components/Footer";
 
 function formatShortGDP(value) {
   if (!value) return "No data";
@@ -171,6 +172,8 @@ export default function GDPPage() {
           </table>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }

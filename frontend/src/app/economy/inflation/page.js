@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import SiteFooter from "@/components/Footer";
 
 function formatInflation(value) {
   if (value == null) return "No data";
@@ -153,6 +154,8 @@ export default function InflationPage() {
           </table>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }

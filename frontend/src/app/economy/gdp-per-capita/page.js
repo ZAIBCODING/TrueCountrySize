@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import SiteFooter from "@/components/Footer";
 
 function formatGDPPerCapita(value) {
   if (!value) return "No data";
@@ -159,6 +160,8 @@ export default function GDPPerCapitaPage() {
           </table>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }

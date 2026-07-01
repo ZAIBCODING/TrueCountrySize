@@ -1,3 +1,5 @@
+import SiteFooter from "@/components/Footer";
+
 export default function About() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -178,6 +180,8 @@ export default function About() {
           </a>
         </div>
       </section>
+
+      <SiteFooter></SiteFooter>
     </main>
   );
 }
