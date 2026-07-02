@@ -128,7 +128,7 @@ export default function Home() {
       setPlaces([...countryPlaces, ...regionIndex]);
     });
 
-    map.on("mousemove", (e) => {
+    const moveDraggedCountry = (e) => {
       if (!draggedCountryRef.current) return;
 
       const originalFeature = draggedCountryRef.current.originalFeature;
@@ -176,12 +176,13 @@ export default function Home() {
       draggedCountryRef.current.latestFeature = movedFeature;
 
       map.getSource(draggedCountryRef.current.sourceId).setData(movedFeature);
-    });
+    };
 
-    map.on("mouseup", () => {
+    const stopDraggingCountry = () => {
       if (!draggedCountryRef.current) return;
 
       map.dragPan.enable();
+      map.touchZoomRotate.enable();
 
       if (draggedCountryRef.current.latestFeature) {
         draggedCountryRef.current.updateDisplayFeature(
@@ -191,7 +192,13 @@ export default function Home() {
 
       draggedCountryRef.current = null;
       console.log("stopped");
-    });
+    };
+
+    map.on("mousemove", moveDraggedCountry);
+    map.on("touchmove", moveDraggedCountry);
+
+    map.on("mouseup", stopDraggingCountry);
+    map.on("touchend", stopDraggingCountry);
 
     return () => {
       map.remove();
@@ -317,6 +324,38 @@ export default function Home() {
       };
 
       map.dragPan.disable();
+      console.log("started dragging", country.name);
+    });
+
+    map.on("touchstart", layerId, (e) => {
+      e.preventDefault();
+
+      const currentFeature = JSON.parse(JSON.stringify(displayFeature));
+
+      const center = turf.center(currentFeature).geometry.coordinates;
+      const centerLng = center[0];
+      const centerLat = center[1];
+
+      const clickOffsetLng = e.lngLat.lng - centerLng;
+      const clickOffsetLat = e.lngLat.lat - centerLat;
+
+      draggedCountryRef.current = {
+        countryId: country.id,
+        copyId,
+        layerId,
+        sourceId,
+        originalFeature: currentFeature,
+        latestFeature: null,
+        clickOffsetLng,
+        clickOffsetLat,
+        updateDisplayFeature: (newFeature) => {
+          displayFeature = newFeature;
+        },
+      };
+
+      map.dragPan.disable();
+      map.touchZoomRotate.disable();
+
       console.log("started dragging", country.name);
     });
 
