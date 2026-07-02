@@ -4,6 +4,7 @@ import { useState } from "react";
 
 export default function Header() {
   const [headerVisible, setHeaderVisible] = useState(true);
+  const [infoOpen, setInfoOpen] = useState(false);
 
   return (
     <>
@@ -12,82 +13,52 @@ export default function Header() {
           headerVisible ? "translate-y-0" : "-translate-y-full"
         }`}
       >
-        <nav className="flex items-center justify-between border-b border-gray-200/80 bg-white/85 px-8 py-3 shadow-sm backdrop-blur-xl">
-          <a href="/" className="text-xl font-bold text-gray-900">
+        <nav className="flex items-center justify-between border-b border-gray-200/80 bg-white/85 px-4 py-3 shadow-sm backdrop-blur-xl sm:px-8">
+          <a href="/" className="text-lg font-bold text-gray-900 sm:text-xl">
             TrueCountrySize
           </a>
-          <div className="flex items-center gap-8">
-            <a
-              href="/"
-              className="font-semibold text-gray-800 hover:text-green-600"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+
+          <div className="flex items-center gap-4 text-sm sm:gap-8 sm:text-base">
+            <a href="/" className="font-semibold text-gray-800 hover:text-green-600">
               Map
             </a>
 
-            <div className="relative group">
-              <button className="font-semibold text-gray-800 hover:text-green-600">
+            <div className="relative">
+              <button
+                onClick={() => setInfoOpen((current) => !current)}
+                className="font-semibold text-gray-800 hover:text-green-600"
+              >
                 Country Info ▼
               </button>
 
-              <div className="absolute left-1/2 hidden w-72 -translate-x-1/2 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl group-hover:block">
-                <a
-                  href="/economy"
-                  className="block px-5 py-4 hover:bg-gray-50"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <h3 className="font-semibold text-gray-900 hover:text-green-600">
-                    Economy
-                    <p className="text-sm text-gray-500">
-                      GDP, GDP per capita, etc.
-                    </p>
-                  </h3>
-                </a>
+              {infoOpen && (
+                <div className="absolute right-0 mt-3 w-64 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl sm:left-1/2 sm:right-auto sm:w-72 sm:-translate-x-1/2">
+                  <a href="/economy" className="block px-5 py-4 hover:bg-gray-50">
+                    <h3 className="font-semibold text-gray-900">Economy</h3>
+                    <p className="text-sm text-gray-500">GDP, GDP per capita, etc.</p>
+                  </a>
 
-                <a
-                  href="/geography"
-                  className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <h3 className="font-semibold text-gray-900 hover:text-green-600">
-                    Geography
-                    <p className="text-sm text-gray-500">
-                      Area, coastline, etc.
-                    </p>
-                  </h3>
-                </a>
+                  <a href="/geography" className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50">
+                    <h3 className="font-semibold text-gray-900">Geography</h3>
+                    <p className="text-sm text-gray-500">Area, coastline, etc.</p>
+                  </a>
 
-                <a
-                  href="/general"
-                  className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <h3 className="font-semibold text-gray-900 hover:text-green-600">
-                    General Info
-                    <p className="text-sm text-gray-500">
-                      Capital, population, etc.
-                    </p>
-                  </h3>
-                </a>
-              </div>
+                  <a href="/general" className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50">
+                    <h3 className="font-semibold text-gray-900">General Info</h3>
+                    <p className="text-sm text-gray-500">Capital, population, etc.</p>
+                  </a>
+                </div>
+              )}
             </div>
 
-            <a
-              href="/about"
-              className="font-semibold text-gray-800 hover:text-green-600"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="/about" className="font-semibold text-gray-800 hover:text-green-600">
               About
             </a>
           </div>
+
           <button
             onClick={() => setHeaderVisible(false)}
-            className="rounded-md border border-gray-300 px-3 py-1 text-sm text-gray-700 hover:bg-gray-100"
+            className="hidden rounded-md border border-gray-300 px-3 py-1 text-sm text-gray-700 hover:bg-gray-100 sm:block"
           >
             Hide ↑
           </button>
@@ -97,7 +68,7 @@ export default function Header() {
       {!headerVisible && (
         <button
           onClick={() => setHeaderVisible(true)}
-          className="fixed top-2 right-12 z-50 rounded-full border border-gray-300 bg-white/90 px-3 py-1 text-sm shadow-md hover:bg-gray-100"
+          className="fixed right-4 top-2 z-50 rounded-full border border-gray-300 bg-white/90 px-3 py-1 text-sm shadow-md hover:bg-gray-100"
         >
           ↓
         </button>
