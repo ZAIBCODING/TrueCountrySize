@@ -31,7 +31,7 @@ export const metadata = {
     title: "TrueCountrySize",
     description:
       "Compare the real size of countries and regions with maps, geography, economy, population, GDP, and more.",
-    url: "https://truecountrysize.ca",
+    url: "https://www.truecountrysize.ca",
     siteName: "TrueCountrySize",
     type: "website",
   },

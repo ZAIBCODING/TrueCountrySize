@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = "https://truecountrysize.ca";
+  const baseUrl = "https://www.truecountrysize.ca";
 
   return [
     {
