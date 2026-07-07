@@ -57,7 +57,8 @@ export default function CoastlinePage() {
 
           <p className="mt-3 max-w-3xl text-slate-600">
             Coastline length measures the total length of a country&apos;s coast
-            along oceans and seas. Landlocked countries have a coastline of 0 km.
+            along oceans and seas. Landlocked countries have a coastline of 0
+            km.
           </p>
 
           <div className="mt-4 space-y-2 text-sm text-slate-500">
