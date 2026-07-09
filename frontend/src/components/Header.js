@@ -15,23 +15,26 @@ export default function Header() {
       >
         <nav className="flex items-center justify-between border-b border-gray-200/80 bg-white/85 px-4 py-3 shadow-sm backdrop-blur-xl sm:px-8">
           <a href="/" className="text-lg font-bold text-gray-900 sm:text-xl">
-            TrueCountrySize
+            <span className="sm:hidden">TrueCountry</span>
+            <span className="hidden sm:inline">TrueCountrySize</span>
           </a>
 
-          <div className="flex items-center gap-4 text-sm sm:gap-8 sm:text-base">
+          <div className="ml-3 flex shrink-0 items-center gap-3 text-xs sm:ml-8 sm:gap-8 sm:text-base">
             <a
               href="/"
               className="font-semibold text-gray-800 hover:text-green-600"
             >
-              Map
+              <span className="sm:hidden">Map</span>
+              <span className="hidden sm:inline">True Size Map</span>
             </a>
 
             <div className="relative">
               <button
                 onClick={() => setInfoOpen((current) => !current)}
-                className="font-semibold text-gray-800 hover:text-green-600"
+                className="whitespace-nowrap font-semibold text-gray-800 hover:text-green-600"
               >
-                Country Info ▼
+                <span className="sm:hidden">Info ▼</span>
+                <span className="hidden sm:inline">Country Info ▼</span>
               </button>
 
               {infoOpen && (
@@ -47,6 +50,7 @@ export default function Header() {
                       Search and browse country profiles.
                     </p>
                   </a>
+
                   <a
                     href="/economy"
                     className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
