@@ -91,6 +91,24 @@ export default function Home() {
     layerId: null,
   });
 
+  const [showDragHint, setShowDragHint] = useState(true);
+  const [fadeDragHint, setFadeDragHint] = useState(false);
+
+  useEffect(() => {
+    const fadeTimer = setTimeout(() => {
+      setFadeDragHint(true);
+    }, 2500);
+
+    const hideTimer = setTimeout(() => {
+      setShowDragHint(false);
+    }, 3200);
+
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(hideTimer);
+    };
+  }, []);
+
   useEffect(() => {
     if (!mapContainer.current) return;
 
@@ -502,6 +520,15 @@ export default function Home() {
   return (
     <main>
       <div style={{ position: "relative", width: "100vw", height: "100vh" }}>
+        {showDragHint && (
+          <div
+            className={`pointer-events-none fixed left-1/2 top-70 z-50 -translate-x-1/2 rounded-full border border-slate-200/80 bg-white/85 px-4 py-2 text-center text-sm font-medium text-slate-600 shadow-md backdrop-blur-md transition-opacity duration-700 ${
+              fadeDragHint ? "opacity-0" : "opacity-100"
+            }`}
+          >
+            Drag countries around to compare their true sizes.
+          </div>
+        )}
         <div
           ref={mapContainer}
           style={{
