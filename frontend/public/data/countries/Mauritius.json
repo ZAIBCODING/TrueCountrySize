@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Port Louis",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 177,
   "gdp": {
     "1980": 1.242,

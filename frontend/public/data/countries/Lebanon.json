@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Beirut",
+  "borderLength": 454,
+  "borderCount": 2,
   "coastline": 225,
   "gdp": {
     "1980": 4.02,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Singapore",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 193,
   "gdp": {
     "1980": 12.082,

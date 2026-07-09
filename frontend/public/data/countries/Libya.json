@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tripoli",
+  "borderLength": 4348,
+  "borderCount": 6,
   "coastline": 1770,
   "gdp": {
     "1980": 40.19,

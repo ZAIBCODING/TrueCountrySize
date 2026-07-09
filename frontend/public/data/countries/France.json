@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Paris",
+  "borderLength": 4082,
+  "borderCount": 11,
   "coastline": 4853,
   "gdp": {
     "1980": 695.475,

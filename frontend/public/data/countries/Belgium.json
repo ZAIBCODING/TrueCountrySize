@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Brussels",
+  "borderLength": 1385,
+  "borderCount": 4,
   "coastline": 66.5,
   "gdp": {
     "1980": 123.479,

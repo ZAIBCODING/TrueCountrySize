@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Hanoi",
+  "borderLength": 4639,
+  "borderCount": 3,
   "coastline": 3444,
   "gdp": {
     "1980": 35.357,

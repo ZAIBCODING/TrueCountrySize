@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Lisbon",
+  "borderLength": 1214,
+  "borderCount": 1,
   "coastline": 1793,
   "gdp": {
     "1980": 32.607,

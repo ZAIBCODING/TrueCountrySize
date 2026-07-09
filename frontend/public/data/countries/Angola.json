@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Luanda",
+  "borderLength": 5198,
+  "borderCount": 4,
   "coastline": 1600,
   "gdp": {
     "1980": 8.73,

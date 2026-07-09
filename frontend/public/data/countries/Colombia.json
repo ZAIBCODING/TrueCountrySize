@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bogotá",
+  "borderLength": 6004,
+  "borderCount": 5,
   "coastline": 3208,
   "gdp": {
     "1980": 46.501,

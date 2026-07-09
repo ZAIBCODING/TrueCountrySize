@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Panama City",
+  "borderLength": 555,
+  "borderCount": 2,
   "coastline": 2490,
   "gdp": {
     "1980": 3.759,

@@ -1,4 +1,4 @@
-// src/data/scripts/all-country-info.js
+// scripts/all-country-info.js
 
 import fs from "fs";
 import path from "path";
@@ -30,7 +30,6 @@ const COUNTRY_ALIASES = {
   "Viet Nam": "Vietnam",
   "Lao PDR": "Laos",
   "Czech Republic": "Czechia",
-  Türkiye: "Turkey",
   "Congo, Rep.": "Congo",
   "Congo, Dem. Rep.": "Democratic Republic of the Congo",
   "Côte d'Ivoire": "Ivory Coast",
@@ -56,12 +55,70 @@ const COUNTRY_ALIASES = {
   "Hong Kong SAR, China": "Hong Kong",
   "Macao SAR, China": "Macau",
   Macao: "Macau",
+  "China, People's Republic of": "China",
   "West Bank and Gaza": "Palestine",
   "State of Palestine": "Palestine",
   "Holy See (Vatican City State)": "Holy See",
   "Vatican City": "Holy See",
+  "Türkiye, Republic of": "Turkey",
+  Turkiye: "Turkey",
+  "Korea, Republic of": "South Korea",
+  "Korea, Dem. People's Rep. of": "North Korea",
   Curacao: "Curaçao",
   Reunion: "Réunion",
+  "U.S.": "United States of America",
+  "U.S.A.": "United States of America",
+  America: "United States of America",
+  "People's Republic of China": "China",
+  PRC: "China",
+  "Hong Kong SAR China": "Hong Kong",
+  "Hong Kong, China": "Hong Kong",
+  "Macao SAR China": "Macau",
+  "Macau SAR, China": "Macau",
+  "Islamic Republic of Iran": "Iran",
+  "Iran (Islamic Republic of)": "Iran",
+  "Republic of Moldova": "Moldova",
+  "Moldova, Republic of": "Moldova",
+  "Moldova, Rep.": "Moldova",
+  "Republic of the Congo": "Congo",
+  "Congo Republic": "Congo",
+  "Congo-Brazzaville": "Congo",
+  "DR Congo": "Democratic Republic of the Congo",
+  DRC: "Democratic Republic of the Congo",
+  "Dem. Rep. Congo": "Democratic Republic of the Congo",
+  "Congo-Kinshasa": "Democratic Republic of the Congo",
+  "The Bahamas": "Bahamas",
+  "The Gambia": "Gambia",
+  "Republic of North Macedonia": "North Macedonia",
+  "FYR Macedonia": "North Macedonia",
+  "Myanmar (Burma)": "Myanmar",
+  Burma: "Myanmar",
+  "Bolivia, Plurinational State of": "Bolivia",
+  "Bolivia (Plurinational State of)": "Bolivia",
+  "Venezuela, RB": "Venezuela",
+  "Venezuela, Bolivarian Republic of": "Venezuela",
+  "Venezuela (Bolivarian Republic of)": "Venezuela",
+  "Tanzania, United Republic of": "Tanzania",
+  "United Republic of Tanzania": "Tanzania",
+  "Palestinian Territories": "Palestine",
+  "Palestine, State of": "Palestine",
+  "Sao Tome & Principe": "São Tomé and Príncipe",
+  "São Tomé & Príncipe": "São Tomé and Príncipe",
+  "St Lucia": "Saint Lucia",
+  "Saint Kitts & Nevis": "Saint Kitts and Nevis",
+  "St Kitts and Nevis": "Saint Kitts and Nevis",
+  "Saint Vincent & the Grenadines": "Saint Vincent and the Grenadines",
+  "St Vincent and the Grenadines": "Saint Vincent and the Grenadines",
+  "Trinidad & Tobago": "Trinidad and Tobago",
+  "Virgin Islands (British)": "British Virgin Islands",
+  "United States Virgin Islands": "U.S. Virgin Islands",
+  "US Virgin Islands": "U.S. Virgin Islands",
+  "Faeroe Islands": "Faroe Islands",
+  "Cocos (Keeling) Islands": "Cocos Islands",
+  "Pitcairn Islands": "Pitcairn",
+  "Saint Pierre & Miquelon": "Saint Pierre and Miquelon",
+  "Wallis & Futuna": "Wallis and Futuna",
+  "Turks & Caicos Islands": "Turks and Caicos Islands",
 };
 
 const REGION_NAMES = new Set([
@@ -123,7 +180,8 @@ addData(countries, areaData, "area", (item) => item.area);
 addData(countries, populationData, "population", (item) => item.population);
 addData(countries, densityData, "density", (item) => item.density);
 addData(countries, capitalData, "capital", (item) => item.capital);
-addData(countries, bordersData, "borders", (item) => item.borders);
+addData(countries, bordersData, "borderLength", (item) => item.borderLength);
+addData(countries, bordersData, "borderCount", (item) => item.borderCount);
 addData(countries, coastlineData, "coastline", (item) => item.coastline);
 addData(countries, gdpData, "gdp", (item) => item.gdp);
 addData(

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Quito",
+  "borderLength": 2010,
+  "borderCount": 2,
   "coastline": 2237,
   "gdp": {
     "1980": 16.116,

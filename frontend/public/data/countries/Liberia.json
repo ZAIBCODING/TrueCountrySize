@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Monrovia",
+  "borderLength": 1585,
+  "borderCount": 3,
   "coastline": 579,
   "gdp": {
     "1980": null,

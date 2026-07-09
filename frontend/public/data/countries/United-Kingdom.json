@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "London",
+  "borderLength": 499,
+  "borderCount": 1,
   "coastline": 12429,
   "gdp": {
     "1980": 604.664,

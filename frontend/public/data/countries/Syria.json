@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Damascus",
+  "borderLength": 2253,
+  "borderCount": 5,
   "coastline": 193,
   "gdp": {
     "1980": 12.98,

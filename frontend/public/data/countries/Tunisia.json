@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tunis",
+  "borderLength": 1469,
+  "borderCount": 2,
   "coastline": 1148,
   "gdp": {
     "1980": 9.566,

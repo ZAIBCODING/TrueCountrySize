@@ -5,6 +5,8 @@
     "2026": 20305907
   },
   "capital": "Mogadishu",
+  "borderLength": 2340,
+  "borderCount": 3,
   "coastline": 3333,
   "gdp": {
     "1980": null,

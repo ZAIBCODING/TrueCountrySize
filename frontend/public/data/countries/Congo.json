@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Brazzaville",
+  "borderLength": 5504,
+  "borderCount": 5,
   "coastline": 169,
   "imports": {
     "1960": 112771915.455,

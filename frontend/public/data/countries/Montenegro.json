@@ -72,6 +72,8 @@
     "2025": null
   },
   "capital": "Podgorica",
+  "borderLength": 625,
+  "borderCount": 5,
   "coastline": 293.5,
   "gdp": {
     "1980": null,

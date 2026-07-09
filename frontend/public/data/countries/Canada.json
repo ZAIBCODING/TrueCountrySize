@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Ottawa",
+  "borderLength": 8894,
+  "borderCount": 2,
   "coastline": 202080,
   "gdp": {
     "1980": 276.064,

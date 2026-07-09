@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tegucigalpa",
+  "borderLength": 1520,
+  "borderCount": 3,
   "coastline": 832,
   "gdp": {
     "1980": 3.968,

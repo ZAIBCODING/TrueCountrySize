@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Santiago",
+  "borderLength": 6171,
+  "borderCount": 3,
   "coastline": 6435,
   "gdp": {
     "1980": 29.032,

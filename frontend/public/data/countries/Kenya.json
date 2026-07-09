@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Nairobi",
+  "borderLength": 3477,
+  "borderCount": 5,
   "coastline": 536,
   "gdp": {
     "1980": 13.449,

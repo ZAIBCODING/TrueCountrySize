@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Manama",
+  "borderLength": 0.196,
+  "borderCount": 1,
   "coastline": 161,
   "gdp": {
     "1980": 3.745,

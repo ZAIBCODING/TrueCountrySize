@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Djibouti",
+  "borderLength": 528,
+  "borderCount": 3,
   "coastline": 314,
   "gdp": {
     "1980": null,

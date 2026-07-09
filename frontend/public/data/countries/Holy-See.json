@@ -5,6 +5,8 @@
     "2026": 506
   },
   "capital": "Vatican City",
+  "borderLength": 3.2,
+  "borderCount": 1,
   "coastline": 0,
   "gdp": {
     "1980": null,

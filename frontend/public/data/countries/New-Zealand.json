@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Wellington",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 15134,
   "gdp": {
     "1980": 22.551,

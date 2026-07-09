@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Islamabad",
+  "borderLength": 7545,
+  "borderCount": 4,
   "coastline": 1046,
   "gdp": {
     "1980": 38.616,

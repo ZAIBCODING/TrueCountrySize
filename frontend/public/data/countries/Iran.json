@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tehran",
+  "borderLength": 5440,
+  "borderCount": 7,
   "coastline": 2440,
   "gdp": {
     "1980": 116.976,

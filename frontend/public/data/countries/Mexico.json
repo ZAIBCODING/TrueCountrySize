@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Mexico City",
+  "borderLength": 4353,
+  "borderCount": 3,
   "coastline": 9330,
   "gdp": {
     "1980": 242.153,

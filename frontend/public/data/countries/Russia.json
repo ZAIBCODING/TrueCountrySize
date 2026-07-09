@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Moscow",
+  "borderLength": 20017,
+  "borderCount": 14,
   "coastline": 37653,
   "gdp": {
     "1980": null,

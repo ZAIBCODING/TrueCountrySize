@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bangkok",
+  "borderLength": 4863,
+  "borderCount": 4,
   "coastline": 3219,
   "gdp": {
     "1980": 33.422,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kyiv",
+  "borderLength": 4663,
+  "borderCount": 7,
   "coastline": 2782,
   "gdp": {
     "1980": null,

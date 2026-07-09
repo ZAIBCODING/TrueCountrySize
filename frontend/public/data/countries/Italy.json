@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Rome",
+  "borderLength": 1932,
+  "borderCount": 6,
   "coastline": 7600,
   "gdp": {
     "1980": 479.967,

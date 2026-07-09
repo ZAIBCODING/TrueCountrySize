@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Baghdad",
+  "borderLength": 3650,
+  "borderCount": 6,
   "coastline": 58,
   "gdp": {
     "1980": null,

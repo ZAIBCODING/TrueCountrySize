@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Montevideo",
+  "borderLength": 1564,
+  "borderCount": 2,
   "coastline": 660,
   "gdp": {
     "1980": 12.217,

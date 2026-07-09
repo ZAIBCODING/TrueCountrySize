@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Buenos Aires",
+  "borderLength": 9665,
+  "borderCount": 5,
   "coastline": 4989,
   "gdp": {
     "1980": 233.696,

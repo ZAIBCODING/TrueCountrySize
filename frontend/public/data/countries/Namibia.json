@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Windhoek",
+  "borderLength": 3936,
+  "borderCount": 4,
   "coastline": 1572,
   "gdp": {
     "1980": null,

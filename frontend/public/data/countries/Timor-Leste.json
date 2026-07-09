@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Dili",
+  "borderLength": 228,
+  "borderCount": 1,
   "coastline": 706,
   "gdp": {
     "1980": null,

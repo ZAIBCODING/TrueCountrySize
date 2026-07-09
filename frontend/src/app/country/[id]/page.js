@@ -151,12 +151,8 @@ export default async function CountryPage({ params }) {
             items={[
               ["Total Area", `${formatNumber(data.area)} km²`],
               ["Coastline Length", `${formatNumber(data.coastline)} km`],
-              [
-                "Bordering Countries",
-                Array.isArray(data.borders) && data.borders.length > 0
-                  ? data.borders.join(", ")
-                  : "Unknown",
-              ],
+              ["Land Border Length", `${formatNumber(data.borderLength)} km`],
+              ["Number of Bordering Countries", formatNumber(data.borderCount)],
             ]}
           />
 

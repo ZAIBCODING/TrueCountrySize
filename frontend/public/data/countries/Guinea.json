@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Conakry",
+  "borderLength": 3399,
+  "borderCount": 6,
   "coastline": 320,
   "gdp": {
     "1980": 2.4,

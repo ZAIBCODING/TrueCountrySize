@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kuwait City",
+  "borderLength": 462,
+  "borderCount": 2,
   "coastline": 499,
   "gdp": {
     "1980": null,

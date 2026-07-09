@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "San Marino",
+  "borderLength": 39,
+  "borderCount": 1,
   "coastline": 0,
   "gdp": {
     "1980": null,

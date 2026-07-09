@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Riga",
+  "borderLength": 1150,
+  "borderCount": 4,
   "coastline": 498,
   "gdp": {
     "1980": null,

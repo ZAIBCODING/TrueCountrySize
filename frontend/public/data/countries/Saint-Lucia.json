@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Castries",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 158,
   "gdp": {
     "1980": 0.17,

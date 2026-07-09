@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Porto-Novo",
+  "borderLength": 1989,
+  "borderCount": 4,
   "coastline": 121,
   "gdp": {
     "1980": 2.302,

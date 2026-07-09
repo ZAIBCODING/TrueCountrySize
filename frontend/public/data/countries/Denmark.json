@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Copenhagen",
+  "borderLength": 68,
+  "borderCount": 1,
   "coastline": 7314,
   "gdp": {
     "1980": 70.811,

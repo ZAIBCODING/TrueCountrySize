@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Port-au-Prince",
+  "borderLength": 360,
+  "borderCount": 1,
   "coastline": 1771,
   "gdp": {
     "1980": 2.664,

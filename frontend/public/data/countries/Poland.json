@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Warsaw",
+  "borderLength": 2788,
+  "borderCount": 7,
   "coastline": 440,
   "gdp": {
     "1980": 56.908,

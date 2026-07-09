@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Ouagadougou",
+  "borderLength": 3193,
+  "borderCount": 6,
   "coastline": 0,
   "gdp": {
     "1980": 2.386,

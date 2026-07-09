@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Lima",
+  "borderLength": 5536,
+  "borderCount": 5,
   "coastline": 2414,
   "gdp": {
     "1980": 20.19,

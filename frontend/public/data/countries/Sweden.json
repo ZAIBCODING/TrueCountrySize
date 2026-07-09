@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Stockholm",
+  "borderLength": 2233,
+  "borderCount": 2,
   "coastline": 3218,
   "gdp": {
     "1980": 140.151,

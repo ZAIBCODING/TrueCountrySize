@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kathmandu",
+  "borderLength": 2926,
+  "borderCount": 2,
   "coastline": 0,
   "gdp": {
     "1980": 2.258,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Accra",
+  "borderLength": 2094,
+  "borderCount": 3,
   "coastline": 539,
   "gdp": {
     "1980": 38.684,

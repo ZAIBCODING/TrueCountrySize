@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bern",
+  "borderLength": 1852,
+  "borderCount": 5,
   "coastline": 0,
   "gdp": {
     "1980": 124.313,

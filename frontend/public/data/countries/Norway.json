@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Oslo",
+  "borderLength": 2551,
+  "borderCount": 3,
   "coastline": 83281,
   "gdp": {
     "1980": 64.177,

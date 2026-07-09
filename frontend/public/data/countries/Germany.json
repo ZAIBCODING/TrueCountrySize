@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Berlin",
+  "borderLength": 3621,
+  "borderCount": 9,
   "coastline": 2389,
   "gdp": {
     "1980": 856.833,

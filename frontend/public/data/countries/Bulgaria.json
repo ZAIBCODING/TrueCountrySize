@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Sofia",
+  "borderLength": 1808,
+  "borderCount": 5,
   "coastline": 354,
   "gdp": {
     "1980": 37.751,

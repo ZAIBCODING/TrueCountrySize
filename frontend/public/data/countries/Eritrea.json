@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Asmara",
+  "borderLength": 1626,
+  "borderCount": 3,
   "coastline": 2234,
   "gdp": {
     "1980": null,

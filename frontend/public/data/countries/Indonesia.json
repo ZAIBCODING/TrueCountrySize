@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Jakarta",
+  "borderLength": 2830,
+  "borderCount": 3,
   "coastline": 54716,
   "gdp": {
     "1980": 99.296,

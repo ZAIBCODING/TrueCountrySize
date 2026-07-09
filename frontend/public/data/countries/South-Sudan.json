@@ -72,6 +72,8 @@
     "2025": null
   },
   "capital": "Juba",
+  "borderLength": 4797,
+  "borderCount": 6,
   "coastline": 0,
   "imports": {
     "1960": null,

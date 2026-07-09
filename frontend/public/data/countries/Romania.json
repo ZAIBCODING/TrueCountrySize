@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bucharest",
+  "borderLength": 2508,
+  "borderCount": 5,
   "coastline": 225,
   "gdp": {
     "1980": 46.053,

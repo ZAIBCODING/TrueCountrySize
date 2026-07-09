@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Abu Dhabi",
+  "borderLength": 867,
+  "borderCount": 2,
   "coastline": 1318,
   "gdp": {
     "1980": 41.725,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bandar Seri Begawan",
+  "borderLength": 381,
+  "borderCount": 1,
   "coastline": 161,
   "gdp": {
     "1980": null,

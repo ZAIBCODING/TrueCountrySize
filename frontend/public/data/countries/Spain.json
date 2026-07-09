@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Madrid",
+  "borderLength": 1918,
+  "borderCount": 5,
   "coastline": 4964,
   "gdp": {
     "1980": 231.048,

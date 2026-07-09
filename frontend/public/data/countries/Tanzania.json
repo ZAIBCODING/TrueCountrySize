@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Dodoma",
+  "borderLength": 3861,
+  "borderCount": 8,
   "coastline": 1424,
   "gdp": {
     "1980": 10.873,

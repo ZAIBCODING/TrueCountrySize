@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Basseterre",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 135,
   "gdp": {
     "1980": 0.058,

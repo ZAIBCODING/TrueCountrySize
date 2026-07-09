@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Muscat",
+  "borderLength": 1374,
+  "borderCount": 3,
   "coastline": 2092,
   "gdp": {
     "1980": 7.269,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Palikir",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 6112,
   "imports": {
     "1960": null,

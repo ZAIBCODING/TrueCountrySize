@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Nouakchott",
+  "borderLength": 5074,
+  "borderCount": 4,
   "coastline": 754,
   "gdp": {
     "1980": null,

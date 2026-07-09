@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Brasília",
+  "borderLength": 14691,
+  "borderCount": 10,
   "coastline": 7491,
   "gdp": {
     "1980": 145.819,

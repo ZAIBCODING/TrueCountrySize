@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Sanaa",
+  "borderLength": 1746,
+  "borderCount": 2,
   "coastline": 1906,
   "gdp": {
     "1980": null,

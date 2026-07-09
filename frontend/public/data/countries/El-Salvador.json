@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "San Salvador",
+  "borderLength": 545,
+  "borderCount": 2,
   "coastline": 307,
   "gdp": {
     "1980": 3.912,

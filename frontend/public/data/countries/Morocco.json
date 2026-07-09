@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Rabat",
+  "borderLength": 2018,
+  "borderCount": 3,
   "coastline": 2945,
   "gdp": {
     "1980": 23.807,

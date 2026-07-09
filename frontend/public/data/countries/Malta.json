@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Valletta",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 252.8,
   "gdp": {
     "1980": null,

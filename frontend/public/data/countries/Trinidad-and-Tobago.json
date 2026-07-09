@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Port of Spain",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 362,
   "gdp": {
     "1980": 6.343,

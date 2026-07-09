@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Dhaka",
+  "borderLength": 4246,
+  "borderCount": 2,
   "coastline": 580,
   "gdp": {
     "1980": 24.775,

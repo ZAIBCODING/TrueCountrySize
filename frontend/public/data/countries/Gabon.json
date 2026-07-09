@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Libreville",
+  "borderLength": 2551,
+  "borderCount": 3,
   "coastline": 885,
   "gdp": {
     "1980": 4.559,

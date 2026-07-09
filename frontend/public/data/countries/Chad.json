@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "N'Djamena",
+  "borderLength": 5968,
+  "borderCount": 6,
   "coastline": 0,
   "gdp": {
     "1980": 0.958,

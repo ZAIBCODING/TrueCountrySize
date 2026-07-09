@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Doha",
+  "borderLength": 60,
+  "borderCount": 1,
   "coastline": 563,
   "gdp": {
     "1980": 6.665,

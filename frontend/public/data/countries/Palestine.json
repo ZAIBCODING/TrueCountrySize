@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Ramallah",
+  "borderLength": 466,
+  "borderCount": 3,
   "gdp": {
     "1980": null,
     "1981": null,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Washington, D.C.",
+  "borderLength": 12034,
+  "borderCount": 2,
   "coastline": 19924,
   "gdp": {
     "1980": 2857.325,

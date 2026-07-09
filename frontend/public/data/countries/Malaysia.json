@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kuala Lumpur",
+  "borderLength": 3147,
+  "borderCount": 3,
   "coastline": 4675,
   "gdp": {
     "1980": 26.757,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Guatemala City",
+  "borderLength": 1687,
+  "borderCount": 4,
   "coastline": 400,
   "gdp": {
     "1980": 7.718,

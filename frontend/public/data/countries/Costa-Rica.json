@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "San José",
+  "borderLength": 639,
+  "borderCount": 2,
   "coastline": 1290,
   "gdp": {
     "1980": 4.854,

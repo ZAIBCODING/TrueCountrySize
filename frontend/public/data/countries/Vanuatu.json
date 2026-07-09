@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Port Vila",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 2528,
   "gdp": {
     "1980": 0.134,

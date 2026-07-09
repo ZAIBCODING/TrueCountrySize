@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Helsinki",
+  "borderLength": 2690,
+  "borderCount": 3,
   "coastline": 1250,
   "gdp": {
     "1980": 53.714,

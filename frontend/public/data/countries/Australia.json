@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Canberra",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 25760,
   "gdp": {
     "1980": 163.135,

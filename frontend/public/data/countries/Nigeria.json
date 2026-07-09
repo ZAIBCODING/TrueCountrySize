@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Abuja",
+  "borderLength": 4047,
+  "borderCount": 4,
   "coastline": 853,
   "gdp": {
     "1980": null,

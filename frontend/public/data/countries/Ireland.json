@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Dublin",
+  "borderLength": 499,
+  "borderCount": 1,
   "coastline": 1448,
   "gdp": {
     "1980": 21.425,

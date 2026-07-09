@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Bissau",
+  "borderLength": 724,
+  "borderCount": 2,
   "coastline": 350,
   "gdp": {
     "1980": 0.289,

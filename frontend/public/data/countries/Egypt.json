@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Cairo",
+  "borderLength": 2665,
+  "borderCount": 4,
   "coastline": 2450,
   "gdp": {
     "1980": 23.523,

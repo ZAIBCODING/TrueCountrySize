@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kinshasa",
+  "borderLength": 10730,
+  "borderCount": 9,
   "coastline": 37,
   "imports": {
     "1960": null,

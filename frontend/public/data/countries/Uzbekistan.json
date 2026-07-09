@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tashkent",
+  "borderLength": 6221,
+  "borderCount": 5,
   "coastline": 0,
   "gdp": {
     "1980": null,

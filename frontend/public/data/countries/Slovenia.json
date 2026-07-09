@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Ljubljana",
+  "borderLength": 1334,
+  "borderCount": 4,
   "coastline": 46.6,
   "gdp": {
     "1980": null,

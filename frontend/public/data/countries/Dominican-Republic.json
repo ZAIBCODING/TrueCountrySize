@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Santo Domingo",
+  "borderLength": 360,
+  "borderCount": 1,
   "coastline": 1288,
   "gdp": {
     "1980": 8.672,

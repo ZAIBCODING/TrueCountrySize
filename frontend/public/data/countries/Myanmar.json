@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Naypyidaw",
+  "borderLength": 5876,
+  "borderCount": 5,
   "coastline": 1930,
   "gdp": {
     "1980": null,

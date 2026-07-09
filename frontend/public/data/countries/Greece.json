@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Athens",
+  "borderLength": 1228,
+  "borderCount": 4,
   "coastline": 13676,
   "gdp": {
     "1980": 56.217,

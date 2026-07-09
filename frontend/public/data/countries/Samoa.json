@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Apia",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 403,
   "gdp": {
     "1980": 0.127,

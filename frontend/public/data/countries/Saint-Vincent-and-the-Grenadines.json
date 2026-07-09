@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Kingstown",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 84,
   "gdp": {
     "1980": 0.089,

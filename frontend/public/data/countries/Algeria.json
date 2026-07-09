@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Algiers",
+  "borderLength": 6470,
+  "borderCount": 7,
   "coastline": 998,
   "gdp": {
     "1980": 45.957,

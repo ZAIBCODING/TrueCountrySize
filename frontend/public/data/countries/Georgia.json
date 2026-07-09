@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Tbilisi",
+  "borderLength": 1814,
+  "borderCount": 4,
   "coastline": 310,
   "gdp": {
     "1980": null,

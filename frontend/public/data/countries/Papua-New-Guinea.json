@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Port Moresby",
+  "borderLength": 820,
+  "borderCount": 1,
   "coastline": 5152,
   "gdp": {
     "1980": 4.087,

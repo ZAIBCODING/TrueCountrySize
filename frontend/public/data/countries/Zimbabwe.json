@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Harare",
+  "borderLength": 3066,
+  "borderCount": 4,
   "coastline": 0,
   "gdp": {
     "1980": null,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Manila",
+  "borderLength": 0,
+  "borderCount": 0,
   "coastline": 36289,
   "gdp": {
     "1980": 37.082,

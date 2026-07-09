@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Riyadh",
+  "borderLength": 4431,
+  "borderCount": 8,
   "coastline": 2640,
   "gdp": {
     "1980": 164.54,

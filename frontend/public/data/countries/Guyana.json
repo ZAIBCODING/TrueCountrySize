@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Georgetown",
+  "borderLength": 2462,
+  "borderCount": 3,
   "coastline": 459,
   "gdp": {
     "1980": 0.842,

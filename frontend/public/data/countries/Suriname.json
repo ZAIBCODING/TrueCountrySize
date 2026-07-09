@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Paramaribo",
+  "borderLength": 1707,
+  "borderCount": 3,
   "coastline": 386,
   "gdp": {
     "1980": 1.276,

@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Ulaanbaatar",
+  "borderLength": 8220,
+  "borderCount": 2,
   "coastline": 0,
   "gdp": {
     "1980": 2.728,

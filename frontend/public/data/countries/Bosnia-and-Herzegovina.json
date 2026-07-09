@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Sarajevo",
+  "borderLength": 1459,
+  "borderCount": 3,
   "coastline": 20,
   "gdp": {
     "1980": null,

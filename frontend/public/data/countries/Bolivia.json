@@ -73,6 +73,8 @@
     "2025": null
   },
   "capital": "Sucre",
+  "borderLength": 6743,
+  "borderCount": 5,
   "coastline": 0,
   "gdp": {
     "1980": 3.774,
