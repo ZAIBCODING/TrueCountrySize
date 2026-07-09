@@ -205,7 +205,45 @@ export default function Home() {
     };
   }, []);
 
-  const DisplayCountry = async (country) => {
+  function moveFeatureToCenter(originalFeature, newCenter) {
+    const center = turf.center(originalFeature).geometry.coordinates;
+    const centerLng = center[0];
+    const centerLat = center[1];
+
+    const kmPerDegree = 111;
+
+    const moveCoords = (coords) => {
+      if (typeof coords[0] === "number") {
+        const lng = coords[0];
+        const lat = coords[1];
+
+        const latOffsetKm = (lat - centerLat) * kmPerDegree;
+        const lngOffsetKm =
+          (lng - centerLng) *
+          kmPerDegree *
+          Math.cos((centerLat * Math.PI) / 180);
+
+        const newLat = newCenter.lat + latOffsetKm / kmPerDegree;
+        const newLng =
+          newCenter.lng +
+          lngOffsetKm /
+            (kmPerDegree * Math.cos((newCenter.lat * Math.PI) / 180));
+
+        return [newLng, newLat];
+      }
+
+      return coords.map(moveCoords);
+    };
+
+    const movedFeature = JSON.parse(JSON.stringify(originalFeature));
+    movedFeature.geometry.coordinates = moveCoords(
+      movedFeature.geometry.coordinates,
+    );
+
+    return movedFeature;
+  }
+
+  const DisplayCountry = async (country, options = {}) => {
     const map = mapRef.current;
     if (!map || !countriesGeoJson) return;
 
@@ -227,6 +265,10 @@ export default function Home() {
 
     let displayFeature = JSON.parse(JSON.stringify(countryFeature));
 
+    if (options.center) {
+      displayFeature = moveFeatureToCenter(displayFeature, options.center);
+    }
+
     const copyId = `${country.id}-${Date.now()}`;
     const sourceId = `country-source-${copyId}`;
     const layerId = `country-fill-${copyId}`;
@@ -241,7 +283,7 @@ export default function Home() {
       type: "fill",
       source: sourceId,
       paint: {
-        "fill-color": "#0066ff",
+        "fill-color": options.color || "#0066ff",
         "fill-opacity": 0.4,
       },
     });
@@ -363,18 +405,63 @@ export default function Home() {
 
     const bbox = turf.bbox(countryFeature);
 
-    map.fitBounds(
-      [
-        [bbox[0], bbox[1]],
-        [bbox[2], bbox[3]],
-      ],
-      {
-        padding: 80,
-        duration: 1000,
-        maxZoom: 4,
-      },
-    );
+    if (options.fitToCountry !== false) {
+      const bbox = turf.bbox(countryFeature);
+
+      map.fitBounds(
+        [
+          [bbox[0], bbox[1]],
+          [bbox[2], bbox[3]],
+        ],
+        {
+          padding: 80,
+          duration: 1000,
+          maxZoom: 4,
+        },
+      );
+    }
   };
+
+  useEffect(() => {
+    if (!countriesGeoJson || places.length === 0) return;
+
+    const startingCountries = [
+      {
+        name: "United States of America",
+        center: { lng: -20, lat: 18 },
+        color: "#2563eb",
+      },
+      {
+        name: "Canada",
+        center: { lng: 15, lat: 20 },
+        color: "#dc2626",
+      },
+      {
+        name: "China",
+        center: { lng: 0, lat: 0 },
+        color: "#f59e0b",
+      },
+      {
+        name: "India",
+        center: { lng: 25, lat: 2 },
+        color: "#16a34a",
+      },
+    ];
+
+    for (const item of startingCountries) {
+      const country = places.find(
+        (place) => place.type === "Country" && place.name === item.name,
+      );
+
+      if (country) {
+        DisplayCountry(country, {
+          center: item.center,
+          color: item.color,
+          fitToCountry: false,
+        });
+      }
+    }
+  }, [countriesGeoJson, places]);
 
   function clearAllCountries() {
     const map = mapRef.current;
