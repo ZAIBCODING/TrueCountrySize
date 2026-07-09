@@ -195,7 +195,7 @@
     "borderCount": 2
   },
   {
-    "country": "Côte d'Ivoire",
+    "country": "Ivory Coast",
     "borderLength": 3110,
     "borderCount": 5
   },
@@ -545,7 +545,7 @@
     "borderCount": 3
   },
   {
-    "country": "Micronesia",
+    "country": "Federated States of Micronesia",
     "borderLength": 0,
     "borderCount": 0
   },
@@ -695,7 +695,7 @@
     "borderCount": 1
   },
   {
-    "country": "Republic of the Congo",
+    "country": "Congo",
     "borderLength": 5504,
     "borderCount": 5
   },
@@ -920,7 +920,7 @@
     "borderCount": 1
   },
   {
-    "country": "United States",
+    "country": "United States of America",
     "borderLength": 12034,
     "borderCount": 2
   },
@@ -940,7 +940,7 @@
     "borderCount": 0
   },
   {
-    "country": "Vatican City",
+    "country": "Holy See",
     "borderLength": 3.2,
     "borderCount": 1
   },

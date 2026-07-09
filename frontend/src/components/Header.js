@@ -37,8 +37,19 @@ export default function Header() {
               {infoOpen && (
                 <div className="absolute right-0 mt-3 w-64 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl sm:left-1/2 sm:right-auto sm:w-72 sm:-translate-x-1/2">
                   <a
-                    href="/economy"
+                    href="/country"
                     className="block px-5 py-4 hover:bg-gray-50"
+                  >
+                    <h3 className="font-semibold text-gray-900">
+                      All Countries
+                    </h3>
+                    <p className="text-sm text-gray-500">
+                      Search and browse country profiles.
+                    </p>
+                  </a>
+                  <a
+                    href="/economy"
+                    className="block border-t border-gray-100 px-5 py-4 hover:bg-gray-50"
                   >
                     <h3 className="font-semibold text-gray-900">Economy</h3>
                     <p className="text-sm text-gray-500">

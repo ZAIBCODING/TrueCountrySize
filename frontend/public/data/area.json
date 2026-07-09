@@ -1,6 +1,6 @@
 [
   {
-    "country": "Russian Federation",
+    "country": "Russia",
     "area": 17098242
   },
   {
@@ -8,7 +8,7 @@
     "area": 9970610
   },
   {
-    "country": "United States",
+    "country": "United States of America",
     "area": 9629091
   },
   {
@@ -64,11 +64,11 @@
     "area": 1904569
   },
   {
-    "country": "Libyan Arab Jamahiriya",
+    "country": "Libya",
     "area": 1759540
   },
   {
-    "country": "Iran (Islamic Republic of)",
+    "country": "Iran",
     "area": 1648195
   },
   {
@@ -120,7 +120,7 @@
     "area": 1001449
   },
   {
-    "country": "United Republic of Tanzania",
+    "country": "Tanzania",
     "area": 945087
   },
   {
@@ -128,7 +128,7 @@
     "area": 923768
   },
   {
-    "country": "Venezuela (Bolivarian Republic of)",
+    "country": "Venezuela",
     "area": 912050
   },
   {
@@ -260,7 +260,7 @@
     "area": 338145
   },
   {
-    "country": "Viet Nam",
+    "country": "Vietnam",
     "area": 331689
   },
   {
@@ -268,7 +268,7 @@
     "area": 329847
   },
   {
-    "country": "Côte d'Ivoire",
+    "country": "Ivory Coast",
     "area": 322463
   },
   {
@@ -328,7 +328,7 @@
     "area": 238391
   },
   {
-    "country": "Lao People's Democratic Republic",
+    "country": "Laos",
     "area": 236800
   },
   {
@@ -348,7 +348,7 @@
     "area": 196722
   },
   {
-    "country": "Syrian Arab Republic",
+    "country": "Syria",
     "area": 185180
   },
   {
@@ -388,7 +388,7 @@
     "area": 130000
   },
   {
-    "country": "Korea (Dem. People's Republic of)",
+    "country": "North Korea",
     "area": 120538
   },
   {
@@ -428,11 +428,11 @@
     "area": 103000
   },
   {
-    "country": "Serbia and Montenegro",
+    "country": "Serbia",
     "area": 102173
   },
   {
-    "country": "Korea (Republic of)",
+    "country": "South Korea",
     "area": 99538
   },
   {
@@ -464,7 +464,7 @@
     "area": 83600
   },
   {
-    "country": "Czech Republic",
+    "country": "Czechia",
     "area": 78866
   },
   {
@@ -496,7 +496,7 @@
     "area": 64600
   },
   {
-    "country": "Svalbard and Jan Mayen Islands",
+    "country": "Svalbard and Jan Mayen",
     "area": 62422
   },
   {
@@ -548,7 +548,7 @@
     "area": 36125
   },
   {
-    "country": "Republic of Moldova",
+    "country": "Moldova",
     "area": 33851
   },
   {
@@ -588,7 +588,7 @@
     "area": 26338
   },
   {
-    "country": "The Former Yugoslav Rep. of Macedonia",
+    "country": "North Macedonia",
     "area": 25713
   },
   {
@@ -624,7 +624,7 @@
     "area": 17818
   },
   {
-    "country": "Swaziland",
+    "country": "Eswatini",
     "area": 17364
   },
   {
@@ -640,7 +640,7 @@
     "area": 12189
   },
   {
-    "country": "Falkland Islands (Malvinas)",
+    "country": "Falkland Islands",
     "area": 12173
   },
   {
@@ -668,11 +668,11 @@
     "area": 8875
   },
   {
-    "country": "Occupied Palestinian Territory",
+    "country": "Palestine",
     "area": 6020
   },
   {
-    "country": "Brunei Darussalam",
+    "country": "Brunei",
     "area": 5765
   },
   {
@@ -680,7 +680,7 @@
     "area": 5130
   },
   {
-    "country": "Cape Verde",
+    "country": "Cabo Verde",
     "area": 4033
   },
   {
@@ -712,7 +712,7 @@
     "area": 1705
   },
   {
-    "country": "Faeroe Islands",
+    "country": "Faroe Islands",
     "area": 1393
   },
   {
@@ -720,15 +720,15 @@
     "area": 1102
   },
   {
-    "country": "China: Hong Kong SAR",
+    "country": "Hong Kong",
     "area": 1099
   },
   {
-    "country": "Sao Tome and Principe",
+    "country": "São Tomé and Príncipe",
     "area": 964
   },
   {
-    "country": "Turks Caicos Islands",
+    "country": "Turks and Caicos Islands",
     "area": 948
   },
   {
@@ -748,7 +748,7 @@
     "area": 726
   },
   {
-    "country": "Micronesia Federated States of",
+    "country": "Federated States of Micronesia",
     "area": 702
   },
   {
@@ -800,7 +800,7 @@
     "area": 388
   },
   {
-    "country": "United States Virgin Islands",
+    "country": "U.S. Virgin Islands",
     "area": 347
   },
   {
@@ -840,7 +840,7 @@
     "area": 236
   },
   {
-    "country": "Wallis and Futuna Islands",
+    "country": "Wallis and Futuna",
     "area": 200
   },
   {
@@ -868,7 +868,7 @@
     "area": 151
   },
   {
-    "country": "Christmas Islands",
+    "country": "Christmas Island",
     "area": 135
   },
   {
@@ -892,7 +892,7 @@
     "area": 36
   },
   {
-    "country": "China: Macao SAR",
+    "country": "Macau",
     "area": 26
   },
   {
@@ -904,7 +904,7 @@
     "area": 21
   },
   {
-    "country": "Cocos (Keeling) Islands",
+    "country": "Cocos Islands",
     "area": 14
   },
   {

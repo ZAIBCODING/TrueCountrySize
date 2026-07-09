@@ -1,5 +1,23 @@
+import fs from "fs";
+import path from "path";
+
 export default function sitemap() {
   const baseUrl = "https://www.truecountrysize.ca";
+
+  const countriesDir = path.join(
+    process.cwd(),
+    "public",
+    "data",
+    "countries",
+  );
+
+  const countryUrls = fs
+    .readdirSync(countriesDir)
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => ({
+      url: `${baseUrl}/country/${file.replace(".json", "")}`,
+      lastModified: new Date(),
+    }));
 
   return [
     {
@@ -66,5 +84,12 @@ export default function sitemap() {
       url: `${baseUrl}/general/density`,
       lastModified: new Date(),
     },
+    {
+      url: `${baseUrl}/country`,
+      lastModified: new Date(),
+    },
+
+    // Automatically add every country page
+    ...countryUrls,
   ];
 }

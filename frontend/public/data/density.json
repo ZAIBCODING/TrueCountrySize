@@ -1633,7 +1633,7 @@
     }
   },
   {
-    "country": "Bahamas, The",
+    "country": "Bahamas",
     "density": {
       "1960": null,
       "1961": 12.207,
@@ -2201,7 +2201,7 @@
     }
   },
   {
-    "country": "Brunei Darussalam",
+    "country": "Brunei",
     "density": {
       "1960": null,
       "1961": 17.555,
@@ -3053,7 +3053,7 @@
     }
   },
   {
-    "country": "Congo, Dem. Rep.",
+    "country": "Democratic Republic of the Congo",
     "density": {
       "1960": null,
       "1961": 6.909,
@@ -3124,7 +3124,7 @@
     }
   },
   {
-    "country": "Congo, Rep.",
+    "country": "Congo",
     "density": {
       "1960": null,
       "1961": 3.175,
@@ -5609,7 +5609,7 @@
     }
   },
   {
-    "country": "Micronesia, Fed. Sts.",
+    "country": "Federated States of Micronesia",
     "density": {
       "1960": null,
       "1961": null,
@@ -6106,7 +6106,7 @@
     }
   },
   {
-    "country": "Gambia, The",
+    "country": "Gambia",
     "density": {
       "1960": null,
       "1961": 40.408,
@@ -6816,7 +6816,7 @@
     }
   },
   {
-    "country": "Hong Kong SAR, China",
+    "country": "Hong Kong",
     "density": {
       "1960": null,
       "1961": 3105.98,
@@ -7952,7 +7952,7 @@
     }
   },
   {
-    "country": "Iran, Islamic Rep.",
+    "country": "Iran",
     "density": {
       "1960": null,
       "1961": 13.584,
@@ -8662,7 +8662,7 @@
     }
   },
   {
-    "country": "Kyrgyz Republic",
+    "country": "Kyrgyzstan",
     "density": {
       "1960": null,
       "1961": null,
@@ -8875,7 +8875,7 @@
     }
   },
   {
-    "country": "St. Kitts and Nevis",
+    "country": "Saint Kitts and Nevis",
     "density": {
       "1960": null,
       "1961": 158.097,
@@ -8946,7 +8946,7 @@
     }
   },
   {
-    "country": "Korea, Rep.",
+    "country": "South Korea",
     "density": {
       "1960": null,
       "1961": 267.113,
@@ -9159,7 +9159,7 @@
     }
   },
   {
-    "country": "Lao PDR",
+    "country": "Laos",
     "density": {
       "1960": null,
       "1961": 9.401,
@@ -9443,7 +9443,7 @@
     }
   },
   {
-    "country": "St. Lucia",
+    "country": "Saint Lucia",
     "density": {
       "1960": null,
       "1961": 153.262,
@@ -10366,7 +10366,7 @@
     }
   },
   {
-    "country": "Macao SAR, China",
+    "country": "Macau",
     "density": {
       "1960": null,
       "1961": 8666.15,
@@ -10437,7 +10437,7 @@
     }
   },
   {
-    "country": "St. Martin (French part)",
+    "country": "Saint Martin (French part)",
     "density": {
       "1960": null,
       "1961": null,
@@ -13703,7 +13703,7 @@
     }
   },
   {
-    "country": "Korea, Dem. People's Rep.",
+    "country": "North Korea",
     "density": {
       "1960": null,
       "1961": 99.582,
@@ -14342,7 +14342,7 @@
     }
   },
   {
-    "country": "Russian Federation",
+    "country": "Russia",
     "density": {
       "1960": null,
       "1961": null,
@@ -15691,7 +15691,7 @@
     }
   },
   {
-    "country": "Slovak Republic",
+    "country": "Slovakia",
     "density": {
       "1960": null,
       "1961": null,
@@ -16117,7 +16117,7 @@
     }
   },
   {
-    "country": "Syrian Arab Republic",
+    "country": "Syria",
     "density": {
       "1960": null,
       "1961": 26.202,
@@ -17324,7 +17324,7 @@
     }
   },
   {
-    "country": "Turkiye",
+    "country": "Turkey",
     "density": {
       "1960": null,
       "1961": 37.835,
@@ -17821,7 +17821,7 @@
     }
   },
   {
-    "country": "United States",
+    "country": "United States of America",
     "density": {
       "1960": null,
       "1961": 20.056,
@@ -17963,7 +17963,7 @@
     }
   },
   {
-    "country": "St. Vincent and the Grenadines",
+    "country": "Saint Vincent and the Grenadines",
     "density": {
       "1960": null,
       "1961": 220.179,
@@ -18247,7 +18247,7 @@
     }
   },
   {
-    "country": "Viet Nam",
+    "country": "Vietnam",
     "density": {
       "1960": null,
       "1961": 102.642,

@@ -12,7 +12,7 @@
     }
   },
   {
-    "country": "United States",
+    "country": "United States of America",
     "population": {
       "2026": 349035494
     }
@@ -84,7 +84,7 @@
     }
   },
   {
-    "country": "DR Congo",
+    "country": "Democratic Republic of the Congo",
     "population": {
       "2026": 116452162
     }
@@ -294,7 +294,7 @@
     }
   },
   {
-    "country": "Côte d'Ivoire",
+    "country": "Ivory Coast",
     "population": {
       "2026": 33494346
     }
@@ -546,7 +546,7 @@
     }
   },
   {
-    "country": "Czech Republic (Czechia)",
+    "country": "Czechia",
     "population": {
       "2026": 10527781
     }
@@ -708,7 +708,7 @@
     }
   },
   {
-    "country": "State of Palestine",
+    "country": "Palestine",
     "population": {
       "2026": 5692790
     }
@@ -996,7 +996,7 @@
     }
   },
   {
-    "country": "Macao",
+    "country": "Macau",
     "population": {
       "2026": 723188
     }
@@ -1116,7 +1116,7 @@
     }
   },
   {
-    "country": "Sao Tome & Principe",
+    "country": "São Tomé and Príncipe",
     "population": {
       "2026": 244994
     }
@@ -1164,7 +1164,7 @@
     }
   },
   {
-    "country": "Micronesia",
+    "country": "Federated States of Micronesia",
     "population": {
       "2026": 114183
     }
@@ -1182,7 +1182,7 @@
     }
   },
   {
-    "country": "St. Vincent & Grenadines",
+    "country": "Saint Vincent and the Grenadines",
     "population": {
       "2026": 99245
     }
@@ -1230,7 +1230,7 @@
     }
   },
   {
-    "country": "Faeroe Islands",
+    "country": "Faroe Islands",
     "population": {
       "2026": 56526
     }
@@ -1242,13 +1242,13 @@
     }
   },
   {
-    "country": "Turks and Caicos",
+    "country": "Turks and Caicos Islands",
     "population": {
       "2026": 47148
     }
   },
   {
-    "country": "Saint Kitts & Nevis",
+    "country": "Saint Kitts and Nevis",
     "population": {
       "2026": 46992
     }
@@ -1350,7 +1350,7 @@
     }
   },
   {
-    "country": "Wallis & Futuna",
+    "country": "Wallis and Futuna",
     "population": {
       "2026": 11113
     }
@@ -1362,7 +1362,7 @@
     }
   },
   {
-    "country": "Saint Pierre & Miquelon",
+    "country": "Saint Pierre and Miquelon",
     "population": {
       "2026": 5513
     }
