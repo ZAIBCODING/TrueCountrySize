@@ -28,6 +28,14 @@ export default function Header() {
               <span className="hidden sm:inline">True Size Map</span>
             </a>
 
+            <a
+              href="/historical"
+              className="whitespace-nowrap font-semibold text-gray-800 hover:text-green-600"
+            >
+              <span className="sm:hidden">Historical</span>
+              <span className="hidden sm:inline">Historical Map</span>
+            </a>
+
             <div className="relative">
               <button
                 onClick={() => setInfoOpen((current) => !current)}
