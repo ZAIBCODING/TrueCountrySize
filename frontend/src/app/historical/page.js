@@ -607,46 +607,42 @@ export default function EmpirePage() {
 
     const startingCountries = [
       {
-        name: "United States of America",
-        center: {
-          lng: -20,
-          lat: 18,
-        },
-        color: "#2563eb",
+        name: "Roman Empire",
+        year: 100,
+        center: { lng: 19.5, lat: 39 },
+        color: "#dc2626", // Red
       },
       {
-        name: "Canada",
-        center: {
-          lng: 15,
-          lat: 20,
-        },
-        color: "#dc2626",
+        name: "Mongol Empire",
+        year: 1279,
+        center: { lng: 10, lat: 15 },
+        color: "#2563eb", // Blue
       },
       {
-        name: "China",
-        center: {
-          lng: 0,
-          lat: 0,
-        },
-        color: "#f59e0b",
+        name: "British Empire",
+        year: 1920,
+        center: { lng: 40, lat: 18 },
+        color: "#16a34a", // Green
       },
       {
-        name: "India",
-        center: {
-          lng: 25,
-          lat: 2,
-        },
-        color: "#16a34a",
+        name: "Ottoman Empire",
+        year: 1600,
+        center: { lng: 24.5, lat: 31 },
+        color: "#f59e0b", // Gold
       },
     ];
 
     for (const item of startingCountries) {
-      const country = places.find((place) => {
-        return place.type === "Country" && place.name === item.name;
+      const historicalPlace = places.find((place) => {
+        return (
+          place.type === "Empire / Historical state" &&
+          place.name === item.name &&
+          place.year === item.year
+        );
       });
 
-      if (country) {
-        displayPlace(country, {
+      if (historicalPlace) {
+        displayPlace(historicalPlace, {
           center: item.center,
           color: item.color,
           fitToShape: false,
@@ -688,7 +684,7 @@ export default function EmpirePage() {
 
       {showDragHint && (
         <div
-          className={`pointer-events-none fixed left-1/2 top-24 z-50 -translate-x-1/2 rounded-full border border-slate-200/80 bg-white/90 px-4 py-2 text-center text-sm font-medium text-slate-600 shadow-md backdrop-blur-md transition-opacity duration-700 ${
+          className={`pointer-events-none fixed left-1/2 top-50 z-50 -translate-x-1/2 rounded-full border border-slate-200/80 bg-white/90 px-4 py-2 text-center text-sm font-medium text-slate-600 shadow-md backdrop-blur-md transition-opacity duration-700 ${
             fadeDragHint ? "opacity-0" : "opacity-100"
           }`}
         >
