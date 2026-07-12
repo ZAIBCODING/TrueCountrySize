@@ -4,12 +4,7 @@ import path from "path";
 export default function sitemap() {
   const baseUrl = "https://www.truecountrysize.ca";
 
-  const countriesDir = path.join(
-    process.cwd(),
-    "public",
-    "data",
-    "countries",
-  );
+  const countriesDir = path.join(process.cwd(), "public", "data", "countries");
 
   const countryUrls = fs
     .readdirSync(countriesDir)
