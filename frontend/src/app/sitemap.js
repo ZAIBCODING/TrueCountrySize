@@ -24,6 +24,10 @@ export default function sitemap() {
       lastModified: new Date(),
     },
     {
+      url: `${baseUrl}/historical/largest-empires`,
+      lastModified: new Date(),
+    },
+    {
       url: `${baseUrl}/economy`,
       lastModified: new Date(),
     },
