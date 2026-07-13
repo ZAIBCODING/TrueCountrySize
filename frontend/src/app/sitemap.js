@@ -20,6 +20,10 @@ export default function sitemap() {
       lastModified: new Date(),
     },
     {
+      url: `${baseUrl}/historical`,
+      lastModified: new Date(),
+    },
+    {
       url: `${baseUrl}/economy`,
       lastModified: new Date(),
     },
