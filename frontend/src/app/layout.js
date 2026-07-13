@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "TrueCountrySize",
+  title: "True Country Size",
   description:
     "Compare the real size of countries and regions with maps, and compare geography, economy, population, GDP, and more.",
   icons: {
