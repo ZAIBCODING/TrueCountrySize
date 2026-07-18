@@ -1,0 +1,41 @@
+{
+  "Header": {
+    "Maps": "Karten",
+    "True Size Map": "Karte in echter Größe",
+    "map1Description" : "Verschiebe die Länder und vergleiche ihre tatsächlichen Größen",
+    "Historical Map": "Historische Karte",
+    "map2Description" : "Erforsche historische Staaten, Königreiche und Imperien.",
+    "Country Info": "Länderinformationen",
+    "All Countries" : "Alle Länder",
+    "allcountriesdescription" : "Länderinformationen suchen und durchsuchen",
+    "Economy" : "Die Volkswirtschaft",
+    "economydescription" : "BIP, BIP pro Kopf, Inflation und mehr",
+    "Geography" : "Die Geographie",
+    "geographydescription" : "Fläche, Grenzen, Küstenlinie und mehr",
+    "General Info" : "Allgemeine Informationen",
+    "generalinfodescription": "Hauptstadt, Bevölkerung, Sprachen und mehr",
+    "Empire Info" : "Empire-Informationen",
+    "Largest Empires" : "Größte Imperien",
+    "largestempiresdesription" : "Vergleiche die größten Reiche der Menschheitsgeschichte",
+    "About" : "Über uns"
+  },
+  "HomePage": {
+    "title": "Compare the True Size of Countries",
+    "description": "Drag countries around the map and compare their real sizes."
+  },
+  "AreaPage": {
+    "title": "Countries by Area",
+    "description": "Compare countries by total land and water area.",
+    "country": "Country",
+    "area": "Area",
+    "rank": "Rank",
+    "largestFirst": "Largest first",
+    "smallestFirst": "Smallest first"
+  },
+  "Common": {
+    "unknown": "Unknown",
+    "search": "Search",
+    "year": "Year",
+    "source": "Source"
+  }
+}

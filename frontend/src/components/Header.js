@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useTranslations } from "next-intl";
 
 export default function Header() {
+  const t = useTranslations("Header");
+
   const [headerVisible, setHeaderVisible] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState(null);
@@ -54,68 +57,68 @@ export default function Header() {
 
             <div className="hidden items-center gap-7 text-sm md:flex lg:text-base">
               <HeaderDropdown
-                label="Maps"
+                label={t("Maps")}
                 open={openMenu === "maps"}
                 onToggle={() => toggleMenu("maps")}
               >
                 <DropdownLink
                   href="/"
-                  title="True Size Map"
-                  description="Move countries around and compare their true sizes."
+                  title={t("True Size Map")}
+                  description={t("map1Description")}
                   onClick={closeMenus}
                 />
 
                 <DropdownLink
                   href="/historical"
-                  title="Historical Map"
-                  description="Explore historical states, kingdoms, and empires."
+                  title={t("Historical Map")}
+                  description={t("map2Description")}
                   onClick={closeMenus}
                 />
               </HeaderDropdown>
 
               <HeaderDropdown
-                label="Country Info"
+                label={t("Country Info")}
                 open={openMenu === "countries"}
                 onToggle={() => toggleMenu("countries")}
               >
                 <DropdownLink
                   href="/country"
-                  title="All Countries"
-                  description="Search and browse country profiles."
+                  title={t("All Countries")}
+                  description={t("allcountriesdescription")}
                   onClick={closeMenus}
                 />
 
                 <DropdownLink
                   href="/economy"
-                  title="Economy"
-                  description="GDP, GDP per capita, inflation, and more."
+                  title={t("Economy")}
+                  description={t("economydescription")}
                   onClick={closeMenus}
                 />
 
                 <DropdownLink
                   href="/geography"
-                  title="Geography"
-                  description="Area, borders, coastline, and more."
+                  title={t("Geography")}
+                  description={t("geographydescription")}
                   onClick={closeMenus}
                 />
 
                 <DropdownLink
                   href="/general"
-                  title="General Info"
-                  description="Capital, population, languages, and more."
+                  title={t("General Info")}
+                  description={t("generalinfodescription")}
                   onClick={closeMenus}
                 />
               </HeaderDropdown>
 
               <HeaderDropdown
-                label="Empire Info"
+                label={t("Empire Info")}
                 open={openMenu === "empires"}
                 onToggle={() => toggleMenu("empires")}
               >
                 <DropdownLink
                   href="/historical/largest-empires"
-                  title="Largest Empires"
-                  description="Compare the largest empires in human history."
+                  title={t("Largest Empires")}
+                  description={t("largestempiresdesription")}
                   onClick={closeMenus}
                 />
               </HeaderDropdown>
@@ -125,7 +128,7 @@ export default function Header() {
                 onClick={closeMenus}
                 className="font-semibold text-gray-800 transition hover:text-emerald-700"
               >
-                About
+                {t("About")}
               </a>
             </div>
 
@@ -152,49 +155,49 @@ export default function Header() {
                 }}
                 className="hidden rounded-md border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-100 sm:block"
               >
-                Hide ↑
+                ↑
               </button>
             </div>
           </div>
 
           {mobileMenuOpen && (
             <div className="border-t border-gray-200 bg-white px-4 py-4 shadow-lg md:hidden">
-              <MobileSection title="Maps">
+              <MobileSection title={t("Maps")}>
                 <MobileLink
                   href="/"
-                  label="True Size Map"
+                  label={t("True Size Map")}
                   onClick={closeMenus}
                 />
 
                 <MobileLink
                   href="/historical"
-                  label="Historical Map"
+                  label={t("Historical Map")}
                   onClick={closeMenus}
                 />
               </MobileSection>
 
-              <MobileSection title="Country Info">
+              <MobileSection title={t("Country Info")}>
                 <MobileLink
                   href="/country"
-                  label="All Countries"
+                  label={t("All Countries")}
                   onClick={closeMenus}
                 />
 
                 <MobileLink
                   href="/economy"
-                  label="Economy"
+                  label={t("Economy")}
                   onClick={closeMenus}
                 />
 
                 <MobileLink
                   href="/geography"
-                  label="Geography"
+                  label={t("Geography")}
                   onClick={closeMenus}
                 />
 
                 <MobileLink
                   href="/general"
-                  label="General Info"
+                  label={t("General Info")}
                   onClick={closeMenus}
                 />
               </MobileSection>
@@ -202,7 +205,7 @@ export default function Header() {
               <MobileSection title="Empire Info">
                 <MobileLink
                   href="/historical/largest-empires"
-                  label="Largest Empires"
+                  label={t("Largest Empires")}
                   onClick={closeMenus}
                 />
               </MobileSection>
@@ -212,7 +215,7 @@ export default function Header() {
                 onClick={closeMenus}
                 className="block border-t border-gray-200 py-3 font-semibold text-gray-800 hover:text-emerald-700"
               >
-                About
+                {t("About")}
               </a>
             </div>
           )}
@@ -223,9 +226,9 @@ export default function Header() {
         <button
           type="button"
           onClick={() => setHeaderVisible(true)}
-          className="fixed right-4 top-2 z-50 rounded-full border border-gray-300 bg-white/95 px-3 py-1.5 text-sm shadow-md hover:bg-gray-100"
+          className="fixed right-8 top-2 z-50 rounded-full border border-gray-300 bg-white/95 px-3 py-1.5 text-sm shadow-md hover:bg-gray-100"
         >
-          Show ↓
+          ↓
         </button>
       )}
     </>

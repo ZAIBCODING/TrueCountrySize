@@ -1,0 +1,41 @@
+{
+  "Header": {
+    "Maps": "Cartes",
+    "True Size Map": "Carte en taille réelle",
+    "map1Description" : "Déplacez les pays et comparez leurs tailles réelles",
+    "Historical Map": "Carte historique",
+    "map2Description" : "Explorez les États, royaumes et empires historiques.",
+    "Country Info": "Informations sur le pays",
+    "All Countries" : "Tous les pays",
+    "allcountriesdescription" : "Rechercher et consulter les informations sur les pays",
+    "Economy" : "L'économie",
+    "economydescription" : "PIB, PIB par habitant, inflation et plus encore",
+    "Geography" : "Géographie",
+    "geographydescription" : "Superficie, frontières, littoral et plus encore",
+    "General Info" : "Informations Générales",
+    "generalinfodescription": "Capitale, population, langues et plus encore",
+    "Empire Info" : "Informations sur l'Empire",
+    "Largest Empires" : "Les plus grands empires",
+    "largestempiresdesription" : "Comparez les plus grands empires de l'histoire de l'humanité",
+    "About" : "Notre concept"
+  },
+  "HomePage": {
+    "title": "Comparez la taille réelle des pays",
+    "description": "Déplacez les pays sur la carte et comparez leurs tailles réelles."
+  },
+  "AreaPage": {
+    "title": "Pays par superficie",
+    "description": "Comparez les pays selon leur superficie totale.",
+    "country": "Pays",
+    "area": "Superficie",
+    "rank": "Rang",
+    "largestFirst": "Du plus grand au plus petit",
+    "smallestFirst": "Du plus petit au plus grand"
+  },
+  "Common": {
+    "unknown": "Inconnu",
+    "search": "Rechercher",
+    "year": "Année",
+    "source": "Source"
+  }
+}
