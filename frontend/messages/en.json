@@ -19,6 +19,27 @@
     "largestempiresdesription" : "Compare the largest empires in human history",
     "About" : "About"
   },
+  "Footer": {
+    "Countries" : "Countries",
+    "All Countries" : "All Countries",
+    "Historical" : "Historical",
+    "Largest Empires" : "Largest Empires",
+    "Economy" : "Economy",
+    "GDP" : "GDP",
+    "GDP per Capita" : "GDP per Capita",
+    "Imports" : "Imports",
+    "Exports" : "Exports",
+    "Inflation" : "Inflation",
+    "Unemployment" : "Unemployment",
+    "Geography" : "Geography",
+    "Area" : "Area",
+    "Borders" : "Borders",
+    "Coastline" : "Coastline",
+    "General" : "General Info",
+    "Capital" : "Capital",
+    "Population" : "Population",
+    "Population Density" : "Population Density"
+  },
   "MainPage": {
     "Drag countries around to compare their true sizes" : "Drag countries around to compare their true sizes",
     "Search country/region" : "Search country/region...",

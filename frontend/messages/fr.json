@@ -19,6 +19,27 @@
     "largestempiresdesription" : "Comparez les plus grands empires de l'histoire de l'humanité",
     "About" : "Notre concept"
   },
+  "Footer": {
+    "Countries" : "Pays",
+    "All Countries" : "Tous les pays",
+    "Historical" : "Historique",
+    "Largest Empires" : "Les plus grands empires",
+    "Economy" : "Économie",
+    "GDP" : "PIB",
+    "GDP per Capita" : "PIB par habitant",
+    "Imports" : "Importations",
+    "Exports" : "Exportations",
+    "Inflation" : "l'inflation",
+    "Unemployment" : "Chômage",
+    "Geography" : "Géographie",
+    "Area" : "Zone",
+    "Borders" : "Frontières",
+    "Coastline" : "Littoral",
+    "General" : "Informations Générales",
+    "Capital" : "La Capitale",
+    "Population" : "Population",
+    "Population Density" : "Densité de population"
+  },
   "MainPage": {
     "Drag countries around to compare their true sizes" : "Déplacez les pays pour comparer leurs tailles réelles",
     "Search country/region" : "Rechercher un pays/une région...",

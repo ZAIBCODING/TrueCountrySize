@@ -19,6 +19,27 @@
     "largestempiresdesription" : "Vergleiche die größten Reiche der Menschheitsgeschichte",
     "About" : "Über uns"
   },
+  "Footer": {
+    "Countries" : "Länder",
+    "All Countries" : "Alle Länder",
+    "Historical" : "Historisch",
+    "Largest Empires" : "Größte Imperien",
+    "Economy" : "Wirtschaft",
+    "GDP" : "BIP",
+    "GDP per Capita" : "BIP pro Kopf",
+    "Imports" : "Importe",
+    "Exports" : "Exporte",
+    "Inflation" : "Die Inflation",
+    "Unemployment" : "Arbeitslosigkeit",
+    "Geography" : "Geographie",
+    "Area" : "Bereich",
+    "Borders" : "Grenzen",
+    "Coastline" : "Küste",
+    "General" : "Allgemeine Informationen",
+    "Capital" : "Die Hauptstadt",
+    "Population" : "Bevölkerung",
+    "Population Density" : "Bevölkerungsdichte"
+  },
   "MainPage": {
     "Drag countries around to compare their true sizes" : "Verschieben Sie die Länder, um ihre tatsächlichen Größen zu vergleichen",
     "Search country/region" : "Land/Region suchen...",
