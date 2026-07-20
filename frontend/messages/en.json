@@ -81,5 +81,34 @@
     "Population, density, and capital cities" : "Population, density, and capital cities.",
     "Economy" : "Economy",
     "GDP, trade, inflation, and more" : "GDP, trade, inflation, and more."
+  },
+  "CountriesIndividualPage" : {
+    "Country Profile" : "Country Profile",
+    "Explore key information about" : "Explore key information about",
+    ", including population, area, coastline, borders, economy, and major indicators" : ", including population, area, coastline, borders, economy, and major indicators.",
+    "Country Data" : "Country Data",
+    "Quick facts and statistics" : "Quick facts and statistics",
+    "General" : "General Info",
+    "Capital City" : "Capital City",
+    "Unknown" : "Unknown",
+    "Population" : "Population",
+    "people" : "people",
+    "Population Density" : "Population Density",
+    "people per km²" : "people per km²"
+    ,"Geography" : "Geography",
+    "Total Area" : "Total Area",
+    "Coastline Length" : "Coastline Length",
+    "Land Border Length" : "Land Border Length",
+    "Number of Bordering Countries" : "Number of Bordering Countries",
+    "Economy" : "Economy",
+    "GDP" : "GDP",
+    "billion USD" : "billion USD",
+    "gdpPerCapita" : "GDP Per Capita",
+    "USD per person" : "USD per person",
+    "Imports" : "Imports",
+    "Exports" : "Exports",
+    "Economic Indicators" : "Economic Indicators",
+    "Inflation Rate" : "Inflation Rate",
+    "Unemployment Rate" : "Unemployment Rate"
   }
 }

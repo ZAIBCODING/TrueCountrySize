@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { getTranslations } from "next-intl/server";
 import fs from "fs/promises";
 import path from "path";
 import SiteFooter from "@/components/Footer";
@@ -73,6 +74,7 @@ function DataSection({ title, icon, items }) {
 
 export default async function CountryPage({ params }) {
   const { id } = await params;
+  const t = await getTranslations("CountriesIndividualPage");
 
   const filePath = path.join(
     process.cwd(),
@@ -107,7 +109,7 @@ export default async function CountryPage({ params }) {
 
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.35em] text-emerald-300">
-            Country Profile
+            {t("Country Profile")}
           </p>
 
           <div className="mt-5 h-1 w-16 bg-emerald-300" />
@@ -117,8 +119,10 @@ export default async function CountryPage({ params }) {
           </h1>
 
           <p className="mt-8 max-w-2xl text-xl leading-9 text-emerald-50">
-            Explore key information about {data.country}, including population,
-            area, coastline, borders, economy, and major indicators.
+            {t("Explore key information about")} {data.country}"
+            {t(
+              ", including population, area, coastline, borders, economy, and major indicators",
+            )}
           </p>
         </div>
       </section>
@@ -126,53 +130,53 @@ export default async function CountryPage({ params }) {
       <section className="mx-auto max-w-6xl px-8 py-16">
         <div className="mb-10">
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-            Country Data
+            {t("Country Data")}
           </p>
 
           <h2 className="mt-4 text-4xl font-bold tracking-tight">
-            Quick facts and statistics.
+            {t("Quick facts and statistics")}
           </h2>
         </div>
 
         <div className="rounded-3xl border border-emerald-100 bg-white px-6 py-2 shadow-sm md:px-10">
           <DataSection
-            title="General"
+            title={t("General")}
             icon="👥"
             items={[
-              ["Capital City", data.capital ?? "Unknown"],
-              ["Population", withYear(population, "people")],
-              ["Population Density", withYear(density, "people per km²")],
+              [t("Capital City"), data.capital ?? t("Unknown")],
+              [t("Population"), withYear(population, t("people"))],
+              [t("Population Density"), withYear(density, t("people per km²"))],
             ]}
           />
 
           <DataSection
-            title="Geography"
+            title={t("Geography")}
             icon="🌍"
             items={[
-              ["Total Area", `${formatNumber(data.area)} km²`],
-              ["Coastline Length", `${formatNumber(data.coastline)} km`],
-              ["Land Border Length", `${formatNumber(data.borderLength)} km`],
-              ["Number of Bordering Countries", formatNumber(data.borderCount)],
+              [t("Total Area"), `${formatNumber(data.area)} km²`],
+              [t("Coastline Length"), `${formatNumber(data.coastline)} km`],
+              [t("Land Border Length"), `${formatNumber(data.borderLength)} km`],
+              [t("Number of Bordering Countries"), formatNumber(data.borderCount)],
             ]}
           />
 
           <DataSection
-            title="Economy"
+            title={t("Economy")}
             icon="📈"
             items={[
-              ["GDP", withYear(gdp, "billion USD")],
-              ["GDP Per Capita", withYear(gdpPerCapita, "USD per person")],
-              ["Imports", withYear(imports, "USD")],
-              ["Exports", withYear(exports, "USD")],
+              [t("GDP"), withYear(gdp, t("billion USD"))],
+              [t("gdpPerCapita"), withYear(gdpPerCapita, t("USD per person"))],
+              [t("Imports"), withYear(imports, "USD")],
+              [t("Exports"), withYear(exports, "USD")],
             ]}
           />
 
           <DataSection
-            title="Economic Indicators"
+            title={t("Economic Indicators")}
             icon="📊"
             items={[
-              ["Inflation Rate", withYear(inflation, "%")],
-              ["Unemployment Rate", withYear(unemployment, "%")],
+              [t("Inflation Rate"), withYear(inflation, "%")],
+              [t("Unemployment Rate"), withYear(unemployment, "%")],
             ]}
           />
         </div>
