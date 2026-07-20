@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import SiteFooter from "@/components/Footer";
+import { useTranslations } from "next-intl";
 
 const COUNTRIES = [
   "Afghanistan",
@@ -212,6 +213,8 @@ function slugifyCountryName(name) {
 }
 
 export default function CountriesPage() {
+  const t = useTranslations("CountriesPage");
+
   const [query, setQuery] = useState("");
 
   const filteredCountries = useMemo(() => {
@@ -228,20 +231,19 @@ export default function CountriesPage() {
 
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.35em] text-emerald-300">
-            Country Information
+            {t("Country Information")}
           </p>
 
           <div className="mt-5 h-1 w-16 bg-emerald-300" />
 
           <h1 className="mt-10 max-w-3xl font-serif text-6xl leading-[0.95] tracking-tight drop-shadow-lg md:text-7xl">
-            Explore every
+            {t("Explore every")}
             <br />
-            country clearly.
+            {t("country clearly")}
           </h1>
 
           <p className="mt-8 max-w-2xl text-xl leading-9 text-emerald-50">
-            Search for a country or choose one from the alphabetical list to
-            view its geography, population, economy, borders, and more.
+            {t("Search for a country")}
           </p>
 
           <div className="mt-10 max-w-2xl">
@@ -260,18 +262,16 @@ export default function CountriesPage() {
         <div className="mb-10 grid gap-8 md:grid-cols-[1fr_1.4fr]">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-              Browse Countries
+              {t("Browse Countries")}
             </p>
 
             <h2 className="mt-4 text-4xl font-bold tracking-tight">
-              Choose a country.
+              {t("Choose a country")}
             </h2>
           </div>
 
           <p className="leading-7 text-slate-600">
-            The list below is organized alphabetically. Each country page uses
-            normalized data so names stay consistent across area, population,
-            density, capital, borders, coastline, and economic datasets.
+            {t("The list below")}
           </p>
         </div>
 
@@ -297,14 +297,14 @@ export default function CountriesPage() {
       <section className="bg-emerald-50/70 px-8 py-14">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-            Data Included
+            {t("Data Included")}
           </p>
 
           <div className="mt-8 grid gap-8 sm:grid-cols-3">
             {[
-              ["🌍", "Geography", "Area, borders, coastline length."],
-              ["👥", "General", "Population, density, and capital cities."],
-              ["📈", "Economy", "GDP, trade, inflation, and more ."],
+              ["🌍", t("Geography"), t("Area, borders, coastline length")],
+              ["👥", t("General"), t("Population, density, and capital cities")],
+              ["📈", t("Economy"), t("GDP, trade, inflation, and more")],
             ].map(([icon, title, text]) => (
               <div key={title}>
                 <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">

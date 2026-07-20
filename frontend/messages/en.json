@@ -65,5 +65,21 @@
     "Select it to place its outline on the map" : "Select it to place its outline on the map.",
     "Drag it to different parts of the world to compare its true size" : "Drag it to different parts of the world to compare its true size.",
     "Countries can look larger or smaller" : "Countries/Empires can look larger or smaller on flat maps depending on where they are located. This tool helps make those differences easier to see."
+  },
+  "CountriesPage" : {
+    "Country Information" : "Country Information",
+    "Explore every" : "Explore every",
+    "country clearly" : "country clearly",
+    "Search for a country" : "Search for a country or choose one from the alphabetical list to view its geography, population, economy, borders, and more.",
+    "Browse Countries" : "Browse Countries",
+    "Choose a country" : "Choose a country",
+    "The list below" : "The list below is organized alphabetically. Each country page uses normalized data so names stay consistent across area, population, density, capital, borders, coastline, and economic datasets.",
+    "Data Included" : "Data Included",
+    "Geography" : "Geography",
+    "Area, borders, coastline length" : "Area, borders, coastline length.",
+    "General" : "General Info",
+    "Population, density, and capital cities" : "Population, density, and capital cities.",
+    "Economy" : "Economy",
+    "GDP, trade, inflation, and more" : "GDP, trade, inflation, and more."
   }
 }

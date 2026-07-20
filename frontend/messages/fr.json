@@ -65,5 +65,21 @@
     "Select it to place its outline on the map" : "Sélectionnez-le pour placer son contour sur la carte.",
     "Drag it to different parts of the world to compare its true size" : "Faites-le glisser dans différentes parties du monde pour comparer sa taille réelle.",
     "Countries can look larger or smaller" : "Sur les cartes planes, les pays et les empires peuvent paraître plus grands ou plus petits selon leur situation géographique. Cet outil permet de mieux visualiser ces différences."
+  },
+  "CountriesPage" : {
+    "Country Information" : "Informations sur le pays",
+    "Explore every" : "Explorez clairement",
+    "country clearly" : "chaque pays",
+    "Search for a country" : "Recherchez un pays ou choisissez-en un dans la liste alphabétique pour consulter sa géographie, sa population, son économie, ses frontières, etc.",
+    "Browse Countries" : "Parcourir les pays",
+    "Choose a country" : "Choisissez un pays",
+    "The list below" : "La liste ci-dessous est classée par ordre alphabétique. Chaque page pays utilise des données normalisées afin de garantir la cohérence des noms pour les données relatives à la superficie, la population, la densité, la capitale, les frontières, le littoral et les données économiques.",
+    "Data Included" : "Données incluses",
+    "Geography" : "Géographie",
+    "Area, borders, coastline length" : "Superficie, frontières, longueur du littoral.",
+    "General" : "Informations Générales",
+    "Population, density, and capital cities" : "Population, densité et capitales.",
+    "Economy" : "Économie",
+    "GDP, trade, inflation, and more" : "PIB, commerce, inflation et plus encore."
   }
 }
