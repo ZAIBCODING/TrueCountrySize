@@ -1,7 +1,7 @@
 {
   "Header": {
-    "Maps": "Karten",
-    "True Size Map": "Karte in echter Größe",
+    "Maps" : "Karten",
+    "True Size Map" : "Karte in echter Größe",
     "map1Description" : "Verschiebe die Länder und vergleiche ihre tatsächlichen Größen",
     "Historical Map": "Historische Karte",
     "map2Description" : "Erforsche historische Staaten, Königreiche und Imperien.",
@@ -19,23 +19,16 @@
     "largestempiresdesription" : "Vergleiche die größten Reiche der Menschheitsgeschichte",
     "About" : "Über uns"
   },
-  "HomePage": {
-    "title": "Compare the True Size of Countries",
-    "description": "Drag countries around the map and compare their real sizes."
-  },
-  "AreaPage": {
-    "title": "Countries by Area",
-    "description": "Compare countries by total land and water area.",
-    "country": "Country",
-    "area": "Area",
-    "rank": "Rank",
-    "largestFirst": "Largest first",
-    "smallestFirst": "Smallest first"
-  },
-  "Common": {
-    "unknown": "Unknown",
-    "search": "Search",
-    "year": "Year",
-    "source": "Source"
+  "MainPage": {
+    "Drag countries around to compare their true sizes" : "Verschieben Sie die Länder, um ihre tatsächlichen Größen zu vergleichen",
+    "Search country/region" : "Land/Region suchen...",
+    "Remove All Countries" : "Alle Länder entfernen",
+    "Reset Zoom" : "Zoom zurücksetzen",
+    "How this map works" : "So funktioniert diese Karte",
+    "TrueCountrySize lets you compare" : "Mit TrueCountrySize können Sie die tatsächliche Größe von Ländern und Regionen vergleichen, indem Sie diese auf der Weltkarte verschieben.",
+    "Search for a country or region" : "Suche nach einem Land oder einer Region",
+    "Select it to place its outline on the map" : "Wählen Sie es aus, um seinen Umriss auf der Karte zu platzieren.",
+    "Drag it to different parts of the world to compare its true size" : "Ziehen Sie es in verschiedene Teile der Welt, um seine wahre Größe zu vergleichen.",
+    "Countries can look larger or smaller" : "Länder können auf flachen Karten je nach ihrer Lage größer oder kleiner erscheinen. Dieses Tool hilft, diese Unterschiede besser sichtbar zu machen."
   }
 }

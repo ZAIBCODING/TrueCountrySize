@@ -1,7 +1,7 @@
 {
   "Header": {
-    "Maps": "Maps",
-    "True Size Map": "True Size Map",
+    "Maps" : "Maps",
+    "True Size Map" : "True Size Map",
     "map1Description" : "Move countries around and compare their true sizes",
     "Historical Map": "Historical Map",
     "map2Description" : "Explore historical states, kingdoms, and empires",
@@ -19,23 +19,16 @@
     "largestempiresdesription" : "Compare the largest empires in human history",
     "About" : "About"
   },
-  "HomePage": {
-    "title": "Compare the True Size of Countries",
-    "description": "Drag countries around the map and compare their real sizes."
-  },
-  "AreaPage": {
-    "title": "Countries by Area",
-    "description": "Compare countries by total land and water area.",
-    "country": "Country",
-    "area": "Area",
-    "rank": "Rank",
-    "largestFirst": "Largest first",
-    "smallestFirst": "Smallest first"
-  },
-  "Common": {
-    "unknown": "Unknown",
-    "search": "Search",
-    "year": "Year",
-    "source": "Source"
+  "MainPage": {
+    "Drag countries around to compare their true sizes" : "Drag countries around to compare their true sizes",
+    "Search country/region" : "Search country/region...",
+    "Remove All Countries" : "Remove All Countries",
+    "Reset Zoom" : "Reset Zoom",
+    "How this map works" : "How this map works",
+    "TrueCountrySize lets you compare" : "TrueCountrySize lets you compare the real size of countries and regions by moving them around the world map.",
+    "Search for a country or region" : "Search for a country or region.",
+    "Select it to place its outline on the map" : "Select it to place its outline on the map.",
+    "Drag it to different parts of the world to compare its true size" : "Drag it to different parts of the world to compare its true size.",
+    "Countries can look larger or smaller" : "Countries can look larger or smaller on flat maps depending on where they are located. This tool helps make those differences easier to see."
   }
 }

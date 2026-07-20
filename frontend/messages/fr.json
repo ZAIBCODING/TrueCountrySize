@@ -1,7 +1,7 @@
 {
   "Header": {
-    "Maps": "Cartes",
-    "True Size Map": "Carte en taille réelle",
+    "Maps" : "Cartes",
+    "True Size Map" : "Carte en taille réelle",
     "map1Description" : "Déplacez les pays et comparez leurs tailles réelles",
     "Historical Map": "Carte historique",
     "map2Description" : "Explorez les États, royaumes et empires historiques.",
@@ -19,23 +19,16 @@
     "largestempiresdesription" : "Comparez les plus grands empires de l'histoire de l'humanité",
     "About" : "Notre concept"
   },
-  "HomePage": {
-    "title": "Comparez la taille réelle des pays",
-    "description": "Déplacez les pays sur la carte et comparez leurs tailles réelles."
-  },
-  "AreaPage": {
-    "title": "Pays par superficie",
-    "description": "Comparez les pays selon leur superficie totale.",
-    "country": "Pays",
-    "area": "Superficie",
-    "rank": "Rang",
-    "largestFirst": "Du plus grand au plus petit",
-    "smallestFirst": "Du plus petit au plus grand"
-  },
-  "Common": {
-    "unknown": "Inconnu",
-    "search": "Rechercher",
-    "year": "Année",
-    "source": "Source"
+  "MainPage": {
+    "Drag countries around to compare their true sizes" : "Déplacez les pays pour comparer leurs tailles réelles",
+    "Search country/region" : "Rechercher un pays/une région...",
+    "Remove All Countries" : "Supprimer tous les pays",
+    "Reset Zoom" : "Réinitialiser le zoom",
+    "How this map works" : "Comment fonctionne cette carte",
+    "TrueCountrySize lets you compare" : "TrueCountrySize vous permet de comparer la taille réelle des pays et des régions en les déplaçant sur la carte du monde.",
+    "Search for a country or region" : "Rechercher un pays ou une région",
+    "Select it to place its outline on the map" : "Sélectionnez-le pour placer son contour sur la carte.",
+    "Drag it to different parts of the world to compare its true size" : "Faites-le glisser dans différentes parties du monde pour comparer sa taille réelle.",
+    "Countries can look larger or smaller" : "Sur une carte plane, les pays peuvent paraître plus grands ou plus petits selon leur situation géographique. Cet outil permet de mieux visualiser ces différences."
   }
 }

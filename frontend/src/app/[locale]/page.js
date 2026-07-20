@@ -5,6 +5,7 @@ import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Fuse from "fuse.js";
 import * as turf from "@turf/turf";
+import { useTranslations } from "next-intl";
 
 const countryColors = [
   "#ef4444",
@@ -67,6 +68,8 @@ const searchPlaces = (query, places, setResults) => {
 };
 
 export default function Home() {
+  const t = useTranslations("MainPage");
+
   const [query, setQuery] = useState("");
   const [results, setResults] = useState([]);
   const searchBoxRef = useRef(null);
@@ -526,7 +529,7 @@ export default function Home() {
               fadeDragHint ? "opacity-0" : "opacity-100"
             }`}
           >
-            Drag countries around to compare their true sizes.
+            {t("Drag countries around to compare their true sizes")}
           </div>
         )}
         <div
@@ -566,7 +569,7 @@ export default function Home() {
               <input
                 type="text"
                 value={query}
-                placeholder="Search country/region..."
+                placeholder={t("Search country/region")}
                 onChange={(e) => {
                   const value = e.target.value;
                   setQuery(value);
@@ -711,7 +714,7 @@ export default function Home() {
         </div>
       )}
       <button
-        title="Reset Zoom"
+        title={t("Reset Zoom")}
         style={{
           position: "absolute",
           bottom: "20px",
@@ -738,7 +741,7 @@ export default function Home() {
         🌎
       </button>
       <button
-        title="Remove All Countries"
+        title={t("Remove All Countries")}
         style={{
           position: "absolute",
           bottom: "70px",
@@ -764,7 +767,7 @@ export default function Home() {
           <div className="mb-3 w-80 rounded-xl border border-slate-200 bg-white p-5 text-slate-800 shadow-xl">
             <div className="mb-3 flex items-start justify-between gap-4">
               <h2 className="text-lg font-bold text-slate-900">
-                How this map works
+                {t("How this map works")}
               </h2>
 
               <button
@@ -777,31 +780,30 @@ export default function Home() {
             </div>
 
             <p className="text-sm leading-6 text-slate-600">
-              TrueCountrySize lets you compare the real size of countries and
-              regions by moving them around the world map.
+              {t("TrueCountrySize lets you compare")}
             </p>
 
             <div className="mt-4 space-y-3 text-sm text-slate-600">
               <p>
-                <span className="font-bold text-slate-800">1.</span> Search for
-                a country or region.
+                <span className="font-bold text-slate-800">1.</span>{" "}
+                {t("Search for a country or region")}
               </p>
 
               <p>
-                <span className="font-bold text-slate-800">2.</span> Select it
-                to place its outline on the map.
+                <span className="font-bold text-slate-800">2.</span>{" "}
+                {t("Select it to place its outline on the map")}
               </p>
 
               <p>
-                <span className="font-bold text-slate-800">3.</span> Drag it to
-                different parts of the world to compare its true size.
+                <span className="font-bold text-slate-800">3.</span>{" "}
+                {t(
+                  "Drag it to different parts of the world to compare its true size",
+                )}
               </p>
             </div>
 
             <p className="mt-4 text-xs leading-5 text-slate-500">
-              Countries can look larger or smaller on flat maps depending on
-              where they are located. This tool helps make those differences
-              easier to see.
+              {t("Countries can look larger or smaller")}
             </p>
           </div>
         )}
