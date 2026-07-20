@@ -29,6 +29,20 @@
     "Search for a country or region" : "Rechercher un pays ou une région",
     "Select it to place its outline on the map" : "Sélectionnez-le pour placer son contour sur la carte.",
     "Drag it to different parts of the world to compare its true size" : "Faites-le glisser dans différentes parties du monde pour comparer sa taille réelle.",
-    "Countries can look larger or smaller" : "Sur une carte plane, les pays peuvent paraître plus grands ou plus petits selon leur situation géographique. Cet outil permet de mieux visualiser ces différences."
+    "Countries can look larger or smaller" : "Sur une carte plane, les pays peuvent paraître plus grands ou plus petits selon leur situation géographique. Cet outil permet de mieux visualiser ces différences.",
+    "Choose colour" : "🎨 Choisissez la couleur"
+  },
+  "HistoricalMainPage": {
+    "Drag countries and empires around to compare their true sizes" : "Déplacez les pays et les empires pour comparer leurs tailles réelles",
+    "Search country, region, or empire" : "Rechercher un pays, une région ou un empire...",
+    "Choose colour" : "🎨 Choisissez la couleur",
+    "Remove all shapes" : "Supprimer toutes les formes",
+    "Reset zoom" : "Réinitialiser le zoom",
+    "How this map works" : "Comment fonctionne cette carte",
+    "TrueCountrySize lets you compare" : "TrueCountrySize vous permet de comparer la taille réelle des pays et des empires en les déplaçant sur la carte du monde.",
+    "Search for a country, region or empire" : "Rechercher un pays, une région ou un empire.",
+    "Select it to place its outline on the map" : "Sélectionnez-le pour placer son contour sur la carte.",
+    "Drag it to different parts of the world to compare its true size" : "Faites-le glisser dans différentes parties du monde pour comparer sa taille réelle.",
+    "Countries can look larger or smaller" : "Sur les cartes planes, les pays et les empires peuvent paraître plus grands ou plus petits selon leur situation géographique. Cet outil permet de mieux visualiser ces différences."
   }
 }

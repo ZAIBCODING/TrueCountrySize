@@ -5,6 +5,7 @@ import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Fuse from "fuse.js";
 import * as turf from "@turf/turf";
+import { useTranslations } from "next-intl";
 
 const HISTORICAL_DATA_ROOT = "/data/historical-basemaps-master";
 const HISTORICAL_INDEX_URL = `${HISTORICAL_DATA_ROOT}/index.json`;
@@ -131,6 +132,8 @@ function moveFeatureToCenter(originalData, newCenter) {
 }
 
 export default function EmpirePage() {
+  const t = useTranslations("HistoricalMainPage");
+
   const mapContainerRef = useRef(null);
   const mapRef = useRef(null);
   const searchBoxRef = useRef(null);
@@ -688,7 +691,7 @@ export default function EmpirePage() {
             fadeDragHint ? "opacity-0" : "opacity-100"
           }`}
         >
-          Drag countries and empires around to compare their true sizes.
+          {t("Drag countries and empires around to compare their true sizes")}
         </div>
       )}
 
@@ -703,7 +706,7 @@ export default function EmpirePage() {
             <input
               type="text"
               value={query}
-              placeholder="Search country, region, or empire..."
+              placeholder={t("Search country, region, or empire")}
               onChange={(event) => searchPlaces(event.target.value)}
               className="w-full border-none bg-transparent text-[15px] font-medium text-slate-900 outline-none placeholder:text-slate-400"
             />
@@ -743,7 +746,7 @@ export default function EmpirePage() {
       {colorMenu.open && (
         <div className="absolute left-4 top-40 z-30 w-[calc(100%-2rem)] max-w-xs rounded-2xl border border-black/10 bg-white/95 p-4 shadow-2xl backdrop-blur-md sm:left-5">
           <div className="mb-3 flex items-center justify-between font-bold text-slate-900">
-            <span>Choose colour</span>
+            <span>{t("Choose colour")}</span>
 
             <button
               type="button"
@@ -797,7 +800,7 @@ export default function EmpirePage() {
       <div className="absolute bottom-5 right-5 z-20 flex flex-col gap-2">
         <button
           type="button"
-          title="Remove all shapes"
+          title={t("Remove all shapes")}
           onClick={clearAllShapes}
           className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-300 bg-white text-xl shadow-md hover:bg-slate-50"
         >
@@ -806,7 +809,7 @@ export default function EmpirePage() {
 
         <button
           type="button"
-          title="Reset zoom"
+          title={t("Reset zoom")}
           onClick={() =>
             mapRef.current?.flyTo({
               center: [0, 20],
@@ -824,14 +827,13 @@ export default function EmpirePage() {
 
       <div className="absolute bottom-4 left-4 z-20">
         {showMapInfo && (
-          <div className="mb-3 w-[calc(100vw-2rem)] max-w-sm rounded-xl border border-slate-200 bg-white p-5 text-slate-800 shadow-xl">
+          <div className="mb-3 w-80 rounded-xl border border-slate-200 bg-white p-5 text-slate-800 shadow-xl">
             <div className="mb-3 flex items-start justify-between gap-4">
               <h2 className="text-lg font-bold text-slate-900">
-                How the empire map works
+                {t("How this map works")}
               </h2>
 
               <button
-                type="button"
                 onClick={() => setShowMapInfo(false)}
                 className="text-xl leading-none text-slate-400 hover:text-slate-700"
                 aria-label="Close map help"
@@ -841,32 +843,30 @@ export default function EmpirePage() {
             </div>
 
             <p className="text-sm leading-6 text-slate-600">
-              Search for a modern country, region, empire, civilization, or
-              historical state. Historical results include the year represented
-              by that boundary file.
+              {t("TrueCountrySize lets you compare")}
             </p>
 
-            <div className="mt-4 space-y-2 text-sm text-slate-600">
+            <div className="mt-4 space-y-3 text-sm text-slate-600">
               <p>
-                <strong className="text-slate-800">Drag</strong> a shape to
-                compare its size elsewhere.
+                <span className="font-bold text-slate-800">1.</span>{" "}
+                {t("Search for a country, region or empire")}
               </p>
 
               <p>
-                <strong className="text-slate-800">Double-click</strong> a shape
-                to change its colour.
+                <span className="font-bold text-slate-800">2.</span>{" "}
+                {t("Select it to place its outline on the map")}
               </p>
 
               <p>
-                <strong className="text-slate-800">Right-click</strong> a shape
-                to remove it.
+                <span className="font-bold text-slate-800">3.</span>{" "}
+                {t(
+                  "Drag it to different parts of the world to compare its true size",
+                )}
               </p>
             </div>
 
             <p className="mt-4 text-xs leading-5 text-slate-500">
-              Historical borders are approximate and can be disputed, especially
-              for ancient periods where modern territorial borders did not
-              exist.
+              {t("Countries can look larger or smaller")}
             </p>
           </div>
         )}

@@ -666,7 +666,7 @@ export default function Home() {
               fontSize: "16px",
             }}
           >
-            <span>🎨 Choose color</span>
+            <span> {t("Choose colour")}</span>
 
             <button
               onClick={() =>

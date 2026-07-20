@@ -29,6 +29,20 @@
     "Search for a country or region" : "Search for a country or region.",
     "Select it to place its outline on the map" : "Select it to place its outline on the map.",
     "Drag it to different parts of the world to compare its true size" : "Drag it to different parts of the world to compare its true size.",
-    "Countries can look larger or smaller" : "Countries can look larger or smaller on flat maps depending on where they are located. This tool helps make those differences easier to see."
+    "Countries can look larger or smaller" : "Countries can look larger or smaller on flat maps depending on where they are located. This tool helps make those differences easier to see.",
+    "Choose colour" : "🎨 Choose colour"
+  },
+  "HistoricalMainPage": {
+    "Drag countries and empires around to compare their true sizes" : "Drag countries and empires around to compare their true sizes",
+    "Search country, region, or empire" : "Search country, region, or empire...",
+    "Choose colour" : "🎨 Choose colour",
+    "Remove all shapes" : "Remove all shapes",
+    "Reset zoom" : "Reset zoom",
+    "How this map works" : "How this map works",
+    "TrueCountrySize lets you compare" : "TrueCountrySize lets you compare the real size of countries and empires by moving them around the world map.",
+    "Search for a country, region or empire" : "Search for a country, region or empire.",
+    "Select it to place its outline on the map" : "Select it to place its outline on the map.",
+    "Drag it to different parts of the world to compare its true size" : "Drag it to different parts of the world to compare its true size.",
+    "Countries can look larger or smaller" : "Countries/Empires can look larger or smaller on flat maps depending on where they are located. This tool helps make those differences easier to see."
   }
 }
