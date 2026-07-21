@@ -110,5 +110,53 @@
     "Economic Indicators" : "Indicateurs économiques",
     "Inflation Rate" : "Taux d'inflation",
     "Unemployment Rate" : "Taux de chômage"
+  },
+  "Economy" : {
+    "Country Info" : "Informations sur le pays",
+    "Economy by country" : "Économie par pays",
+    "Explore GDP, GDP per capita, inflation, trade, and unemployment for countries around the world" : "Explorez le PIB, le PIB par habitant, l'inflation, le commerce et le chômage des pays du monde entier.",
+    "Economy Topics" : "Sujets d'économie",
+    "Choose a statistic to explore" : "Choisissez une statistique à explorer",
+    "View page" : "Afficher la page",
+    "GDP" : "PIB",
+    "Compare the total economic output of every country" : "Comparez la taille économique totale de chaque pays.",
+    "GDP per Capita" : "PIB par habitant",
+    "Compare average economic output per person" : "Comparer la production économique moyenne par personne.",
+    "Inflation" : "l'inflation",
+    "See how prices are changing across countries" : "Observez comment les prix évoluent d'un pays à l'autre.",
+    "Exports" : "Exportations",
+    "Explore what countries sell to the world" : "Découvrez quels pays exportent vers le monde.",
+    "Imports" : "Importations",
+    "Explore what countries buy from the world" : "Découvrez quels pays achètent dans le monde.",
+    "Unemployment" : "Chômage",
+    "Compare unemployment rates by country" : "Comparer les taux de chômage par pays."
+  },
+  "General" : {
+    "Country Info" : "Informations sur le pays",
+    "General country information" : "Informations générales sur le pays",
+    "Explore capitals, population, and density for countries around the world" : "Explorez les capitales, la population et la densité des pays du monde entier.",
+    "General Topics" : "Sujets généraux",
+    "Choose a topic to explore" : "Choisissez un sujet à explorer",
+    "View page" : "Afficher la page",
+    "Capital" : "La Capitale",
+    "Explore the official capital city of every country" : "Explorez la capitale officielle de chaque pays.",
+    "Population" : "Population",
+    "Explore how many people live in each country" : "Découvrez le nombre d'habitants de chaque pays.",
+    "Population Density" : "Densité de population",
+    "Compare how crowded countries are by area" : "Comparez la densité de population des pays en fonction de leur superficie."
+  },
+  "Geography" : {
+    "Country Info" : "Informations sur le pays",
+    "Geography by country" : "Géographie par pays",
+    "Explore area, borders, and coastlines for countries around the world" : "Explorez les superficies, les frontières et les côtes des pays du monde entier.",
+    "Geography Topics" : "Sujets de géographie",
+    "Choose a statistic to explore" : "Choisissez une statistique à explorer",
+    "View page" : "Afficher la page",
+    "Area" : "Zone",
+    "Compare the total surface area of every country" : "Comparez la superficie totale de chaque pays.",
+    "Borders" : "Frontières",
+    "Explore land border length and the number of countries each country borders" : "Erkunden Sie die Länge der Landgrenzen und die Anzahl der Länder, an die jedes Land grenzt.",
+    "Coastline" : "Littoral",
+    "Compare coastline length across countries" : "Comparer la longueur des côtes entre les pays."
   }
 }

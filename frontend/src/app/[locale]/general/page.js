@@ -1,18 +1,22 @@
+import { useTranslations } from "next-intl";
+
 export default function GeneralInfo() {
+  const t = useTranslations("General");
+
   const generalPages = [
     {
-      title: "Capital",
-      description: "Explore the official capital city of every country.",
+      title: t("Capital"),
+      description: t("Explore the official capital city of every country"),
       href: "/general/capital",
     },
     {
-      title: "Population",
-      description: "Explore how many people live in each country.",
+      title: t("Population"),
+      description: t("Explore how many people live in each country"),
       href: "/general/population",
     },
     {
-      title: "Population Density",
-      description: "Compare how crowded countries are by area.",
+      title: t("Population Density"),
+      description: t("Compare how crowded countries are by area"),
       href: "/general/density",
     },
   ];
@@ -29,16 +33,15 @@ export default function GeneralInfo() {
 
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            Country Info
+            {t("Country Info")}
           </p>
 
           <h1 className="mt-5 max-w-3xl text-5xl font-bold tracking-tight">
-            General country information.
+            {t("General country information")}
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore capitals, population, and density for countries around the
-            world.
+            {t("Explore capitals, population, and density for countries around the world")}
           </p>
         </div>
       </section>
@@ -46,10 +49,10 @@ export default function GeneralInfo() {
       <section className="mx-auto max-w-6xl px-8 py-16">
         <div className="mb-10">
           <p className="text-sm font-bold uppercase tracking-[0.25em] text-emerald-700">
-            General Topics
+            {t("General Topics")}
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight">
-            Choose a topic to explore.
+            {t("Choose a topic to explore")}
           </h2>
         </div>
 
@@ -75,7 +78,7 @@ export default function GeneralInfo() {
               </p>
 
               <p className="mt-5 text-sm font-bold text-emerald-700">
-                View page →
+                {t("View page")} →
               </p>
             </a>
           ))}

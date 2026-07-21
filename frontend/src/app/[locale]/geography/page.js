@@ -1,19 +1,24 @@
+import { useTranslations } from "next-intl";
+
 export default function Geography() {
+  const t = useTranslations("Geography");
+
   const geographyPages = [
     {
-      title: "Area",
-      description: "Compare the total surface area of every country.",
+      title: t("Area"),
+      description: t("Compare the total surface area of every country"),
       href: "/geography/area",
     },
     {
-      title: "Borders",
-      description:
-        "Explore land border length and the number of countries each country borders.",
+      title: t("Borders"),
+      description: t(
+        "Explore land border length and the number of countries each country borders",
+      ),
       href: "/geography/borders",
     },
     {
-      title: "Coastline",
-      description: "Compare coastline length across countries.",
+      title: t("Coastline"),
+      description: t("Compare coastline length across countries"),
       href: "/geography/coastline",
     },
   ];
@@ -30,16 +35,17 @@ export default function Geography() {
 
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            Country Info
+            {t("Country Info")}
           </p>
 
           <h1 className="mt-5 max-w-3xl text-5xl font-bold tracking-tight">
-            Geography by country.
+            {t("Geography by country")}
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore area, borders, and coastlines for countries around the
-            world.
+            {t(
+              "Explore area, borders, and coastlines for countries around the world",
+            )}
           </p>
         </div>
       </section>
@@ -47,10 +53,10 @@ export default function Geography() {
       <section className="mx-auto max-w-6xl px-8 py-16">
         <div className="mb-10">
           <p className="text-sm font-bold uppercase tracking-[0.25em] text-emerald-700">
-            Geography Topics
+            {t("Geography Topics")}
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight">
-            Choose a statistic to explore.
+            {t("Choose a statistic to explore")}
           </h2>
         </div>
 
@@ -76,7 +82,7 @@ export default function Geography() {
               </p>
 
               <p className="mt-5 text-sm font-bold text-emerald-700">
-                View page →
+                {t("View page")} →
               </p>
             </a>
           ))}

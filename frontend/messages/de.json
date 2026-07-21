@@ -110,5 +110,53 @@
     "Economic Indicators" : "Wirtschaftsindikatoren",
     "Inflation Rate" : "Inflationsrate",
     "Unemployment Rate" : "Arbeitslosenquote"
+  },
+  "Economy" : {
+    "Country Info" : "Länderinformationen",
+    "Economy by country" : "Wirtschaft nach Ländern",
+    "Explore GDP, GDP per capita, inflation, trade, and unemployment for countries around the world" : "Erkunden Sie das BIP, das BIP pro Kopf, die Inflation, den Handel und die Arbeitslosigkeit für Länder auf der ganzen Welt.",
+    "Economy Topics" : "Wirtschaftsthemen",
+    "Choose a statistic to explore" : "Wählen Sie eine Statistik aus, die Sie untersuchen möchten.",
+    "View page" : "Seite ansehen",
+    "GDP" : "BIP",
+    "Compare the total economic output of every country" : "Vergleichen Sie die gesamte Wirtschaftsleistung jedes Landes.",
+    "GDP per Capita" : "BIP pro Kopf",
+    "Compare average economic output per person" : "Vergleichen Sie die durchschnittliche Wirtschaftsleistung pro Kopf.",
+    "Inflation" : "Die Inflation",
+    "See how prices are changing across countries" : "Sehen Sie, wie sich die Preise in verschiedenen Ländern verändern.",
+    "Exports" : "Exporte",
+    "Explore what countries sell to the world" : "Erfahren Sie, was Länder in die Welt exportieren.",
+    "Imports" : "Importe",
+    "Explore what countries buy from the world" : "Erfahren Sie, was Länder aus der Welt kaufen.",
+    "Unemployment" : "Arbeitslosigkeit",
+    "Compare unemployment rates by country" : "Vergleichen Sie die Arbeitslosenquoten nach Ländern."
+  },
+  "General" : {
+    "Country Info" : "Länderinformationen",
+    "General country information" : "Allgemeine Länderinformationen",
+    "Explore capitals, population, and density for countries around the world" : "Erkunden Sie Hauptstädte, Bevölkerungszahlen und Bevölkerungsdichte von Ländern auf der ganzen Welt.",
+    "General Topics" : "Allgemeine Themen",
+    "Choose a topic to explore" : "Wähle ein Thema zum Erkunden aus",
+    "View page" : "Seite ansehen",
+    "Capital" : "Die Hauptstadt",
+    "Explore the official capital city of every country" : "Erkunden Sie die offizielle Hauptstadt jedes Landes.",
+    "Population" : "Bevölkerung",
+    "Explore how many people live in each country" : "Erfahren Sie, wie viele Menschen in den einzelnen Ländern leben.",
+    "Population Density" : "Bevölkerungsdichte",
+    "Compare how crowded countries are by area" : "Vergleiche die Bevölkerungsdichte der Länder nach Fläche."
+  },
+  "Geography" : {
+    "Country Info" : "Länderinformationen",
+    "Geography by country" : "Geografie nach Ländern",
+    "Explore area, borders, and coastlines for countries around the world" : "Erkunden Sie Flächen, Grenzen und Küstenlinien von Ländern auf der ganzen Welt.",
+    "Geography Topics" : "Geografische Themen",
+    "Choose a statistic to explore" : "Wählen Sie eine Statistik aus, die Sie untersuchen möchten.",
+    "View page" : "Seite ansehen",
+    "Area" : "Bereich",
+    "Compare the total surface area of every country" : "Vergleichen Sie die Gesamtfläche jedes Landes.",
+    "Borders" : "Grenzen",
+    "Explore land border length and the number of countries each country borders" : "Explore land border length and the number of countries each country borders.",
+    "Coastline" : "Küste",
+    "Compare coastline length across countries" : "Vergleiche die Küstenlängen verschiedener Länder."
   }
 }

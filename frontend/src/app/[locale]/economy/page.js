@@ -1,33 +1,37 @@
+import { useTranslations } from "next-intl";
+
 export default function Economy() {
+  const t = useTranslations("Economy");
+
   const economyPages = [
     {
-      title: "GDP",
-      description: "Compare the total economic output of every country.",
+      title: t("GDP"),
+      description: t("Compare the total economic output of every country"),
       href: "/economy/gdp",
     },
     {
-      title: "GDP per Capita",
-      description: "Compare average economic output per person.",
+      title: t("GDP per Capita"),
+      description: t("Compare average economic output per person"),
       href: "/economy/gdp-per-capita",
     },
     {
-      title: "Inflation",
-      description: "See how prices are changing across countries.",
+      title: t("Inflation"),
+      description: t("See how prices are changing across countries"),
       href: "/economy/inflation",
     },
     {
-      title: "Exports",
-      description: "Explore what countries sell to the world.",
+      title: t("Exports"),
+      description: t("Explore what countries sell to the world"),
       href: "/economy/exports",
     },
     {
-      title: "Imports",
-      description: "Explore what countries buy from the world.",
+      title: t("Imports"),
+      description: t("Explore what countries buy from the world"),
       href: "/economy/imports",
     },
     {
-      title: "Unemployment",
-      description: "Compare unemployment rates by country.",
+      title: t("Unemployment"),
+      description: t("Compare unemployment rates by country"),
       href: "/economy/unemployment",
     },
   ];
@@ -44,16 +48,15 @@ export default function Economy() {
 
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            Country Info
+            {t("Country Info")}
           </p>
 
           <h1 className="mt-5 max-w-3xl text-5xl font-bold tracking-tight">
-            Economy by country.
+            {t("Economy by country")}
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Explore GDP, GDP per capita, inflation, trade, and unemployment for
-            countries around the world.
+            {t("Explore GDP, GDP per capita, inflation, trade, and unemployment for countries around the world")}
           </p>
         </div>
       </section>
@@ -61,10 +64,10 @@ export default function Economy() {
       <section className="mx-auto max-w-6xl px-8 py-16">
         <div className="mb-10">
           <p className="text-sm font-bold uppercase tracking-[0.25em] text-emerald-700">
-            Economy Topics
+            {t("Economy Topics")}
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight">
-            Choose a statistic to explore.
+            {t("Choose a statistic to explore")}
           </h2>
         </div>
 
@@ -90,7 +93,7 @@ export default function Economy() {
               </p>
 
               <p className="mt-5 text-sm font-bold text-emerald-700">
-                View page →
+                {t("View page")} →
               </p>
             </a>
           ))}

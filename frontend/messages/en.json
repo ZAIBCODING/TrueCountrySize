@@ -110,5 +110,53 @@
     "Economic Indicators" : "Economic Indicators",
     "Inflation Rate" : "Inflation Rate",
     "Unemployment Rate" : "Unemployment Rate"
+  },
+  "Economy" : {
+    "Country Info" : "Country Info",
+    "Economy by country" : "Economy by country",
+    "Explore GDP, GDP per capita, inflation, trade, and unemployment for countries around the world" : "Explore GDP, GDP per capita, inflation, trade, and unemployment for countries around the world.",
+    "Economy Topics" : "Economy Topics",
+    "Choose a statistic to explore" : "Choose a statistic to explore",
+    "View page" : "View page",
+    "GDP" : "GDP",
+    "Compare the total economic output of every country" : "Compare the total economic output of every country.",
+    "GDP per Capita" : "GDP per Capita",
+    "Compare average economic output per person" : "Compare average economic output per person.",
+    "Inflation" : "Inflation",
+    "See how prices are changing across countries" : "See how prices are changing across countries.",
+    "Exports" : "Exports",
+    "Explore what countries sell to the world" : "Explore what countries sell to the world.",
+    "Imports" : "Imports",
+    "Explore what countries buy from the world" : "Explore what countries buy from the world.",
+    "Unemployment" : "Unemployment",
+    "Compare unemployment rates by country" : "Compare unemployment rates by country."
+  },
+  "General" : {
+    "Country Info" : "Country Info",
+    "General country information" : "General country information",
+    "Explore capitals, population, and density for countries around the world" : "Explore capitals, population, and density for countries around the world.",
+    "General Topics" : "General Topics",
+    "Choose a topic to explore" : "Choose a topic to explore",
+    "View page" : "View page",
+    "Capital" : "Capital",
+    "Explore the official capital city of every country" : "Explore the official capital city of every country.",
+    "Population" : "Population",
+    "Explore how many people live in each country" : "Explore how many people live in each country.",
+    "Population Density" : "Population Density",
+    "Compare how crowded countries are by area" : "Compare how crowded countries are by area."
+  },
+  "Geography" : {
+    "Country Info" : "Country Info",
+    "Geography by country" : "Geography by country",
+    "Explore area, borders, and coastlines for countries around the world" : "Explore area, borders, and coastlines for countries around the world.",
+    "Geography Topics" : "Geography Topics",
+    "Choose a statistic to explore" : "Choose a statistic to explore",
+    "View page" : "View page",
+    "Area" : "Area",
+    "Compare the total surface area of every country" : "Compare the total surface area of every country.",
+    "Borders" : "Borders",
+    "Explore land border length and the number of countries each country borders" : "Explore land border length and the number of countries each country borders.",
+    "Coastline" : "Coastline",
+    "Compare coastline length across countries" : "Compare coastline length across countries"
   }
 }
