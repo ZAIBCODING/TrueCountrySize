@@ -368,5 +368,80 @@
     "Shortest to Longest" : "Shortest to Longest",
     "Country" : "Country",
     "Coastline" : "Coastline"
+  },
+  "About": {
+    "eyebrow": "About TrueCountrySize",
+    "heroTitleLineOne": "See the world",
+    "heroTitleLineTwo": "as it really is.",
+    "heroDescription": "TrueCountrySize helps you compare the real size of countries, states, provinces, and regions by letting you move them across the map.",
+
+    "missionEyebrow": "Our Mission",
+    "missionTitle": "Make geography easier to understand.",
+    "missionDescription": "Many world maps distort size, especially near the poles. This site turns that distortion into something you can see, drag, and compare.",
+
+    "interactiveMapsTitle": "Interactive Maps",
+    "interactiveMapsDescription": "Drag countries and regions around the world.",
+
+    "truePerspectiveTitle": "True Perspective",
+    "truePerspectiveDescription": "Understand how map projections distort size.",
+
+    "regionsIncludedTitle": "Regions Included",
+    "regionsIncludedDescription": "Compare countries, states, provinces, and major regions.",
+
+    "countryDataTitle": "Country Data",
+    "countryDataDescription": "Explore economy, geography, population, and general information.",
+
+    "mapsEyebrow": "How Maps Work",
+    "mercatorTitle": "Why Mercator distorts size.",
+    "mercatorParagraphOne": "Most online maps use the Mercator projection. It preserves local shapes and angles, which made it useful for navigation, but it stretches land more and more as you move away from the equator.",
+    "mercatorParagraphTwo": "Near the poles, this stretching becomes extreme. That is why Greenland can appear close in size to Africa on many maps, even though Africa is much larger in real land area.",
+    "mercatorImageAlt": "Animation showing how the Mercator projection distorts the relative size of countries",
+    "mercatorAttribution": "Mercator projection animation by Jakub Nowosad, via Wikimedia Commons. Licensed under CC BY-SA 4.0.",
+
+    "moreThanSizeEyebrow": "More Than Size",
+    "countryInformationTitle": "Country information in one place.",
+    "countryInformationDescription": "TrueCountrySize is also built as a country information hub, with useful data about economies, geography, governments, population, and more.",
+
+    "economyTitle": "Economy",
+    "economyDescription": "GDP, GDP per capita, imports and exports, inflation, and unemployment.",
+
+    "geographyTitle": "Geography",
+    "geographyDescription": "Area, borders, and coastline.",
+
+    "generalInfoTitle": "General Information",
+    "generalInfoDescription": "Capital, population, and density.",
+
+    "ctaTitle": "Explore the world clearly.",
+    "ctaDescription": "Start comparing countries, regions, and real-world size.",
+    "ctaButton": "Go to Map →"
+  },
+  "LargestEmpires": {
+    "historyEyebrow": "History",
+    "heroTitle": "Largest empires in history.",
+    "heroDescription": "Compare the largest empires, caliphates, dynasties, and imperial states in human history by their estimated maximum land area.",
+
+    "rankingTitle": "Empires ranked by maximum land area",
+    "rankingDescription": "These figures represent the estimated greatest territorial extent reached by each empire or historical state.",
+
+    "noteLabel": "Note:",
+    "noteText": "Historical borders and area estimates are approximate. Different sources may give slightly different figures or peak years.",
+
+    "dataSourceLabel": "Data source:",
+    "dataSourceText": "Wikipedia, List of largest empires. Data has been cleaned and reformatted for this website.",
+
+    "loadingMessage": "Loading empire data...",
+    "loadErrorMessage": "The empire data could not be loaded.",
+    "noData": "No data",
+
+    "rankColumn": "#",
+    "empireColumn": "Empire",
+    "areaKm2Column": "Area in square kilometres",
+    "areaMi2Column": "Area in square miles",
+    "worldShareColumn": "Share of world land",
+    "peakYearColumn": "Peak year",
+
+    "millionKm2": "{value} million km²",
+    "millionMi2": "{value} million mi²",
+    "percent": "{value}%"
   }
 }

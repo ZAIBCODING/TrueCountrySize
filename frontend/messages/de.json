@@ -155,7 +155,7 @@
     "Area" : "Bereich",
     "Compare the total surface area of every country" : "Vergleichen Sie die Gesamtfläche jedes Landes.",
     "Borders" : "Grenzen",
-    "Explore land border length and the number of countries each country borders" : "Explore land border length and the number of countries each country borders.",
+    "Explore land border length and the number of countries each country borders" : "Erkunden Sie die Länge der Landesgrenzen und die Anzahl der Länder, mit denen jedes Land eine Grenze teilt.",
     "Coastline" : "Küste",
     "Compare coastline length across countries" : "Vergleiche die Küstenlängen verschiedener Länder."
   },
@@ -368,5 +368,80 @@
     "Shortest to Longest" : "Kürzeste zu längste",
     "Country" : "Land",
     "Coastline" : "Küste"
+  },
+  "About": {
+    "eyebrow": "Über TrueCountrySize",
+    "heroTitleLineOne": "Entdecke die Welt",
+    "heroTitleLineTwo": "so, wie sie wirklich ist.",
+    "heroDescription": "TrueCountrySize hilft dir, die tatsächliche Größe von Ländern, Bundesstaaten, Provinzen und Regionen zu vergleichen, indem du sie frei über die Karte verschieben kannst.",
+
+    "missionEyebrow": "Unsere Mission",
+    "missionTitle": "Geografie verständlicher machen.",
+    "missionDescription": "Viele Weltkarten verzerren Größen, insbesondere in der Nähe der Pole. Diese Website macht diese Verzerrung sichtbar, sodass du sie sehen, verschieben und vergleichen kannst.",
+
+    "interactiveMapsTitle": "Interaktive Karten",
+    "interactiveMapsDescription": "Verschiebe Länder und Regionen auf der ganzen Welt.",
+
+    "truePerspectiveTitle": "Realistische Perspektive",
+    "truePerspectiveDescription": "Verstehe, wie Kartenprojektionen Größen verzerren.",
+
+    "regionsIncludedTitle": "Enthaltene Regionen",
+    "regionsIncludedDescription": "Vergleiche Länder, Bundesstaaten, Provinzen und wichtige Regionen.",
+
+    "countryDataTitle": "Länderdaten",
+    "countryDataDescription": "Erkunde Informationen zu Wirtschaft, Geografie, Bevölkerung und weiteren allgemeinen Daten.",
+
+    "mapsEyebrow": "Wie Karten funktionieren",
+    "mercatorTitle": "Warum die Mercator-Projektion Größen verzerrt.",
+    "mercatorParagraphOne": "Die meisten Online-Karten verwenden die Mercator-Projektion. Sie bewahrt lokale Formen und Winkel, was sie für die Navigation nützlich machte, dehnt jedoch Landflächen immer stärker, je weiter man sich vom Äquator entfernt.",
+    "mercatorParagraphTwo": "In der Nähe der Pole wird diese Dehnung extrem. Deshalb erscheint Grönland auf vielen Karten fast so groß wie Afrika, obwohl Afrika tatsächlich wesentlich größer ist.",
+    "mercatorImageAlt": "Animation, die zeigt, wie die Mercator-Projektion die relativen Größen von Ländern verzerrt",
+    "mercatorAttribution": "Animation der Mercator-Projektion von Jakub Nowosad, über Wikimedia Commons. Lizenziert unter CC BY-SA 4.0.",
+
+    "moreThanSizeEyebrow": "Mehr als nur Größe",
+    "countryInformationTitle": "Länderinformationen an einem Ort.",
+    "countryInformationDescription": "TrueCountrySize dient auch als Informationsplattform für Länder und bietet nützliche Daten zu Wirtschaft, Geografie, Regierungen, Bevölkerung und vielem mehr.",
+
+    "economyTitle": "Wirtschaft",
+    "economyDescription": "BIP, BIP pro Kopf, Importe und Exporte, Inflation und Arbeitslosigkeit.",
+
+    "geographyTitle": "Geografie",
+    "geographyDescription": "Fläche, Grenzen und Küstenlinie.",
+
+    "generalInfoTitle": "Allgemeine Informationen",
+    "generalInfoDescription": "Hauptstadt, Bevölkerung und Bevölkerungsdichte.",
+
+    "ctaTitle": "Entdecke die Welt mit Klarheit.",
+    "ctaDescription": "Beginne damit, Länder, Regionen und ihre tatsächlichen Größen zu vergleichen.",
+    "ctaButton": "Zur Karte →"
+  },
+  "LargestEmpires": {
+    "historyEyebrow": "Historia",
+    "heroTitle": "Los imperios más grandes de la historia.",
+    "heroDescription": "Compara los mayores imperios, califatos, dinastías y estados imperiales de la historia de la humanidad según su superficie máxima estimada.",
+
+    "rankingTitle": "Imperios clasificados por superficie máxima",
+    "rankingDescription": "Estas cifras representan la mayor extensión territorial estimada alcanzada por cada imperio o estado histórico.",
+
+    "noteLabel": "Nota:",
+    "noteText": "Las fronteras históricas y las estimaciones de superficie son aproximadas. Distintas fuentes pueden ofrecer cifras o años de máxima expansión ligeramente diferentes.",
+
+    "dataSourceLabel": "Fuente de los datos:",
+    "dataSourceText": "Wikipedia, Lista de los imperios más grandes. Los datos han sido depurados y reformateados para este sitio web.",
+
+    "loadingMessage": "Cargando datos de los imperios...",
+    "loadErrorMessage": "No se pudieron cargar los datos de los imperios.",
+    "noData": "Sin datos",
+
+    "rankColumn": "#",
+    "empireColumn": "Imperio",
+    "areaKm2Column": "Superficie en kilómetros cuadrados",
+    "areaMi2Column": "Superficie en millas cuadradas",
+    "worldShareColumn": "Porcentaje de las tierras del mundo",
+    "peakYearColumn": "Año de máxima expansión",
+
+    "millionKm2": "{value} millones de km²",
+    "millionMi2": "{value} millones de mi²",
+    "percent": "{value}%"
   }
 }

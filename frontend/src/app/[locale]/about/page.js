@@ -1,6 +1,9 @@
 import SiteFooter from "@/components/Footer";
+import { useTranslations } from "next-intl";
 
 export default function About() {
+  const t = useTranslations("About");
+
   return (
     <main className="min-h-screen bg-white text-slate-900">
       {/* Hero */}
@@ -17,21 +20,19 @@ export default function About() {
 
         <div className="relative z-10 mx-auto max-w-6xl px-8 py-25">
           <p className="text-sm font-bold uppercase tracking-[0.35em] text-emerald-300">
-            About TrueCountrySize
+            {t("eyebrow")}
           </p>
 
           <div className="mt-5 h-1 w-16 bg-emerald-300" />
 
           <h1 className="mt-10 max-w-3xl font-serif text-7xl leading-[0.95] tracking-tight drop-shadow-lg">
-            See the world
+            {t("heroTitleLineOne")}
             <br />
-            as it really is.
+            {t("heroTitleLineTwo")}
           </h1>
 
           <p className="mt-8 max-w-2xl text-xl leading-9 text-white drop-shadow-md">
-            TrueCountrySize helps you compare the real size of countries,
-            states, provinces, and regions by letting you move them across the
-            map.
+            {t("heroDescription")}
           </p>
         </div>
       </section>
@@ -40,39 +41,22 @@ export default function About() {
       <section className="mx-auto grid max-w-6xl gap-14 px-8 py-20 md:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-            Our Mission
+            {t("missionEyebrow")}
           </p>
           <h2 className="mt-4 text-4xl font-bold tracking-tight text-slate-900">
-            Make geography easier to understand.
+            {t("missionTitle")}
           </h2>
           <p className="mt-6 leading-7 text-slate-600">
-            Many world maps distort size, especially near the poles. This site
-            turns that distortion into something you can see, drag, and compare.
+            {t("missionDescription")}
           </p>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2">
           {[
-            [
-              "🗺️",
-              "Interactive Maps",
-              "Drag countries and regions around the world.",
-            ],
-            [
-              "🌐",
-              "True Perspective",
-              "Understand how map projections distort size.",
-            ],
-            [
-              "📍",
-              "Regions Included",
-              "Compare countries, states, provinces, and major regions.",
-            ],
-            [
-              "📊",
-              "Country Data",
-              "Explore economy, geography, population, and general info.",
-            ],
+            ["🗺️", t("interactiveMapsTitle"), t("interactiveMapsDescription")],
+            ["🌐", t("truePerspectiveTitle"), t("truePerspectiveDescription")],
+            ["📍", t("regionsIncludedTitle"), t("regionsIncludedDescription")],
+            ["📊", t("countryDataTitle"), t("countryDataDescription")],
           ].map(([icon, title, text]) => (
             <div key={title}>
               <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">
@@ -90,33 +74,28 @@ export default function About() {
         <div className="mx-auto grid max-w-6xl gap-14 px-8 py-20 md:grid-cols-2">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-              How Maps Work
+              {t("mapsEyebrow")}
             </p>
             <h2 className="mt-4 text-4xl font-bold tracking-tight">
-              Why Mercator distorts size.
+              {t("mercatorTitle")}
             </h2>
             <p className="mt-6 leading-7 text-slate-700">
-              Most online maps use the Mercator projection. It preserves local
-              shapes and angles, which made it useful for navigation, but it
-              stretches land more and more as you move away from the equator.
+              {t("mercatorParagraphOne")}
             </p>
             <p className="mt-4 leading-7 text-slate-700">
-              Near the poles, this stretching becomes extreme. That is why
-              Greenland can appear close in size to Africa on many maps, even
-              though Africa is much larger in real land area.
+              {t("mercatorParagraphTwo")}
             </p>
           </div>
 
           <div className="overflow-hidden rounded-2xl border border-emerald-200 bg-white p-4 shadow-sm">
             <img
               src="/images/Worlds_animate.gif"
-              alt="Animation showing how the Mercator projection distorts the relative size of countries"
+              alt={t("mercatorImageAlt")}
               className="mx-auto max-h-72 max-w-[85%] object-contain"
             />
             <div className="border-t border-emerald-100 bg-white px-4 py-3 text-left">
               <p className="text-xs leading-5 text-slate-500">
-                Mercator projection animation by Jakub Nowosad, via Wikimedia
-                Commons. Licensed under CC BY-SA 4.0.
+                {t("mercatorAttribution")}
               </p>
             </div>
           </div>
@@ -127,27 +106,21 @@ export default function About() {
       <section className="mx-auto grid max-w-6xl gap-14 px-8 py-20 md:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
-            More Than Size
+            {t("moreThanSizeEyebrow")}
           </p>
           <h2 className="mt-4 text-4xl font-bold tracking-tight">
-            Country information in one place.
+            {t("countryInformationTitle")}
           </h2>
           <p className="mt-6 leading-7 text-slate-600">
-            TrueCountrySize is also built as a country information hub, with
-            useful data about economies, geography, governments, population, and
-            more.
+            {t("countryInformationDescription")}
           </p>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-3">
           {[
-            [
-              "📈",
-              "Economy",
-              "GDP, GDP per capita, imports/exports, inflation, and unemployment.",
-            ],
-            ["⛰️", "Geography", "Area, borders, and coastline."],
-            ["🏛️", "General Info", "Capital, population, and density."],
+            ["📈", t("economyTitle"), t("economyDescription")],
+            ["⛰️", t("geographyTitle"), t("geographyDescription")],
+            ["🏛️", t("generalInfoTitle"), t("generalInfoDescription")],
           ].map(([icon, title, text]) => (
             <div key={title}>
               <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">
@@ -164,10 +137,8 @@ export default function About() {
       <section className="bg-emerald-800 px-8 py-14 text-white">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div>
-            <h2 className="text-3xl font-bold">Explore the world clearly.</h2>
-            <p className="mt-2 text-emerald-100">
-              Start comparing countries, regions, and real-world size.
-            </p>
+            <h2 className="text-3xl font-bold">{t("ctaTitle")}</h2>
+            <p className="mt-2 text-emerald-100">{t("ctaDescription")}</p>
           </div>
 
           <a
@@ -176,7 +147,7 @@ export default function About() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Go to Map →
+            {t("ctaButton")}
           </a>
         </div>
       </section>

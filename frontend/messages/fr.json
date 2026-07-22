@@ -368,5 +368,80 @@
     "Shortest to Longest" : "Le plus court au plus long",
     "Country" : "Pays",
     "Coastline" : "Côte"
+  },
+  "About": {
+    "eyebrow": "À propos de TrueCountrySize",
+    "heroTitleLineOne": "Découvrez le monde",
+    "heroTitleLineTwo": "tel qu'il est réellement.",
+    "heroDescription": "TrueCountrySize vous permet de comparer la taille réelle des pays, des États, des provinces et des régions en les déplaçant librement sur la carte.",
+
+    "missionEyebrow": "Notre mission",
+    "missionTitle": "Rendre la géographie plus facile à comprendre.",
+    "missionDescription": "De nombreuses cartes du monde déforment les dimensions, en particulier près des pôles. Ce site transforme cette déformation en quelque chose que vous pouvez voir, déplacer et comparer.",
+
+    "interactiveMapsTitle": "Cartes interactives",
+    "interactiveMapsDescription": "Déplacez les pays et les régions partout dans le monde.",
+
+    "truePerspectiveTitle": "Perspective réelle",
+    "truePerspectiveDescription": "Comprenez comment les projections cartographiques déforment les dimensions.",
+
+    "regionsIncludedTitle": "Régions incluses",
+    "regionsIncludedDescription": "Comparez des pays, des États, des provinces et d'importantes régions.",
+
+    "countryDataTitle": "Données des pays",
+    "countryDataDescription": "Explorez des informations sur l'économie, la géographie, la population et d'autres données générales.",
+
+    "mapsEyebrow": "Fonctionnement des cartes",
+    "mercatorTitle": "Pourquoi la projection de Mercator déforme les dimensions.",
+    "mercatorParagraphOne": "La plupart des cartes en ligne utilisent la projection de Mercator. Elle préserve les formes et les angles locaux, ce qui la rendait utile pour la navigation, mais elle étire les terres de plus en plus à mesure que l'on s'éloigne de l'équateur.",
+    "mercatorParagraphTwo": "Près des pôles, cet étirement devient extrême. C'est pourquoi le Groenland peut sembler presque aussi grand que l'Afrique sur de nombreuses cartes, alors que l'Afrique est en réalité beaucoup plus vaste.",
+    "mercatorImageAlt": "Animation montrant comment la projection de Mercator déforme la taille relative des pays",
+    "mercatorAttribution": "Animation de la projection de Mercator par Jakub Nowosad, via Wikimedia Commons. Sous licence CC BY-SA 4.0.",
+
+    "moreThanSizeEyebrow": "Plus que la taille",
+    "countryInformationTitle": "Toutes les informations sur les pays au même endroit.",
+    "countryInformationDescription": "TrueCountrySize est également conçu comme une plateforme d'information sur les pays, offrant des données utiles sur les économies, la géographie, les gouvernements, la population et bien plus encore.",
+
+    "economyTitle": "Économie",
+    "economyDescription": "PIB, PIB par habitant, importations et exportations, inflation et chômage.",
+
+    "geographyTitle": "Géographie",
+    "geographyDescription": "Superficie, frontières et littoral.",
+
+    "generalInfoTitle": "Informations générales",
+    "generalInfoDescription": "Capitale, population et densité.",
+
+    "ctaTitle": "Explorez le monde avec plus de clarté.",
+    "ctaDescription": "Commencez à comparer les pays, les régions et leurs dimensions réelles.",
+    "ctaButton": "Accéder à la carte →"
+  },
+  "LargestEmpires": {
+    "historyEyebrow": "Histoire",
+    "heroTitle": "Les plus grands empires de l'histoire.",
+    "heroDescription": "Comparez les plus grands empires, califats, dynasties et États impériaux de l'histoire de l'humanité selon leur superficie terrestre maximale estimée.",
+
+    "rankingTitle": "Classement des empires par superficie maximale",
+    "rankingDescription": "Ces chiffres représentent l'étendue territoriale maximale estimée atteinte par chaque empire ou État historique.",
+
+    "noteLabel": "Remarque :",
+    "noteText": "Les frontières historiques et les estimations de superficie sont approximatives. Selon les sources, les chiffres ou les années de l'apogée peuvent légèrement varier.",
+
+    "dataSourceLabel": "Source des données :",
+    "dataSourceText": "Wikipédia, Liste des plus grands empires. Les données ont été nettoyées et reformattées pour ce site.",
+
+    "loadingMessage": "Chargement des données sur les empires...",
+    "loadErrorMessage": "Les données sur les empires n'ont pas pu être chargées.",
+    "noData": "Aucune donnée",
+
+    "rankColumn": "#",
+    "empireColumn": "Empire",
+    "areaKm2Column": "Superficie en kilomètres carrés",
+    "areaMi2Column": "Superficie en miles carrés",
+    "worldShareColumn": "Part des terres mondiales",
+    "peakYearColumn": "Année d'apogée",
+
+    "millionKm2": "{value} million km²",
+    "millionMi2": "{value} million mi²",
+    "percent": "{value} %"
   }
 }

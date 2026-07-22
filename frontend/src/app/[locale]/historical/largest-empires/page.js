@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import SiteFooter from "@/components/Footer";
+import { useTranslations } from "next-intl";
 
 function parseNumber(value) {
   if (value == null || value === "") return null;
@@ -41,31 +42,39 @@ function normalizeEmpireRow(row) {
   };
 }
 
-function formatMillionKm2(value) {
-  if (value == null) return "No data";
+function formatMillionKm2(value, t) {
+  if (value == null) return t("noData");
 
-  return `${new Intl.NumberFormat("en-US", {
+  const formattedValue = new Intl.NumberFormat("en-US", {
     maximumFractionDigits: 3,
-  }).format(value)} million km²`;
+  }).format(value);
+
+  return t("millionKm2", { value: formattedValue });
 }
 
-function formatMillionMi2(value) {
-  if (value == null) return "No data";
+function formatMillionMi2(value, t) {
+  if (value == null) return t("noData");
 
-  return `${new Intl.NumberFormat("en-US", {
+  const formattedValue = new Intl.NumberFormat("en-US", {
     maximumFractionDigits: 3,
-  }).format(value)} million mi²`;
+  }).format(value);
+
+  return t("millionMi2", { value: formattedValue });
 }
 
-function formatPercent(value) {
-  if (value == null) return "No data";
+function formatPercent(value, t) {
+  if (value == null) return t("noData");
 
-  return `${new Intl.NumberFormat("en-US", {
+  const formattedValue = new Intl.NumberFormat("en-US", {
     maximumFractionDigits: 2,
-  }).format(value)}%`;
+  }).format(value);
+
+  return t("percent", { value: formattedValue });
 }
 
 export default function LargestEmpiresPage() {
+  const t = useTranslations("LargestEmpires");
+
   const [empireData, setEmpireData] = useState([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
@@ -88,12 +97,12 @@ export default function LargestEmpiresPage() {
       })
       .catch((error) => {
         console.error(error);
-        setLoadError("The empire data could not be loaded.");
+        setLoadError(t("loadErrorMessage"));
       })
       .finally(() => {
         setLoading(false);
       });
-  }, []);
+  }, [t]);
 
   const sortedData = useMemo(() => {
     return [...empireData].sort((a, b) => b.areaKm2 - a.areaKm2);
@@ -104,16 +113,15 @@ export default function LargestEmpiresPage() {
       <section className="bg-emerald-950 px-6 pb-20 pt-32 text-white sm:px-8">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            History
+            {t("historyEyebrow")}
           </p>
 
           <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">
-            Largest empires in history.
+            {t("heroTitle")}
           </h1>
 
           <p className="mt-5 max-w-3xl text-lg leading-8 text-emerald-50">
-            Compare the largest empires, caliphates, dynasties, and imperial
-            states in human history by their estimated maximum land area.
+            {t("heroDescription")}
           </p>
         </div>
       </section>
@@ -121,32 +129,33 @@ export default function LargestEmpiresPage() {
       <section className="mx-auto max-w-6xl px-6 py-12 sm:px-8">
         <div className="mb-6">
           <h2 className="text-3xl font-bold tracking-tight">
-            Empires ranked by maximum land area
+            {t("rankingTitle")}
           </h2>
 
           <p className="mt-3 max-w-3xl leading-7 text-slate-600">
-            These figures represent the estimated greatest territorial extent
-            reached by each empire or historical state.
+            {t("rankingDescription")}
           </p>
 
           <div className="mt-4 space-y-2 text-sm text-slate-500">
             <p>
-              <span className="font-semibold text-slate-700">Note:</span>{" "}
-              Historical borders and area estimates are approximate. Different
-              sources may give slightly different figures or peak years.
+              <span className="font-semibold text-slate-700">
+                {t("noteLabel")}
+              </span>{" "}
+              {t("noteText")}
             </p>
 
             <p>
-              <span className="font-semibold text-slate-700">Data source:</span>{" "}
-              Wikipedia, List of largest empires. Data has been cleaned and
-              reformatted for this website.
+              <span className="font-semibold text-slate-700">
+                {t("dataSourceLabel")}
+              </span>{" "}
+              {t("dataSourceText")}
             </p>
           </div>
         </div>
 
         {loading && (
           <div className="border border-slate-200 bg-slate-50 px-5 py-6 text-slate-600">
-            Loading empire data...
+            {t("loadingMessage")}
           </div>
         )}
 
@@ -161,18 +170,24 @@ export default function LargestEmpiresPage() {
             <table className="w-full min-w-[900px] border-collapse text-left">
               <thead className="bg-emerald-950 text-white">
                 <tr>
-                  <th className="px-5 py-4 text-sm font-bold">#</th>
-                  <th className="px-5 py-4 text-sm font-bold">Empire</th>
                   <th className="px-5 py-4 text-sm font-bold">
-                    Area in square kilometres
+                    {t("rankColumn")}
                   </th>
                   <th className="px-5 py-4 text-sm font-bold">
-                    Area in square miles
+                    {t("empireColumn")}
                   </th>
                   <th className="px-5 py-4 text-sm font-bold">
-                    Share of world land
+                    {t("areaKm2Column")}
                   </th>
-                  <th className="px-5 py-4 text-sm font-bold">Peak year</th>
+                  <th className="px-5 py-4 text-sm font-bold">
+                    {t("areaMi2Column")}
+                  </th>
+                  <th className="px-5 py-4 text-sm font-bold">
+                    {t("worldShareColumn")}
+                  </th>
+                  <th className="px-5 py-4 text-sm font-bold">
+                    {t("peakYearColumn")}
+                  </th>
                 </tr>
               </thead>
 
@@ -191,19 +206,19 @@ export default function LargestEmpiresPage() {
                     </td>
 
                     <td className="px-5 py-4 text-slate-700">
-                      {formatMillionKm2(empire.areaKm2)}
+                      {formatMillionKm2(empire.areaKm2, t)}
                     </td>
 
                     <td className="px-5 py-4 text-slate-700">
-                      {formatMillionMi2(empire.areaMi2)}
+                      {formatMillionMi2(empire.areaMi2, t)}
                     </td>
 
                     <td className="px-5 py-4 text-slate-700">
-                      {formatPercent(empire.worldPercent)}
+                      {formatPercent(empire.worldPercent, t)}
                     </td>
 
                     <td className="px-5 py-4 font-semibold text-slate-700">
-                      {empire.year || "No data"}
+                      {empire.year || t("noData")}
                     </td>
                   </tr>
                 ))}
