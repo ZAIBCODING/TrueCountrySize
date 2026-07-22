@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { useEffect, useMemo, useState } from "react";
 import SiteFooter from "@/components/Footer";
 
@@ -12,6 +13,7 @@ function formatCoastline(value) {
 }
 
 export default function CoastlinePage() {
+  const t = useTranslations("CoastlinePage");
   const [coastlineData, setCoastlineData] = useState([]);
   const [sortOrder, setSortOrder] = useState("desc");
 
@@ -36,15 +38,17 @@ export default function CoastlinePage() {
       <section className="bg-emerald-950 px-8 pt-32 pb-20 text-white">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            Geography
+            {t("Geography")}
           </p>
 
           <h1 className="mt-5 text-5xl font-bold tracking-tight">
-            Coastline length by country.
+            {t("Coastline length by country")}
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Compare the length of coastlines for countries around the world.
+            {t(
+              "Compare the length of coastlines for countries around the world",
+            )}
           </p>
         </div>
       </section>
@@ -52,26 +56,24 @@ export default function CoastlinePage() {
       <section className="mx-auto max-w-6xl px-8 py-12">
         <div className="mb-6">
           <h2 className="text-3xl font-bold tracking-tight">
-            Countries ranked by coastline length
+            {t("Countries ranked by coastline length")}
           </h2>
 
           <p className="mt-3 max-w-3xl text-slate-600">
-            Coastline length measures the total length of a country&apos;s coast
-            along oceans and seas. Landlocked countries have a coastline of 0
-            km.
+            {t("Coastline length measures")}
           </p>
 
           <div className="mt-4 space-y-2 text-sm text-slate-500">
             <p>
-              <span className="font-semibold text-slate-700">Note:</span>{" "}
-              Coastline measurements can vary between sources because coastlines
-              are irregular and depend on the measurement method used.
+              <span className="font-semibold text-slate-700">{t("Note:")}</span>
+              {t("Coastline measurements can")}
             </p>
 
             <p>
-              <span className="font-semibold text-slate-700">Data source:</span>{" "}
-              Wikipedia, List of countries and dependencies by length of
-              coastline. Data has been cleaned and reformatted for this website.
+              <span className="font-semibold text-slate-700">
+                {t("Data Source:")}
+              </span>
+              {t("Wikipedia")}
             </p>
           </div>
         </div>
@@ -79,15 +81,15 @@ export default function CoastlinePage() {
         <div className="mb-6 flex flex-wrap gap-4">
           <div>
             <label className="mb-2 block text-sm font-bold text-slate-700">
-              Sort
+              {t("Sort")}
             </label>
             <select
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value)}
               className="border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-900 outline-none focus:border-emerald-500"
             >
-              <option value="desc">Longest to shortest</option>
-              <option value="asc">Shortest to longest</option>
+              <option value="desc">{t("Longest to Shortest")}</option>
+              <option value="asc">{t("Shortest to Longest")}</option>
             </select>
           </div>
         </div>
@@ -97,8 +99,10 @@ export default function CoastlinePage() {
             <thead className="bg-emerald-950 text-white">
               <tr>
                 <th className="px-5 py-4 text-sm font-bold">#</th>
-                <th className="px-5 py-4 text-sm font-bold">Country</th>
-                <th className="px-5 py-4 text-sm font-bold">Coastline</th>
+                <th className="px-5 py-4 text-sm font-bold">{t("Country")}</th>
+                <th className="px-5 py-4 text-sm font-bold">
+                  {t("Coastline")}
+                </th>
               </tr>
             </thead>
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { useEffect, useMemo, useState } from "react";
 import SiteFooter from "@/components/Footer";
 
@@ -10,6 +11,7 @@ function formatInflation(value) {
 }
 
 export default function InflationPage() {
+  const t = useTranslations("InflationPage");
   const [inflationData, setInflationData] = useState([]);
   const [selectedYear, setSelectedYear] = useState("2026");
   const [sortOrder, setSortOrder] = useState("desc");
@@ -44,15 +46,15 @@ export default function InflationPage() {
       <section className="bg-emerald-950 px-8 pt-32 pb-20 text-white">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.3em] text-emerald-300">
-            Economy
+            {t("Economy")}
           </p>
 
           <h1 className="mt-5 text-5xl font-bold tracking-tight">
-            Inflation by country.
+            {t("Inflation by country")}
           </h1>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-emerald-50">
-            Compare inflation rates across countries around the world.
+            {t("Compare inflation rates across countries around the world")}
           </p>
         </div>
       </section>
@@ -60,26 +62,24 @@ export default function InflationPage() {
       <section className="mx-auto max-w-6xl px-8 py-12">
         <div className="mb-6">
           <h2 className="text-3xl font-bold tracking-tight">
-            Countries ranked by inflation in {selectedYear}
+            {t("Countries ranked by inflation in")} {selectedYear}
           </h2>
 
           <p className="mt-3 max-w-3xl text-slate-600">
-            Inflation measures the rate at which consumer prices increase over
-            time. Higher inflation means prices are rising faster.
+            {t("Inflation measures")}
           </p>
 
           <div className="mt-4 space-y-2 text-sm text-slate-500">
             <p>
-              <span className="font-semibold text-slate-700">Note:</span> Some
-              countries or territories may not be included for certain years due
-              to missing inflation data.
+              <span className="font-semibold text-slate-700">{t("Note:")}</span>
+              {t("Some countries or territories")}
             </p>
 
             <p>
-              <span className="font-semibold text-slate-700">Data source:</span>{" "}
-              International Monetary Fund (IMF) World Economic Outlook (WEO)
-              Database. Values are IMF estimates or projections where
-              applicable.
+              <span className="font-semibold text-slate-700">
+                {t("Data Source:")}
+              </span>
+              {t("International Monetary Fund")}
             </p>
           </div>
         </div>
@@ -87,7 +87,7 @@ export default function InflationPage() {
         <div className="mb-6 flex flex-wrap gap-4">
           <div>
             <label className="mb-2 block text-sm font-bold text-slate-700">
-              Year
+              {t("Year")}
             </label>
             <select
               value={selectedYear}
@@ -104,15 +104,15 @@ export default function InflationPage() {
 
           <div>
             <label className="mb-2 block text-sm font-bold text-slate-700">
-              Sort
+              {t("Sort")}
             </label>
             <select
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value)}
               className="border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-900 outline-none focus:border-emerald-500"
             >
-              <option value="desc">Highest to lowest</option>
-              <option value="asc">Lowest to highest</option>
+              <option value="desc">{t("Highest to lowest")}</option>
+              <option value="asc">{t("Lowest to highest")}</option>
             </select>
           </div>
         </div>
@@ -122,8 +122,10 @@ export default function InflationPage() {
             <thead className="bg-emerald-950 text-white">
               <tr>
                 <th className="px-5 py-4 text-sm font-bold">#</th>
-                <th className="px-5 py-4 text-sm font-bold">Country</th>
-                <th className="px-5 py-4 text-sm font-bold">Inflation</th>
+                <th className="px-5 py-4 text-sm font-bold">{t("Country")}</th>
+                <th className="px-5 py-4 text-sm font-bold">
+                  {t("Inflation")}
+                </th>
               </tr>
             </thead>
 
