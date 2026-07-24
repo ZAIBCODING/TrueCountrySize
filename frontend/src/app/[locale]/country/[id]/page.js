@@ -4,6 +4,24 @@ import fs from "fs/promises";
 import path from "path";
 import SiteFooter from "@/components/Footer";
 
+// [id]/page.js
+export async function generateStaticParams() {
+  const countriesDirectory = path.join(
+    process.cwd(),
+    "public",
+    "data",
+    "countries",
+  );
+
+  const files = await fs.readdir(countriesDirectory);
+
+  return files
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => ({
+      id: file.replace(".json", ""),
+    }));
+}
+
 function formatNumber(value) {
   if (value === null || value === undefined) return "Unknown";
 
@@ -155,8 +173,14 @@ export default async function CountryPage({ params }) {
             items={[
               [t("Total Area"), `${formatNumber(data.area)} km²`],
               [t("Coastline Length"), `${formatNumber(data.coastline)} km`],
-              [t("Land Border Length"), `${formatNumber(data.borderLength)} km`],
-              [t("Number of Bordering Countries"), formatNumber(data.borderCount)],
+              [
+                t("Land Border Length"),
+                `${formatNumber(data.borderLength)} km`,
+              ],
+              [
+                t("Number of Bordering Countries"),
+                formatNumber(data.borderCount),
+              ],
             ]}
           />
 
