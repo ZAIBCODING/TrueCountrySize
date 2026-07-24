@@ -107,7 +107,22 @@ export default async function CountryPage({ params }) {
   try {
     const file = await fs.readFile(filePath, "utf8");
     data = JSON.parse(file);
-  } catch {
+  } catch (error) {
+    console.error("COUNTRY_PAGE_FILE_ERROR", {
+      id,
+      filePath,
+      cwd: process.cwd(),
+      error:
+        error instanceof Error
+          ? {
+              name: error.name,
+              message: error.message,
+              code: error.code,
+              stack: error.stack,
+            }
+          : String(error),
+    });
+
     notFound();
   }
 
