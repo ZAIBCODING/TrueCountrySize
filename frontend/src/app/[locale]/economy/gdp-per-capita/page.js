@@ -86,7 +86,7 @@ export default function GDPPerCapitaPage() {
             </p>
 
             <p>
-              <span className="font-semibold text-slate-700">Data source:</span>
+              <span className="font-semibold text-slate-700">{t("Data Source:")}</span>
               {t("International Monetary Fund")}
             </p>
           </div>

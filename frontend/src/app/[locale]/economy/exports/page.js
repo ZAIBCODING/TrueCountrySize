@@ -94,7 +94,7 @@ export default function ExportsPage() {
 
             <p>
               <span className="font-semibold text-slate-700">
-                {t("Data source:")}
+                {t("Data Source:")}
               </span>
               {t("World Bank World Development Indicators")}
             </p>
