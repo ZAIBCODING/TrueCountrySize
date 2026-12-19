@@ -12,9 +12,7 @@ True Country Size is an interactive geography website that allows users to compa
 
 ## Demo Video
 
-<!-- Insert demonstration video link here -->
-
-[Watch Demo](VIDEO_URL)
+https://github.com/user-attachments/assets/2f15f0c5-2155-47e4-97c6-bc2cf37970c7
 
 ## Features
 
