@@ -1,5 +1,6 @@
 "use client";
 
+import LocalizedLink from "@/components/LocalizedLink";
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 
@@ -46,14 +47,14 @@ export default function Header() {
       >
         <nav className="border-b border-gray-200/80 bg-white/90 shadow-sm backdrop-blur-xl">
           <div className="mx-auto flex max-w-screen-2xl items-center justify-between px-4 py-3 sm:px-8">
-            <a
+            <LocalizedLink
               href="/"
               onClick={closeMenus}
               className="text-lg font-bold text-gray-900 sm:text-xl"
             >
               <span className="sm:hidden">TrueCountry</span>
               <span className="hidden sm:inline">TrueCountrySize</span>
-            </a>
+            </LocalizedLink>
 
             <div className="hidden items-center gap-7 text-sm md:flex lg:text-base">
               <HeaderDropdown
@@ -76,39 +77,13 @@ export default function Header() {
                 />
               </HeaderDropdown>
 
-              <HeaderDropdown
-                label={t("Country Info")}
-                open={openMenu === "countries"}
-                onToggle={() => toggleMenu("countries")}
+              <LocalizedLink
+                href="/geography"
+                onClick={closeMenus}
+                className="font-semibold text-gray-800 transition hover:text-emerald-700"
               >
-                <DropdownLink
-                  href="/country"
-                  title={t("All Countries")}
-                  description={t("allcountriesdescription")}
-                  onClick={closeMenus}
-                />
-
-                <DropdownLink
-                  href="/economy"
-                  title={t("Economy")}
-                  description={t("economydescription")}
-                  onClick={closeMenus}
-                />
-
-                <DropdownLink
-                  href="/geography"
-                  title={t("Geography")}
-                  description={t("geographydescription")}
-                  onClick={closeMenus}
-                />
-
-                <DropdownLink
-                  href="/general"
-                  title={t("General Info")}
-                  description={t("generalinfodescription")}
-                  onClick={closeMenus}
-                />
-              </HeaderDropdown>
+                {t("Geography")}
+              </LocalizedLink>
 
               <HeaderDropdown
                 label={t("Empire Info")}
@@ -123,13 +98,13 @@ export default function Header() {
                 />
               </HeaderDropdown>
 
-              <a
+              <LocalizedLink
                 href="/about"
                 onClick={closeMenus}
                 className="font-semibold text-gray-800 transition hover:text-emerald-700"
               >
                 {t("About")}
-              </a>
+              </LocalizedLink>
             </div>
 
             <div className="flex items-center gap-2">
@@ -176,33 +151,15 @@ export default function Header() {
                 />
               </MobileSection>
 
-              <MobileSection title={t("Country Info")}>
-                <MobileLink
-                  href="/country"
-                  label={t("All Countries")}
-                  onClick={closeMenus}
-                />
-
-                <MobileLink
-                  href="/economy"
-                  label={t("Economy")}
-                  onClick={closeMenus}
-                />
-
+              <MobileSection title={t("Geography")}>
                 <MobileLink
                   href="/geography"
                   label={t("Geography")}
                   onClick={closeMenus}
                 />
-
-                <MobileLink
-                  href="/general"
-                  label={t("General Info")}
-                  onClick={closeMenus}
-                />
               </MobileSection>
 
-              <MobileSection title="Empire Info">
+              <MobileSection title={t("Empire Info")}>
                 <MobileLink
                   href="/historical/largest-empires"
                   label={t("Largest Empires")}
@@ -210,13 +167,13 @@ export default function Header() {
                 />
               </MobileSection>
 
-              <a
+              <LocalizedLink
                 href="/about"
                 onClick={closeMenus}
                 className="block border-t border-gray-200 py-3 font-semibold text-gray-800 hover:text-emerald-700"
               >
                 {t("About")}
-              </a>
+              </LocalizedLink>
             </div>
           )}
         </nav>
@@ -259,7 +216,7 @@ function HeaderDropdown({ label, open, onToggle, children }) {
 
 function DropdownLink({ href, title, description, onClick }) {
   return (
-    <a
+    <LocalizedLink
       href={href}
       onClick={onClick}
       className="block border-b border-gray-100 px-5 py-4 last:border-b-0 hover:bg-emerald-50"
@@ -267,7 +224,7 @@ function DropdownLink({ href, title, description, onClick }) {
       <h3 className="font-semibold text-gray-900">{title}</h3>
 
       <p className="mt-1 text-sm leading-5 text-gray-500">{description}</p>
-    </a>
+    </LocalizedLink>
   );
 }
 
@@ -287,12 +244,12 @@ function MobileSection({ title, children }) {
 
 function MobileLink({ href, label, onClick }) {
   return (
-    <a
+    <LocalizedLink
       href={href}
       onClick={onClick}
       className="block border-b border-gray-100 px-4 py-3 font-semibold text-gray-800 last:border-b-0 hover:bg-emerald-50"
     >
       {label}
-    </a>
+    </LocalizedLink>
   );
 }

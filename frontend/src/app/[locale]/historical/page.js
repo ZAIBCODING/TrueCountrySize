@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Fuse from "fuse.js";
@@ -380,7 +380,7 @@ export default function EmpirePage() {
     setResults(searchResults);
   };
 
-  const getHistoricalWorldFile = async (filename) => {
+  const getHistoricalWorldFile = useCallback(async (filename) => {
     if (historicalFileCacheRef.current.has(filename)) {
       return historicalFileCacheRef.current.get(filename);
     }
@@ -396,9 +396,9 @@ export default function EmpirePage() {
     historicalFileCacheRef.current.set(filename, data);
 
     return data;
-  };
+  }, []);
 
-  const getPlaceGeoJson = async (place) => {
+  const getPlaceGeoJson = useCallback(async (place) => {
     if (place.type === "Country") {
       const feature = countriesGeoJson?.features.find(
         (item) => item.properties.adm0_a3 === place.sourceKey,
@@ -435,9 +435,9 @@ export default function EmpirePage() {
     const data = await response.json();
 
     return asFeatureCollection(data);
-  };
+  }, [countriesGeoJson, getHistoricalWorldFile]);
 
-  const removeShape = (shape) => {
+  const removeShape = useCallback((shape) => {
     const map = mapRef.current;
 
     if (!map) return;
@@ -457,9 +457,9 @@ export default function EmpirePage() {
     setSelectedShapes((current) =>
       current.filter((item) => item.copyId !== shape.copyId),
     );
-  };
+  }, []);
 
-  const displayPlace = async (place, options = {}) => {
+  const displayPlace = useCallback(async (place, options = {}) => {
     const map = mapRef.current;
 
     if (!map || !countriesGeoJson) return;
@@ -469,6 +469,8 @@ export default function EmpirePage() {
 
     try {
       const originalData = await getPlaceGeoJson(place);
+
+      if (mapRef.current !== map) return;
 
       if (!originalData?.features?.length) {
         throw new Error(`No boundary was found for ${place.name}.`);
@@ -595,7 +597,7 @@ export default function EmpirePage() {
     } finally {
       setLoadingShapeId(null);
     }
-  };
+  }, [countriesGeoJson, getPlaceGeoJson, removeShape]);
 
   useEffect(() => {
     if (
@@ -606,53 +608,63 @@ export default function EmpirePage() {
       return;
     }
 
-    hasAddedStartingCountriesRef.current = true;
-
-    const startingCountries = [
-      {
-        name: "Roman Empire",
-        year: 100,
-        center: { lng: 19.5, lat: 39 },
-        color: "#dc2626", // Red
-      },
-      {
-        name: "Mongol Empire",
-        year: 1279,
-        center: { lng: 10, lat: 15 },
-        color: "#2563eb", // Blue
-      },
-      {
-        name: "British Empire",
-        year: 1920,
-        center: { lng: 40, lat: 18 },
-        color: "#16a34a", // Green
-      },
-      {
-        name: "Ottoman Empire",
-        year: 1600,
-        center: { lng: 24.5, lat: 31 },
-        color: "#f59e0b", // Gold
-      },
-    ];
-
-    for (const item of startingCountries) {
-      const historicalPlace = places.find((place) => {
-        return (
-          place.type === "Empire / Historical state" &&
-          place.name === item.name &&
-          place.year === item.year
-        );
-      });
-
-      if (historicalPlace) {
-        displayPlace(historicalPlace, {
-          center: item.center,
-          color: item.color,
-          fitToShape: false,
-        });
+    const frameId = window.requestAnimationFrame(() => {
+      if (!mapRef.current || hasAddedStartingCountriesRef.current) {
+        return;
       }
-    }
-  }, [countriesGeoJson, places]);
+
+      hasAddedStartingCountriesRef.current = true;
+
+      const startingCountries = [
+        {
+          name: "Roman Empire",
+          year: 100,
+          center: { lng: 19.5, lat: 39 },
+          color: "#dc2626",
+        },
+        {
+          name: "Mongol Empire",
+          year: 1279,
+          center: { lng: 10, lat: 15 },
+          color: "#2563eb",
+        },
+        {
+          name: "British Empire",
+          year: 1920,
+          center: { lng: 40, lat: 18 },
+          color: "#16a34a",
+        },
+        {
+          name: "Ottoman Empire",
+          year: 1600,
+          center: { lng: 24.5, lat: 31 },
+          color: "#f59e0b",
+        },
+      ];
+
+      for (const item of startingCountries) {
+        const historicalPlace = places.find((place) => {
+          return (
+            place.type === "Empire / Historical state" &&
+            place.name === item.name &&
+            place.year === item.year
+          );
+        });
+
+        if (historicalPlace) {
+          displayPlace(historicalPlace, {
+            center: item.center,
+            color: item.color,
+            fitToShape: false,
+          });
+        }
+      }
+    });
+
+    return () => {
+      window.cancelAnimationFrame(frameId);
+    };
+  }, [countriesGeoJson, places, displayPlace]);
 
   const clearAllShapes = () => {
     const map = mapRef.current;

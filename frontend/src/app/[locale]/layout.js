@@ -7,6 +7,7 @@ import "../globals.css";
 import Header from "@/components/Header";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { routing } from "@/i18n/routing";
+import { BASE_URL } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,9 +20,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "True Country Size",
+  metadataBase: new URL(BASE_URL),
+
+  title: {
+    default: "True Country Size",
+    template: "%s | TrueCountrySize",
+  },
+
   description:
-    "Compare the real size of countries and regions with maps, and compare geography, economy, population, GDP, and more.",
+    "Compare the true size of countries, regions, and historical empires using interactive world maps. Explore geography and discover the largest empires in history.",
+  applicationName: "TrueCountrySize",
+
   icons: {
     icon: [
       {
@@ -33,13 +42,15 @@ export const metadata = {
     shortcut: "/favicon.png",
     apple: "/favicon.png",
   },
+
   openGraph: {
-    title: "TrueCountrySize",
-    description:
-      "Compare the real size of countries and regions with maps, geography, economy, population, GDP, and more.",
-    url: "https://www.truecountrysize.ca",
     siteName: "TrueCountrySize",
     type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

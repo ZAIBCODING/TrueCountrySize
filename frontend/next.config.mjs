@@ -6,10 +6,6 @@ const withNextIntl = createNextIntlPlugin();
 
 const nextConfig = {
   reactCompiler: true,
-
-  outputFileTracingIncludes: {
-    "/*": ["./public/data/countries/**/*.json"],
-  },
 };
 
 export default withNextIntl(nextConfig);

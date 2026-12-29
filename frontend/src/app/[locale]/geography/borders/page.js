@@ -96,8 +96,8 @@ export default function BordersPage() {
               onChange={(e) => setSortBy(e.target.value)}
               className="border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-900 outline-none focus:border-emerald-500"
             >
-              <option value="borderLength">"{t("Border Length")}"</option>
-              <option value="borderCount">"{t("Border Count")}"</option>
+              <option value="borderLength">{t("Border Length")}</option>
+              <option value="borderCount">{t("Border Count")}</option>
             </select>
           </div>
 
@@ -110,8 +110,8 @@ export default function BordersPage() {
               onChange={(e) => setSortOrder(e.target.value)}
               className="border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-900 outline-none focus:border-emerald-500"
             >
-              <option value="desc">"{t("Highest to Lowest")}"</option>
-              <option value="asc">"{t("Lowest to Highest")}"</option>
+              <option value="desc">{t("Highest to Lowest")}</option>
+              <option value="asc">{t("Lowest to Highest")}</option>
             </select>
           </div>
         </div>

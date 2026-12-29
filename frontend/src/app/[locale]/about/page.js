@@ -1,5 +1,7 @@
 import SiteFooter from "@/components/Footer";
 import { useTranslations } from "next-intl";
+import LocalizedLink from "@/components/LocalizedLink";
+import Image from "next/image";
 
 export default function About() {
   const t = useTranslations("About");
@@ -56,7 +58,7 @@ export default function About() {
             ["🗺️", t("interactiveMapsTitle"), t("interactiveMapsDescription")],
             ["🌐", t("truePerspectiveTitle"), t("truePerspectiveDescription")],
             ["📍", t("regionsIncludedTitle"), t("regionsIncludedDescription")],
-            ["📊", t("countryDataTitle"), t("countryDataDescription")],
+            ["🏛️", t("historicalMapsTitle"), t("historicalMapsDescription")],
           ].map(([icon, title, text]) => (
             <div key={title}>
               <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">
@@ -88,10 +90,13 @@ export default function About() {
           </div>
 
           <div className="overflow-hidden rounded-2xl border border-emerald-200 bg-white p-4 shadow-sm">
-            <img
+            <Image
               src="/images/Worlds_animate.gif"
               alt={t("mercatorImageAlt")}
-              className="mx-auto max-h-72 max-w-[85%] object-contain"
+              width={600}
+              height={400}
+              unoptimized
+              className="mx-auto h-auto max-h-72 w-auto max-w-[85%] object-contain"
             />
             <div className="border-t border-emerald-100 bg-white px-4 py-3 text-left">
               <p className="text-xs leading-5 text-slate-500">
@@ -102,33 +107,60 @@ export default function About() {
         </div>
       </section>
 
-      {/* Country Info */}
+      {/* Geography and History */}
       <section className="mx-auto grid max-w-6xl gap-14 px-8 py-20 md:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-emerald-700">
             {t("moreThanSizeEyebrow")}
           </p>
+
           <h2 className="mt-4 text-4xl font-bold tracking-tight">
-            {t("countryInformationTitle")}
+            {t("explorationTitle")}
           </h2>
+
           <p className="mt-6 leading-7 text-slate-600">
-            {t("countryInformationDescription")}
+            {t("explorationDescription")}
           </p>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-3">
           {[
-            ["📈", t("economyTitle"), t("economyDescription")],
-            ["⛰️", t("geographyTitle"), t("geographyDescription")],
-            ["🏛️", t("generalInfoTitle"), t("generalInfoDescription")],
-          ].map(([icon, title, text]) => (
-            <div key={title}>
+            [
+              "🗺️",
+              t("geographyTitle"),
+              t("geographyDescription"),
+              "/geography",
+            ],
+            [
+              "🏛️",
+              t("historicalMapsTitle"),
+              t("historicalMapsDescription"),
+              "/historical",
+            ],
+            [
+              "👑",
+              t("largestEmpiresTitle"),
+              t("largestEmpiresDescription"),
+              "/historical/largest-empires",
+            ],
+          ].map(([icon, title, text, href]) => (
+            <LocalizedLink
+              key={href}
+              href={href}
+              className="rounded-xl p-3 transition hover:bg-emerald-50"
+            >
               <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-xl">
                 {icon}
               </div>
-              <h3 className="font-bold text-slate-900">{title}</h3>
-              <p className="mt-2 text-sm leading-6 text-slate-600">{text}</p>
-            </div>
+
+              <h3 className="font-bold text-slate-900">
+                {title}
+              </h3>
+
+              <p className="mt-2 text-sm leading-6 text-slate-600">
+                {text}
+              </p>
+            </LocalizedLink>
           ))}
         </div>
       </section>
@@ -141,14 +173,12 @@ export default function About() {
             <p className="mt-2 text-emerald-100">{t("ctaDescription")}</p>
           </div>
 
-          <a
+          <LocalizedLink
             href="/"
             className="rounded-lg bg-white px-5 py-3 font-bold text-emerald-900 transition hover:bg-emerald-50"
-            target="_blank"
-            rel="noopener noreferrer"
           >
             {t("ctaButton")}
-          </a>
+          </LocalizedLink>
         </div>
       </section>
 
