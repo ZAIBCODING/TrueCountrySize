@@ -168,5 +168,20 @@
     "millionKm2": "{value} million km²",
     "millionMi2": "{value} million mi²",
     "percent": "{value} %"
+  },
+  "Games": {
+    "eyebrow": "Explorez le monde",
+    "title": "Jeux de géographie",
+    "description": "Testez vos connaissances géographiques avec des jeux interactifs gratuits. Comparez la superficie des pays, reconnaissez leurs formes et découvrez à quel point vous connaissez le monde.",
+    "gameCollection": "Quiz de géographie",
+    "chooseGame": "Choisissez votre jeu",
+    "countrySizeTitle": "Quel pays est le plus grand ?",
+    "countrySizeDescription": "Comparez deux pays et devinez lequel possède la plus grande superficie. Découvrez des différences de taille surprenantes.",
+    "countryShapeTitle": "Devinez le pays",
+    "countryShapeDescription": "Identifiez les pays du monde uniquement grâce à leurs silhouettes géographiques.",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "playGame": "Jouer"
   }
 }

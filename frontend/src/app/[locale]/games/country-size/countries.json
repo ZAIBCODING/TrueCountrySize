@@ -1,0 +1,962 @@
+[
+  {
+    "code": "RU",
+    "country": "Russia",
+    "area": 17098242
+  },
+  {
+    "code": "CA",
+    "country": "Canada",
+    "area": 9970610
+  },
+  {
+    "code": "US",
+    "country": "United States of America",
+    "area": 9629091
+  },
+  {
+    "code": "CN",
+    "country": "China",
+    "area": 9596961
+  },
+  {
+    "code": "BR",
+    "country": "Brazil",
+    "area": 8514877
+  },
+  {
+    "code": "AU",
+    "country": "Australia",
+    "area": 7741220
+  },
+  {
+    "code": "IN",
+    "country": "India",
+    "area": 3287263
+  },
+  {
+    "code": "AR",
+    "country": "Argentina",
+    "area": 2780400
+  },
+  {
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "area": 2724900
+  },
+  {
+    "code": "SD",
+    "country": "Sudan",
+    "area": 2505813
+  },
+  {
+    "code": "DZ",
+    "country": "Algeria",
+    "area": 2381741
+  },
+  {
+    "code": "CD",
+    "country": "Democratic Republic of the Congo",
+    "area": 2344858
+  },
+  {
+    "code": "SA",
+    "country": "Saudi Arabia",
+    "area": 2149690
+  },
+  {
+    "code": "MX",
+    "country": "Mexico",
+    "area": 1958201
+  },
+  {
+    "code": "ID",
+    "country": "Indonesia",
+    "area": 1904569
+  },
+  {
+    "code": "LY",
+    "country": "Libya",
+    "area": 1759540
+  },
+  {
+    "code": "IR",
+    "country": "Iran",
+    "area": 1648195
+  },
+  {
+    "code": "MN",
+    "country": "Mongolia",
+    "area": 1564116
+  },
+  {
+    "code": "PE",
+    "country": "Peru",
+    "area": 1285216
+  },
+  {
+    "code": "TD",
+    "country": "Chad",
+    "area": 1284000
+  },
+  {
+    "code": "NE",
+    "country": "Niger",
+    "area": 1267000
+  },
+  {
+    "code": "AO",
+    "country": "Angola",
+    "area": 1246700
+  },
+  {
+    "code": "ML",
+    "country": "Mali",
+    "area": 1240192
+  },
+  {
+    "code": "ZA",
+    "country": "South Africa",
+    "area": 1221037
+  },
+  {
+    "code": "CO",
+    "country": "Colombia",
+    "area": 1138914
+  },
+  {
+    "code": "ET",
+    "country": "Ethiopia",
+    "area": 1104300
+  },
+  {
+    "code": "BO",
+    "country": "Bolivia",
+    "area": 1098581
+  },
+  {
+    "code": "MR",
+    "country": "Mauritania",
+    "area": 1025520
+  },
+  {
+    "code": "EG",
+    "country": "Egypt",
+    "area": 1001449
+  },
+  {
+    "code": "TZ",
+    "country": "Tanzania",
+    "area": 945087
+  },
+  {
+    "code": "NG",
+    "country": "Nigeria",
+    "area": 923768
+  },
+  {
+    "code": "VE",
+    "country": "Venezuela",
+    "area": 912050
+  },
+  {
+    "code": "NA",
+    "country": "Namibia",
+    "area": 824292
+  },
+  {
+    "code": "MZ",
+    "country": "Mozambique",
+    "area": 801590
+  },
+  {
+    "code": "PK",
+    "country": "Pakistan",
+    "area": 796095
+  },
+  {
+    "code": "TR",
+    "country": "Turkey",
+    "area": 783562
+  },
+  {
+    "code": "CL",
+    "country": "Chile",
+    "area": 756096
+  },
+  {
+    "code": "ZM",
+    "country": "Zambia",
+    "area": 752618
+  },
+  {
+    "code": "MM",
+    "country": "Myanmar",
+    "area": 676578
+  },
+  {
+    "code": "AF",
+    "country": "Afghanistan",
+    "area": 652090
+  },
+  {
+    "code": "SO",
+    "country": "Somalia",
+    "area": 637657
+  },
+  {
+    "code": "CF",
+    "country": "Central African Republic",
+    "area": 622984
+  },
+  {
+    "code": "UA",
+    "country": "Ukraine",
+    "area": 603700
+  },
+  {
+    "code": "MG",
+    "country": "Madagascar",
+    "area": 587041
+  },
+  {
+    "code": "BW",
+    "country": "Botswana",
+    "area": 581730
+  },
+  {
+    "code": "KE",
+    "country": "Kenya",
+    "area": 580367
+  },
+  {
+    "code": "FR",
+    "country": "France",
+    "area": 551500
+  },
+  {
+    "code": "YE",
+    "country": "Yemen",
+    "area": 527968
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "area": 513115
+  },
+  {
+    "code": "ES",
+    "country": "Spain",
+    "area": 505992
+  },
+  {
+    "code": "TM",
+    "country": "Turkmenistan",
+    "area": 488100
+  },
+  {
+    "code": "CM",
+    "country": "Cameroon",
+    "area": 475442
+  },
+  {
+    "code": "PG",
+    "country": "Papua New Guinea",
+    "area": 462840
+  },
+  {
+    "code": "SE",
+    "country": "Sweden",
+    "area": 449964
+  },
+  {
+    "code": "UZ",
+    "country": "Uzbekistan",
+    "area": 447400
+  },
+  {
+    "code": "MA",
+    "country": "Morocco",
+    "area": 446550
+  },
+  {
+    "code": "IQ",
+    "country": "Iraq",
+    "area": 438317
+  },
+  {
+    "code": "PY",
+    "country": "Paraguay",
+    "area": 406752
+  },
+  {
+    "code": "ZW",
+    "country": "Zimbabwe",
+    "area": 390757
+  },
+  {
+    "code": "NO",
+    "country": "Norway",
+    "area": 385155
+  },
+  {
+    "code": "JP",
+    "country": "Japan",
+    "area": 377873
+  },
+  {
+    "code": "DE",
+    "country": "Germany",
+    "area": 357022
+  },
+  {
+    "code": "CG",
+    "country": "Congo",
+    "area": 342000
+  },
+  {
+    "code": "FI",
+    "country": "Finland",
+    "area": 338145
+  },
+  {
+    "code": "VN",
+    "country": "Vietnam",
+    "area": 331689
+  },
+  {
+    "code": "MY",
+    "country": "Malaysia",
+    "area": 329847
+  },
+  {
+    "code": "CI",
+    "country": "Ivory Coast",
+    "area": 322463
+  },
+  {
+    "code": "PL",
+    "country": "Poland",
+    "area": 312685
+  },
+  {
+    "code": "OM",
+    "country": "Oman",
+    "area": 309500
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "area": 301318
+  },
+  {
+    "code": "PH",
+    "country": "Philippines",
+    "area": 300000
+  },
+  {
+    "code": "EC",
+    "country": "Ecuador",
+    "area": 283561
+  },
+  {
+    "code": "BF",
+    "country": "Burkina Faso",
+    "area": 274000
+  },
+  {
+    "code": "NZ",
+    "country": "New Zealand",
+    "area": 270534
+  },
+  {
+    "code": "GA",
+    "country": "Gabon",
+    "area": 267668
+  },
+  {
+    "code": "GN",
+    "country": "Guinea",
+    "area": 245857
+  },
+  {
+    "code": "GB",
+    "country": "United Kingdom",
+    "area": 242900
+  },
+  {
+    "code": "UG",
+    "country": "Uganda",
+    "area": 241038
+  },
+  {
+    "code": "GH",
+    "country": "Ghana",
+    "area": 238533
+  },
+  {
+    "code": "RO",
+    "country": "Romania",
+    "area": 238391
+  },
+  {
+    "code": "LA",
+    "country": "Laos",
+    "area": 236800
+  },
+  {
+    "code": "GY",
+    "country": "Guyana",
+    "area": 214969
+  },
+  {
+    "code": "BY",
+    "country": "Belarus",
+    "area": 207600
+  },
+  {
+    "code": "KG",
+    "country": "Kyrgyzstan",
+    "area": 199900
+  },
+  {
+    "code": "SN",
+    "country": "Senegal",
+    "area": 196722
+  },
+  {
+    "code": "SY",
+    "country": "Syria",
+    "area": 185180
+  },
+  {
+    "code": "KH",
+    "country": "Cambodia",
+    "area": 181035
+  },
+  {
+    "code": "UY",
+    "country": "Uruguay",
+    "area": 175016
+  },
+  {
+    "code": "SR",
+    "country": "Suriname",
+    "area": 163820
+  },
+  {
+    "code": "TN",
+    "country": "Tunisia",
+    "area": 163610
+  },
+  {
+    "code": "NP",
+    "country": "Nepal",
+    "area": 147181
+  },
+  {
+    "code": "BD",
+    "country": "Bangladesh",
+    "area": 143998
+  },
+  {
+    "code": "TJ",
+    "country": "Tajikistan",
+    "area": 143100
+  },
+  {
+    "code": "GR",
+    "country": "Greece",
+    "area": 131957
+  },
+  {
+    "code": "NI",
+    "country": "Nicaragua",
+    "area": 130000
+  },
+  {
+    "code": "KP",
+    "country": "North Korea",
+    "area": 120538
+  },
+  {
+    "code": "MW",
+    "country": "Malawi",
+    "area": 118484
+  },
+  {
+    "code": "ER",
+    "country": "Eritrea",
+    "area": 117600
+  },
+  {
+    "code": "BJ",
+    "country": "Benin",
+    "area": 112622
+  },
+  {
+    "code": "HN",
+    "country": "Honduras",
+    "area": 112088
+  },
+  {
+    "code": "LR",
+    "country": "Liberia",
+    "area": 111369
+  },
+  {
+    "code": "BG",
+    "country": "Bulgaria",
+    "area": 110912
+  },
+  {
+    "code": "CU",
+    "country": "Cuba",
+    "area": 110861
+  },
+  {
+    "code": "GT",
+    "country": "Guatemala",
+    "area": 108889
+  },
+  {
+    "code": "IS",
+    "country": "Iceland",
+    "area": 103000
+  },
+  {
+    "code": "RS",
+    "country": "Serbia",
+    "area": 102173
+  },
+  {
+    "code": "KR",
+    "country": "South Korea",
+    "area": 99538
+  },
+  {
+    "code": "HU",
+    "country": "Hungary",
+    "area": 93032
+  },
+  {
+    "code": "PT",
+    "country": "Portugal",
+    "area": 91982
+  },
+  {
+    "code": "JO",
+    "country": "Jordan",
+    "area": 89342
+  },
+  {
+    "code": "AZ",
+    "country": "Azerbaijan",
+    "area": 86600
+  },
+  {
+    "code": "AT",
+    "country": "Austria",
+    "area": 83858
+  },
+  {
+    "code": "AE",
+    "country": "United Arab Emirates",
+    "area": 83600
+  },
+  {
+    "code": "CZ",
+    "country": "Czechia",
+    "area": 78866
+  },
+  {
+    "code": "PA",
+    "country": "Panama",
+    "area": 75517
+  },
+  {
+    "code": "SL",
+    "country": "Sierra Leone",
+    "area": 71740
+  },
+  {
+    "code": "IE",
+    "country": "Ireland",
+    "area": 70273
+  },
+  {
+    "code": "GE",
+    "country": "Georgia",
+    "area": 69700
+  },
+  {
+    "code": "LK",
+    "country": "Sri Lanka",
+    "area": 65610
+  },
+  {
+    "code": "LT",
+    "country": "Lithuania",
+    "area": 65300
+  },
+  {
+    "code": "LV",
+    "country": "Latvia",
+    "area": 64600
+  },
+  {
+    "code": "TG",
+    "country": "Togo",
+    "area": 56785
+  },
+  {
+    "code": "HR",
+    "country": "Croatia",
+    "area": 56538
+  },
+  {
+    "code": "BA",
+    "country": "Bosnia and Herzegovina",
+    "area": 51197
+  },
+  {
+    "code": "CR",
+    "country": "Costa Rica",
+    "area": 51100
+  },
+  {
+    "code": "SK",
+    "country": "Slovakia",
+    "area": 49033
+  },
+  {
+    "code": "DO",
+    "country": "Dominican Republic",
+    "area": 48671
+  },
+  {
+    "code": "BT",
+    "country": "Bhutan",
+    "area": 47000
+  },
+  {
+    "code": "EE",
+    "country": "Estonia",
+    "area": 45100
+  },
+  {
+    "code": "DK",
+    "country": "Denmark",
+    "area": 43094
+  },
+  {
+    "code": "NL",
+    "country": "Netherlands",
+    "area": 41528
+  },
+  {
+    "code": "CH",
+    "country": "Switzerland",
+    "area": 41284
+  },
+  {
+    "code": "GW",
+    "country": "Guinea-Bissau",
+    "area": 36125
+  },
+  {
+    "code": "MD",
+    "country": "Moldova",
+    "area": 33851
+  },
+  {
+    "code": "BE",
+    "country": "Belgium",
+    "area": 30528
+  },
+  {
+    "code": "LS",
+    "country": "Lesotho",
+    "area": 30355
+  },
+  {
+    "code": "AM",
+    "country": "Armenia",
+    "area": 29800
+  },
+  {
+    "code": "SB",
+    "country": "Solomon Islands",
+    "area": 28896
+  },
+  {
+    "code": "AL",
+    "country": "Albania",
+    "area": 28748
+  },
+  {
+    "code": "GQ",
+    "country": "Equatorial Guinea",
+    "area": 28051
+  },
+  {
+    "code": "BI",
+    "country": "Burundi",
+    "area": 27834
+  },
+  {
+    "code": "HT",
+    "country": "Haiti",
+    "area": 27750
+  },
+  {
+    "code": "RW",
+    "country": "Rwanda",
+    "area": 26338
+  },
+  {
+    "code": "MK",
+    "country": "North Macedonia",
+    "area": 25713
+  },
+  {
+    "code": "DJ",
+    "country": "Djibouti",
+    "area": 23200
+  },
+  {
+    "code": "BZ",
+    "country": "Belize",
+    "area": 22966
+  },
+  {
+    "code": "IL",
+    "country": "Israel",
+    "area": 22145
+  },
+  {
+    "code": "SV",
+    "country": "El Salvador",
+    "area": 21041
+  },
+  {
+    "code": "SI",
+    "country": "Slovenia",
+    "area": 20256
+  },
+  {
+    "code": "FJ",
+    "country": "Fiji",
+    "area": 18274
+  },
+  {
+    "code": "KW",
+    "country": "Kuwait",
+    "area": 17818
+  },
+  {
+    "code": "SZ",
+    "country": "Eswatini",
+    "area": 17364
+  },
+  {
+    "code": "TL",
+    "country": "Timor-Leste",
+    "area": 14874
+  },
+  {
+    "code": "BS",
+    "country": "Bahamas",
+    "area": 13878
+  },
+  {
+    "code": "VU",
+    "country": "Vanuatu",
+    "area": 12189
+  },
+  {
+    "code": "GM",
+    "country": "Gambia",
+    "area": 11295
+  },
+  {
+    "code": "QA",
+    "country": "Qatar",
+    "area": 11000
+  },
+  {
+    "code": "JM",
+    "country": "Jamaica",
+    "area": 10991
+  },
+  {
+    "code": "LB",
+    "country": "Lebanon",
+    "area": 10400
+  },
+  {
+    "code": "CY",
+    "country": "Cyprus",
+    "area": 9251
+  },
+  {
+    "code": "PS",
+    "country": "Palestine",
+    "area": 6020
+  },
+  {
+    "code": "BN",
+    "country": "Brunei",
+    "area": 5765
+  },
+  {
+    "code": "TT",
+    "country": "Trinidad and Tobago",
+    "area": 5130
+  },
+  {
+    "code": "CV",
+    "country": "Cabo Verde",
+    "area": 4033
+  },
+  {
+    "code": "WS",
+    "country": "Samoa",
+    "area": 2831
+  },
+  {
+    "code": "LU",
+    "country": "Luxembourg",
+    "area": 2586
+  },
+  {
+    "code": "KM",
+    "country": "Comoros",
+    "area": 2235
+  },
+  {
+    "code": "MU",
+    "country": "Mauritius",
+    "area": 2040
+  },
+  {
+    "code": "ST",
+    "country": "São Tomé and Príncipe",
+    "area": 964
+  },
+  {
+    "code": "DM",
+    "country": "Dominica",
+    "area": 751
+  },
+  {
+    "code": "TO",
+    "country": "Tonga",
+    "area": 747
+  },
+  {
+    "code": "KI",
+    "country": "Kiribati",
+    "area": 726
+  },
+  {
+    "code": "FM",
+    "country": "Federated States of Micronesia",
+    "area": 702
+  },
+  {
+    "code": "BH",
+    "country": "Bahrain",
+    "area": 694
+  },
+  {
+    "code": "SG",
+    "country": "Singapore",
+    "area": 683
+  },
+  {
+    "code": "LC",
+    "country": "Saint Lucia",
+    "area": 539
+  },
+  {
+    "code": "AD",
+    "country": "Andorra",
+    "area": 468
+  },
+  {
+    "code": "PW",
+    "country": "Palau",
+    "area": 459
+  },
+  {
+    "code": "SC",
+    "country": "Seychelles",
+    "area": 455
+  },
+  {
+    "code": "AG",
+    "country": "Antigua and Barbuda",
+    "area": 442
+  },
+  {
+    "code": "BB",
+    "country": "Barbados",
+    "area": 430
+  },
+  {
+    "code": "VC",
+    "country": "Saint Vincent and the Grenadines",
+    "area": 388
+  },
+  {
+    "code": "GD",
+    "country": "Grenada",
+    "area": 344
+  },
+  {
+    "code": "MT",
+    "country": "Malta",
+    "area": 316
+  },
+  {
+    "code": "MV",
+    "country": "Maldives",
+    "area": 298
+  },
+  {
+    "code": "KN",
+    "country": "Saint Kitts and Nevis",
+    "area": 261
+  },
+  {
+    "code": "MH",
+    "country": "Marshall Islands",
+    "area": 181
+  },
+  {
+    "code": "LI",
+    "country": "Liechtenstein",
+    "area": 160
+  },
+  {
+    "code": "SM",
+    "country": "San Marino",
+    "area": 61
+  },
+  {
+    "code": "TV",
+    "country": "Tuvalu",
+    "area": 26
+  },
+  {
+    "code": "NR",
+    "country": "Nauru",
+    "area": 21
+  },
+  {
+    "code": "MC",
+    "country": "Monaco",
+    "area": 2
+  }
+]

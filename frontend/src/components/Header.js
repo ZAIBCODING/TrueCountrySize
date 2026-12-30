@@ -2,10 +2,13 @@
 
 import LocalizedLink from "@/components/LocalizedLink";
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 
 export default function Header() {
   const t = useTranslations("Header");
+  const locale = useLocale();
+  const games = ({en:["Games","All geography games","Which Country Is Bigger?","Guess the Country"],fr:["Jeux","Tous les jeux de géographie","Quel pays est le plus grand ?","Devinez le pays"],de:["Spiele","Alle Geografie-Spiele","Welches Land ist größer?","Errate das Land"]})[locale] || ["Games","All geography games","Which Country Is Bigger?","Guess the Country"];
+  const gameLinks = ["/games","/games/country-size","/games/country-shape"];
 
   const [headerVisible, setHeaderVisible] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -56,7 +59,7 @@ export default function Header() {
               <span className="hidden sm:inline">TrueCountrySize</span>
             </LocalizedLink>
 
-            <div className="hidden items-center gap-7 text-sm md:flex lg:text-base">
+            <div className="hidden items-center gap-4 text-sm lg:gap-7 md:flex lg:text-base">
               <HeaderDropdown
                 label={t("Maps")}
                 open={openMenu === "maps"}
@@ -98,6 +101,10 @@ export default function Header() {
                 />
               </HeaderDropdown>
 
+              <HeaderDropdown label={games[0]} open={openMenu === "games"} onToggle={() => toggleMenu("games")}>
+                {gameLinks.map((href,i) => <DropdownLink key={href} href={href} title={games[i+1]} onClick={closeMenus}/>)}
+              </HeaderDropdown>
+
               <LocalizedLink
                 href="/about"
                 onClick={closeMenus}
@@ -136,7 +143,7 @@ export default function Header() {
           </div>
 
           {mobileMenuOpen && (
-            <div className="border-t border-gray-200 bg-white px-4 py-4 shadow-lg md:hidden">
+            <div className="border-t border-gray-200 max-h-[calc(100dvh-64px)] overflow-y-auto bg-white px-4 py-4 shadow-lg md:hidden">
               <MobileSection title={t("Maps")}>
                 <MobileLink
                   href="/"
@@ -165,6 +172,10 @@ export default function Header() {
                   label={t("Largest Empires")}
                   onClick={closeMenus}
                 />
+              </MobileSection>
+
+              <MobileSection title={games[0]}>
+                {gameLinks.map((href,i) => <MobileLink key={href} href={href} label={games[i+1]} onClick={closeMenus}/>)}
               </MobileSection>
 
               <LocalizedLink
@@ -223,7 +234,7 @@ function DropdownLink({ href, title, description, onClick }) {
     >
       <h3 className="font-semibold text-gray-900">{title}</h3>
 
-      <p className="mt-1 text-sm leading-5 text-gray-500">{description}</p>
+      {description && <p className="mt-1 text-sm leading-5 text-gray-500">{description}</p>}
     </LocalizedLink>
   );
 }

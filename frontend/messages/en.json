@@ -168,5 +168,20 @@
     "millionKm2": "{value} million km²",
     "millionMi2": "{value} million mi²",
     "percent": "{value}%"
+  },
+  "Games": {
+    "eyebrow": "Explore the world",
+    "title": "Geography Games",
+    "description": "Challenge your geography knowledge with free interactive games. Compare country sizes, recognize country shapes, and discover how well you know the world.",
+    "gameCollection": "Geography quizzes",
+    "chooseGame": "Choose your game",
+    "countrySizeTitle": "Which Country Is Bigger?",
+    "countrySizeDescription": "Compare two countries and guess which has the larger total area. Discover surprising size differences and challenge your geographical knowledge.",
+    "countryShapeTitle": "Guess the Country",
+    "countryShapeDescription": "Identify countries around the world using only their geographical silhouettes. Can you recognize them without labels or borders?",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "playGame": "Play game"
   }
 }

@@ -24,6 +24,9 @@ export default function sitemap() {
     "/geography/area",
     "/geography/coastline",
     "/geography/borders",
+    "/games",
+    "/games/country-size",
+    "/games/country-shape",
   ];
 
   return staticRoutes.flatMap(createLocalizedEntries);
