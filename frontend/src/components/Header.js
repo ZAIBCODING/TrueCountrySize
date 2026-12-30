@@ -101,7 +101,7 @@ export default function Header() {
                 />
               </HeaderDropdown>
 
-              <HeaderDropdown label={games[0]} open={openMenu === "games"} onToggle={() => toggleMenu("games")}>
+              <HeaderDropdown label={<GameLabel label={games[0]} />} open={openMenu === "games"} onToggle={() => toggleMenu("games")}>
                 {gameLinks.map((href,i) => <DropdownLink key={href} href={href} title={games[i+1]} onClick={closeMenus}/>)}
               </HeaderDropdown>
 
@@ -174,7 +174,7 @@ export default function Header() {
                 />
               </MobileSection>
 
-              <MobileSection title={games[0]}>
+              <MobileSection title={<GameLabel label={games[0]} />}>
                 {gameLinks.map((href,i) => <MobileLink key={href} href={href} label={games[i+1]} onClick={closeMenus}/>)}
               </MobileSection>
 
@@ -262,5 +262,17 @@ function MobileLink({ href, label, onClick }) {
     >
       {label}
     </LocalizedLink>
+  );
+}
+
+function GameLabel({ label }) {
+  return (
+    <span className="inline-flex items-center gap-1.5 align-middle">
+      <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">
+        <path d="M6.2 6h11.6a4 4 0 0 1 3.9 3.2l1.1 5.6a3 3 0 0 1-5.1 2.7L14.5 14h-5l-3.2 3.5a3 3 0 0 1-5.1-2.7l1.1-5.6A4 4 0 0 1 6.2 6Z" />
+        <path d="M7.5 9v5M5 11.5h5M16 10h.01M19 13h.01" />
+      </svg>
+      {label}
+    </span>
   );
 }
